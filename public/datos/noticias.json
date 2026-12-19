@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-19T15:03:18.716Z",
+ "generado": "2026-12-19T19:07:44.555Z",
  "ventanaHoras": 48,
  "grupos": [
   {
@@ -63,11 +63,20 @@
    ]
   },
   {
-   "id": "228e60a30d4d",
-   "titular": "Un muerto y tres heridos tras atentado terrorista contra vehículo del Ejército en Yumbo, Valle del Cauca",
+   "id": "3061de2c474c",
+   "titular": "Un soldado murió y tres militares resultaron heridos tras atentado en Yumbo, Valle: esto confirmó el alcalde",
    "region": "Yumbo",
-   "fecha": "2026-12-18T05:28:10.000Z",
+   "fecha": "2026-12-18T08:56:00.000Z",
    "items": [
+    {
+     "id": "3061de2c474c",
+     "fuente": "google-yumbo",
+     "medio": "El País",
+     "titulo": "Un soldado murió y tres militares resultaron heridos tras atentado en Yumbo, Valle: esto confirmó el alcalde",
+     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPeVVhOWo3VXZnbmtxd090TjEySXZJcHp6eVc1UWdFSEttMVZBc1RET3hUdmstNnFKLW5ES3ZkWnVFZkdlcGFhNml0MURhQUM5VEpUR0wwN0ZETTNjM0piczRyUURWYUhuVlNXUnUyWEFXWldIaGlSMUZSYWlUS3ZtZG9ncFJKRkVMbVpzTGlFbE4wSDRBYjR5Y1VPLTBxTTBkb3ZHOG1DaHZzSUpVRWRFeEZkWGt5Zm1BVm41MENIaklJNHNwamRtaEFzNy1CNzhScjNyOEpMS3ZKS25sQi1TazlOMWE4VkhEQTZqbNIB8gFBVV95cUxQSjczNF8yeEVZZ1hBN2RfVHY0MUxGMG9icml2YldLUmx2Qm9DM1BXYk9rMDFxV25IYUNDUzRoYkJVMG1yejRCZEhnYTdZVkMxblZtbE5WSXpqckFsTGFQeE5UQkVtR04wdG9zbk9hcVRwem9ISG1QUjFrVnNhdW02SjFiMmI4R2VXTkc0cXR5S3BXQmZOeElRYkhyNjBHaERNUk91ajd4THBpRGcxeVZYZXhkbW83NHJ4WWlXbjF1M3duejROS1VwRGQ3RXJpZWlSSlI4dnQwQ2ZBLVNKQzNLZVpuYjZFM2pMMWd5bEsyV0hmQQ?oc=5",
+     "fecha": "2026-12-18T08:56:00.000Z",
+     "resumen": ""
+    },
     {
      "id": "228e60a30d4d",
      "fuente": "google-yumbo",
@@ -94,109 +103,13 @@
      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQX1A4SzhqQVJUZlZoa3pCdjM1UG95OTJXNXdqTWJMeF9CcGQ3OXN0R2FUeTg0TWpvdUMwMkRQVW0xQ09NQnNMbVVBeTIyWGNDdDA3OHJqU0sxeXhKdVE0Z3dPd1Q2RDU1bFhDcW13TVpIZnAwblp2WEh5TkJLS1hMWlg3TFo4LURXNGVsVXh0dVljd0gwdWx4UV9R?oc=5",
      "fecha": "2026-12-17T19:38:40.000Z",
      "resumen": ""
-    },
-    {
-     "id": "d7fa6c4354f7",
-     "fuente": "google-yumbo",
-     "medio": "Revista Semana",
-     "titulo": "Identifican al soldado asesinado en atentado terrorista en Yumbo, Valle del Cauca",
-     "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOa3d5TjdsV2IxNms1Z1BKRE1zR2hwbWV1WDlMVDUtWjJ0QnVBMHBXUlM4ZE14NlJjeFcxWF9ueVlCZ3prc3ZmZzg2WDVHMUpDMXRXbGxHeFlLdnRlZWUySnNjMm1fWmF2R2VBR0RuUEhMSWNSd1FZODBpM1FpMDFxWFRyWE1WUEpLSERYSkRHaHVxSHBlQUk2aTl6dTVxMEotRGR0XzFDSnE4X1VzaHozOUdCek40VlRlSWRyMEo5ZHJvcFY4bnJmbGZ5d0hFdXFmQjJscVo3TDFweUQ0QlJERkhNOUo2M2xqeDEzX3JJNGo0eUxMalRkcmR0amU?oc=5",
-     "fecha": "2026-12-17T17:54:14.000Z",
-     "resumen": ""
-    },
-    {
-     "id": "d8fa1067b620",
-     "fuente": "google-yumbo",
-     "medio": "Pulzo",
-     "titulo": "Identifican al soldado muerto en atentado en Yumbo (Valle): Ejército salió al paso por lo sucedido",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNHdCcmNyNWVEYWR0cDhRaHR1RjhmcnYzbnJiR2hXWHl4YWhFbm5uVU1BeVc3NEJCNWRWTTFPOWkwc1VDOWxiLWc0RWNyT2ZIRG1UaUdBa1hLbC1weUpucHJ5NFhKVXVaZkFaY3JtUV9VNm9MX1RISUZmTVhPdWhjdGVPbmtxQnZjdjNUcHZZVE1EeTVPWmRxdnBVc01ZWm5jRWRKWnhGV1hpUGw3Y1HSAbMBQVVfeXFMTk1SZV8wUG55aVd2cHRlYTZFbi1SdEstUGFxRDB3XzhheTdHWVAxTjFHU0lyMTFHY21PS1pLTEpyYlZUTTdZRDNyS2NFNG1lMHpHdXJhNjJDN2YyWGZzNzB2T01YckUxbjV3eGNJcnQ3V2VZdzI2SmM3T3I1MVhHc0NhUEV2WGY2QVVpaEZzTC1zNU9OV2tEbzRtQ2ZLeTNacDQxYmdfWlpwYkQ2RVFqd1lGZnM?oc=5",
-     "fecha": "2026-12-17T17:43:41.000Z",
-     "resumen": ""
-    },
-    {
-     "id": "b7205e29ccbe",
-     "fuente": "google-yumbo",
-     "medio": "El Nuevo Siglo",
-     "titulo": "Un muerto y varios heridos dejó un atentado en Yumbo, Valle",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNd3NOczZUSmtRYlVWa095d2phSUxOR2c0bUpIOFIzY1B4TlNkSGJBXzh1aFNxbTZuQnY0aTdIVHFxOXhWaHpzb2I3aWZkUklpVy1aU2dLczlUMm41R0VQc09IeVJCOVpEV1RQSkJraEVaX0g2Z2ktZzVVeC1tTU9pY05WRjQ1ZnhKSzVnNGhFb1AwTEpCeGtfcEVPWUpjQQ?oc=5",
-     "fecha": "2026-12-17T16:43:21.000Z",
-     "resumen": ""
-    },
-    {
-     "id": "cd33698bdeaa",
-     "fuente": "google-yumbo",
-     "medio": "Revista Semana",
-     "titulo": "“Cobardes”: Alcalde de Cali reaccionó al atentado terrorista contra vehículo del Ejército en Yumbo, Valle del Cauca",
-     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQXzVRbmtIU1RIVnpzaXJpMWs0M0RhdzE3UVRYT0NZUXA2dElYOUp0dGxGaHNLR3ZGYTllb2JxM3pIWHJDUVAwenVCTUl3RzBscFo5blVLaTQ4SUVLRXBSMktYV3lqV2dCc0xsZERPNnZKN2ZNX1hNRlJxcnphY3VpX0FGMVJVWEpaNnZqcnBtTWtObnJ1Z1dPZWtJTC03X0pQOTZBWGpVTGlvbHBtXzVzeS1XM19IOXFhdEN1LUxOVkZTU3VrZm9qblRRcF9TV1htM0M3WWRyTUp0dkdzWjlzbnFUNGxXbGlVVy04enoyd3NhRlpqV2c?oc=5",
-     "fecha": "2026-12-17T16:32:31.000Z",
-     "resumen": ""
-    },
-    {
-     "id": "d913e1b77161",
-     "fuente": "google-yumbo",
-     "medio": "Revista Semana",
-     "titulo": "Así rechazaron ataque terrorista en Yumbo, Valle del Cauca, contra el Ejército, que dejó un muerto y tres heridos",
-     "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQZWJYVWZZWDFIV0ZqV09LWWRyMFQxdWQ4R1RiWnJTaXZLLV9hN2U0anVRVFhjSEo3TFVvUUtwRUVTSVdmTmQ1U3o5WVA0OUFDU3dwYzlfd2psb0RTM044azN0Z3B2YmQ3ODBPaXFra2pZT0lZa2JONXVPZEZKZFBabjZZTElMRjVXRTRjVHBUWmRpdkgwdnpqU1RYRGhvbzR6V0JYZ25ud1dibUlzZWNaeWhONDItTDdWb1BiczAtUHZZdVdnVDRyZU9ULUcySWFqUlhPNkx3SmpUelRiRG82aTgta2lKZTAxN3RTSkR5eXZoeEMw?oc=5",
-     "fecha": "2026-12-17T16:31:12.000Z",
-     "resumen": ""
-    },
-    {
-     "id": "a2bae3f67507",
-     "fuente": "google-yumbo",
-     "medio": "Infobae",
-     "titulo": "Abelardo de la Espriella condenó el atentado en Yumbo que dejó un militar fallecido y otros tres uniformados heridos: “Van a pagar”",
-     "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxORnd4YzRQU2c3SXUyZ3ZmTmkxZU9aMnVIc1hNYkhpSUNwdWZjbXlGd3hLbmd6X2M1UzJhR0YyVFhxR0lYZl9jUTUyR2pKNzlIc3pOZ1NtSHZOT1V5bVhPQVFqWU53VVFoNVdBRFZDdU5KRXlKQm14OFI4eTNCYXpPaktIbDRzYTI4SmlJb25DTC1pWjZpMHNpVjJ2ekU0NElNSFlkMWtCa1gwS1FnUjdQZkVoTUs1XzB0NTBqUUdfbDJGc3dXM2xURG5WVXFKcW4tSVVPSWQ2RmRQd2ZPclI0LTR4dThEN19DejdMUE1YcVIzQVJTcUREVFBrMlo2R3M1V0lN0gGeAkFVX3lxTE9SeURYMU1ybEZ6dTBMR1RNMEh0QS1zWW40cUctY1F3ajNOMVRsNzZUdFZwNnctXzhpYlcyYTRVTEdFTkRtc1FJNFBEQ1EwdzBpWllqSUJLVEtxMVFSb3c5TmliZ0UyVTc2RFE2dmVEVlp2ZTAyV2RzYXV3MndXUlVjeUFzVG1kNmJNTlFUSlpmZ2VZTFhwZkxrWnFfd0N4S3JrZmxlT0ZfaGRLRmV1QUxTVmtqWm1uaVhQT1UwblJ1SXdoMVNIQzM1VjNRRzRwTW5YRlU1eGFvbjlKT0FlUThxY1NOM1FkaGtzTlMtbnJaWDMzZTEtOGxtNGdSMG9TZFNKOGlVZ0tIUHZCeVhMMGl4TTNqbm5FbGxoQTR5N1E?oc=5",
-     "fecha": "2026-12-17T16:30:00.000Z",
-     "resumen": ""
-    },
-    {
-     "id": "0deba6722ece",
-     "fuente": "google-yumbo",
-     "medio": "Noticias RCN",
-     "titulo": "Un soldado muerto y tres heridos deja atentado con explosivos en Yumbo, Valle",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMmdRZ3hLRHk1a3FOY3dGMm50VmdLRHVUZWNrSmFRMjlkcDdwVlJmXzYySFlVODFydm5oNWlYRHNWaWhTNGlGRUxjX1ZkZWhvaV81OXpnUm44STB2d0NQNTRyU2hJU01Uckc2UlljSnBxNHlGeUVsM2N1ekhEZktoVmI2dXpYeUdQdUhFQllrOTZXRjc1a0szZ1V0U19mWlYxbjQyVERSTW9BQkVnZnlPRXNrRl9STDRhWnBhZkVn0gG-AUFVX3lxTE8zVkFvYjE3M0M2N0FjcWpqN2VGYTN0aWJhSWlPVmREQmxoZWRaLXZrSnJLaTBVMndYTXBIdHh0ZVhjejVJb2x2ZFlKU04tYWtXRTROeEthQXFsOUFIWlBOWnlnR3FtT1lxaENTQTNoM255Q1RMel9IaHkzSG1tNjhlVjdfV0N0YkFod2FLdm50dEhXMDBROGc4RFNScVVKUzJMNGVXT2FKNlpsY2p0WlNVTW9pOVVmbjk1OThNRUE?oc=5",
-     "fecha": "2026-12-17T16:15:36.000Z",
-     "resumen": ""
-    },
-    {
-     "id": "a0b1a12d7248",
-     "fuente": "google-yumbo",
-     "medio": "La Opinión Cúcuta",
-     "titulo": "Ataque con explosivos contra vehículo del Ejército en Yumbo dejó un muerto y dos heridos",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQeVRZb083VjNLMllQTGFhVkZ0am10MExNMmMzRXpBRVlkR1ctTjRjWFpDa0dZcWk2anl4MVdST1J1OWVNajFpanRuQ1VqSU5ycHA4clVjQlVXc0xIb290ZzY5NE1nMEZEZHVPemxwZ0E5am5kNWNHQnlWMmY3bTIzbS1CQ0plWE1BRHVTRkFUSkRqeHVNQlFraVJCN3p5OHA5U2VoamJsLVRuZ2cwZUM2R0c0UXhoQVlnT2c?oc=5",
-     "fecha": "2026-12-17T15:43:25.000Z",
-     "resumen": ""
-    },
-    {
-     "id": "17f5cb1bcace",
-     "fuente": "google-yumbo",
-     "medio": "CAMBIO Colombia",
-     "titulo": "Atentado en Yumbo, Valle: muere un soldado en ataque con explosivos al Ejército",
-     "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQeDJHUnNEdFc3VkpsR1R6eTZRcEFFdXR2bnZSeDJIRldJOWNwb012UV9ab01RZnNFbDdDcUJXVldaSkdfME1STGowZUFKU2pKQmQyMTl1bnVkU2NxZlNSVGNhei03Sm5BRFMtRmN6VEl0Y3R3US16M1hDN0FhNThFNXJ6NE5uc3YydWdwU0l6NkI1SmViNkhIQjRISUlPc095bklTc1RFc1FXZzA4eTk3QkRBaHY5M3ZUQmMtV1NhZXVwVEZsUWIzTllubmVmbnppamllNExBQ1B1b2IwSHpOdmtLZnlLOTFkamRhcWlRTDNfbWpybmF6VVEwYTRzQQ?oc=5",
-     "fecha": "2026-12-17T15:35:06.000Z",
-     "resumen": ""
-    },
-    {
-     "id": "62608bcf653f",
-     "fuente": "google-yumbo",
-     "medio": "Canal 1 En vivo",
-     "titulo": "Atentado en Yumbo, Valle: murió una persona tras ataque con explosivos al Ejército",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPb2RMOTg5ZGZ1ZUpEVi1Ma0lUTjA4RGdaTGkwZW9WZmJOd3BhUGhyME43TXJiUFdBcEVFWnhfbThSbWxDSXA4cGpqTzA2Rzh4ZEM3Q2ZMazRjWE9wUUM3NlJsbmNuM0U2cXpaNlJqR0dDMnR4ekk0NllyRy1fZnlVX0NuMWJmWXljSHE2VXhQZ0o2UGF3RGZzcUhGc3ZjYk5CbkhmYVhUaHNXR1pNS0EtWW5TWGJ6YlFQYVdoSjVB0gHDAUFVX3lxTE5weFFIVUk5UEVNTS1aeTFVQTNYSVhNamd2bGU3OUIxdmpseHFabXltRktrZFFGN3FiWFRpV2RwTkg1bXE1aHM1dzdTdGt2NHplQzlEVEJnaWx6OHBYODVBWGR3XzR6RWJMZlhPTkxKTHMta0xFbkN6MUQtSjZ0TnBOdzVWeXVnNDBCSlVDdnlmYmx3MWp6aGx1YWN1aTEwOVdaU0JlWmJkc25yTDU4cGM0VENTYWs2NXN0TEljQ1pvWTZhNA?oc=5",
-     "fecha": "2026-12-17T15:23:13.000Z",
-     "resumen": ""
     }
    ],
    "medios": [
+    "El País",
     "Revista Semana",
     "Caracol Radio",
-    "Minuto60",
-    "Pulzo",
-    "El Nuevo Siglo",
-    "Infobae",
-    "Noticias RCN",
-    "La Opinión Cúcuta",
-    "CAMBIO Colombia",
-    "Canal 1 En vivo"
+    "Minuto60"
    ]
   },
   {
@@ -313,146 +226,6 @@
      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcGJ5NmJiYlFteVdSbzFvVmRSUW43a3N6Rlh1eGxadWVpLVQ3R1h2WVdzaUJCWV9nLTU1Yno1VTNKTDJYTndveTlwZ3pkTVlMTmx4dHlPRnNTN3BFTktpWVcweXZtaE9RdWl2bTNYRWJ3cWw0Z21iczlWZTdUQ0k4SHBmanI3NDQ3Ym4zcDVuQWZIdjJvNTJJ?oc=5",
      "fecha": "2026-12-17T20:30:00.000Z",
      "resumen": ""
-    },
-    {
-     "id": "c98d1adaca60",
-     "fuente": "google-yumbo",
-     "medio": "Zona Cero",
-     "titulo": "Brandon Stick Fiquitiva, el soldado asesinado en atentado con explosivos en Yumbo, Valle del Cauca",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTVpWM0h1OGlubmdDMzVnaUN4RGhpbHNlY3BHWEZyS0I0THl5SF9nVlY1UzZmZEQ2b0NwZEVGb0s2c2FEN1pYa19nRE84dHZaR0tMS0RxRk1WSHJkX2F1bG5US19yYlhORTlxMWYzNF9aYmdERno0cElkbGpfdEJBbVlOcmU5NWNEN2VOUENELV9BSGQ2NmpyN1BYQVgwd09NVG5iU0VrUG1FUXE2bVZFZXZQZnN2aXZETnc?oc=5",
-     "fecha": "2026-12-17T18:35:00.000Z",
-     "resumen": ""
-    },
-    {
-     "id": "3d14933d95b9",
-     "fuente": "google-yumbo",
-     "medio": "Revista Semana",
-     "titulo": "Este es el soldado que fue asesinado en ataque terrorista en Yumbo, Valle del Cauca: estaba prestando el servicio militar",
-     "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPMnBKakdDbUM0YzllTGZpVjdnblgtV3BpUDhQanAzWURZVW5wQkswQ3lDaXB3c1IyNTQxRzYxSkFiWkFXZGNHQkU0djlIRE9RSnlCc0luVkdWdTRBblMwcThLdnB4aEZ2UVNVeWxXdFhKSmxxNmtfTmRsZUVDcXRVSXoydWdma01aVnl6bG56YjVXM2xoVVJ1emNTWWZzWkNTMEpZbThTcEk4cWFuMW50OUhTeEN3OFNvUmIzdDgwYnhoOVZFZzNHQ1V5ZkxtMkVGWHQyWjlEX2x0MHdDZmNVNWR2WUxhODBTUm5ESFNUclZtQjM2QUxQWi14MEN0UU9W?oc=5",
-     "fecha": "2026-12-17T18:25:44.000Z",
-     "resumen": ""
-    }
-   ],
-   "medios": [
-    "CW+",
-    "Zona Cero",
-    "Revista Semana"
-   ]
-  },
-  {
-   "id": "bba349c6c87a",
-   "titular": "Alcalde de Yumbo reveló detalles tras ataque que dejó un militar muerto: “Estaban esperando el paso de la patrulla para detonar el explosivo” | El Colombiano",
-   "region": "Yumbo",
-   "fecha": "2026-12-17T18:58:01.000Z",
-   "items": [
-    {
-     "id": "bba349c6c87a",
-     "fuente": "google-yumbo",
-     "medio": "El Colombiano",
-     "titulo": "Alcalde de Yumbo reveló detalles tras ataque que dejó un militar muerto: “Estaban esperando el paso de la patrulla para detonar el explosivo” | El Colombiano",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNV3NKQ3BfTmh3czYwYjYtZ3M3TGU5al9uOFdxSjJmWHRoRlhVdGJFNlpaenlVSDJKNmtlRkxlWjhZUTV1UXEzdHJ4U1ljdUh2TWMycXFjTkJlYkE4Zy1wVWNadDhSUXZfa0VXa3JRbTBuVHByYzlCczRxdnQzY1dnZ2M2UVpBWmUyQklPSElWX2JvQlVYendtYW9lOC1WVzgwUFFF0gGoAUFVX3lxTE92V1pscy01eHEtMDBJaHRiNUFUUUI2VjBGaGpZSkVEczVfazhCREp3U19rOUpMWGNwdU1VWXQwODNjbDFCMy1qQks5bG9ZZlh0dG4yQjRmeDNYZGYteXBOVUR2NVVSYUpZNXBDWDFzMmNFYk9KMXhHZW1VZ3FZMFFFaVdPdFJYR0lGanFTRE5zbWlIOGZ2NjFHV3ZpR1hvQ3NPOW1vanJYUQ?oc=5",
-     "fecha": "2026-12-17T18:58:01.000Z",
-     "resumen": ""
-    }
-   ],
-   "medios": [
-    "El Colombiano"
-   ]
-  },
-  {
-   "id": "3d826b7bba8b",
-   "titular": "Ejército identificó al soldado fallecido en atentado con explosivos en Yumbo",
-   "region": "Yumbo",
-   "fecha": "2026-12-17T18:47:31.000Z",
-   "items": [
-    {
-     "id": "3d826b7bba8b",
-     "fuente": "google-yumbo",
-     "medio": "Diario del Norte",
-     "titulo": "Ejército identificó al soldado fallecido en atentado con explosivos en Yumbo",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPeHVuOFRnNUR3V3puYXo5NWhFRUZKWVhKWmlsV294VVMzazNjdld5SjctMWI3WHVaUEtKWHFVaDZORWpVYUo4ZzNCSmNZUk9YT0Yzd0VMcXZzYmdVT0I0SzhDQTNjdUxyRnRVY1FBYkhZdjFuSmFPOGhBdG1JMjZCMUdWZG9JclVNM294MFFtS1k2SERhRGljMWwwQ2pwMzE0em9GMWlITEhyVldjOXJCTw?oc=5",
-     "fecha": "2026-12-17T18:47:31.000Z",
-     "resumen": ""
-    }
-   ],
-   "medios": [
-    "Diario del Norte"
-   ]
-  },
-  {
-   "id": "416b2e145fc4",
-   "titular": "De La Espriella reaccionó al atentado contra vehículo del Ejército en Yumbo: “Van a pagar por la sangre de nuestros soldados”",
-   "region": "Yumbo",
-   "fecha": "2026-12-17T18:33:07.000Z",
-   "items": [
-    {
-     "id": "416b2e145fc4",
-     "fuente": "google-yumbo",
-     "medio": "Revista Semana",
-     "titulo": "De La Espriella reaccionó al atentado contra vehículo del Ejército en Yumbo: “Van a pagar por la sangre de nuestros soldados”",
-     "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNcWh3alZ0d3BTUkk4RkJpX1VUczAwaXFYN2lxcmlUUTA0dGphNkFBTU1lU3JleFhMRFc0XzQzTF9sdUZqRTZ1TGtvYVFkd1BaSWNCd3V5RkRsWXppVkhQaXFvRWtwTjNRQzUwUHN0VE5GTVZ4NEJTbUhQblBHWDZ6RDRTakxyUVBUY1FUdnJYRkwyUkdkM1ZTVndjV2ZhMXZndFZvMk8weVNpd1NTbUhRdjlDaTJOLVYyZE9zbVk2YnpVX1RkWS1sTjFTcWVuNWdoc2R3eWpzd213N1FkdWxEcENWc0ExUEw4UnNNWkZYR3N4a1VxNTdPY2hJRXZ1WkZh0gGGAkFVX3lxTFBSdWp3c2FOTDNEYnkwOVlxTzJURUQ1ZThDbm9YZGtGQllKa3NIaWNFRVNxVFE2RFpuVzJHYkRCU3FNYU5FVGd0MTZLQVJJQlkyZkdaLVA2SGhFck81S19mLV9yU2Z6UWl6WVlhMzBmVXZoQW9ORkhxQ2VzcFFmZV8yVy1OOE85QmJ1ajZ2YTJydmFyS1c0b2s0cjI4NGxoZU9ZZUpjWUVQY0VSa2phNXB2RXNCbUdrRHQ2TnF3NnUwaEptRUVnRmwtekVuSXA3bDRqUVpFMEtlZnRsdUdIOTJNMUl2bVZJd3piZm5qRzFHX2RGdkhSYTZZRTRUSGg2V3VrVFRKU0E?oc=5",
-     "fecha": "2026-12-17T18:33:07.000Z",
-     "resumen": ""
-    }
-   ],
-   "medios": [
-    "Revista Semana"
-   ]
-  },
-  {
-   "id": "e97581ca96d2",
-   "titular": "Atentado con explosivos cerca a cantón militar en Yumbo, Valle, generó repudios en la política colombiana: “No nos harán retroceder”",
-   "region": "Yumbo",
-   "fecha": "2026-12-17T17:46:00.000Z",
-   "items": [
-    {
-     "id": "e97581ca96d2",
-     "fuente": "google-yumbo",
-     "medio": "Infobae",
-     "titulo": "Atentado con explosivos cerca a cantón militar en Yumbo, Valle, generó repudios en la política colombiana: “No nos harán retroceder”",
-     "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNNkFwMmtuTUloSlBQbjh1Z3c1ckZ4VUVJelRzRVlVNnBRSlFmaG55OEh6Y1JfNVJPdENFaEhKa0xvMVMwcG10a1VzOUZhZS1rREJ4QVE2eWQ4aHJQcGtiVWhoVDdOeHdjUGJPbU4zblV1bktzT1Y0NnNtVmJVYlhGeDI0MG5SSDM4NkFpTUVJSEdJLUd4dm9BR1dLT3k0YmtqX2lsQ2RyZXF2amFzWkxnVGkydGVBUkstUHR5c2NqWXZnMkNNbXdTd24tR0ZKbHl0am1ZYlNNa2tBMDhqcVFYR2NZN1c3S1NxUUJWbXhmSXN2SDJpbWc3eDhxY0gwbldwakHSAZwCQVVfeXFMUER6QjVUNnJ2SkpVaVVERExEUVZtYnhCTE41WE9YOEU0OXRET3FBeHB5Qm5SOUVCUEdBVkRwRkNXZnA1cUhoQnRJalp1Q1dOTG5fa1JmZXQ1eklxVzVKaTZxVTFGeW9FLThYYjRTSjI1dTdCMEtkclRQYnQtaEduUDNwRVZ2SFVGTW5iUk1aUmhsTjRzOFphbXBPQTFfajJDWkNwVnJtMmdxS2c2VlBLZ191b0FXWVVnSkJyQU1Tb3EwWVI5VlZ1ZlllYUFYdGw2U2IzcGt1dzhFX2dTSUxMNnhqc1dWRV9ER21YNVhHb1ZjdXprQVFmUUNJUUdpMHhnWDlkYmVUbk1vVE01SFI4UlJ3VnJiY1BpMUx0OEo?oc=5",
-     "fecha": "2026-12-17T17:46:00.000Z",
-     "resumen": ""
-    }
-   ],
-   "medios": [
-    "Infobae"
-   ]
-  },
-  {
-   "id": "8f5dc5fb0ff1",
-   "titular": "Pacto Histórico en Yumbo: el dilema de traducir votos en la Alcaldía",
-   "region": "Yumbo",
-   "fecha": "2026-12-17T17:28:00.000Z",
-   "items": [
-    {
-     "id": "8f5dc5fb0ff1",
-     "fuente": "google-yumbo",
-     "medio": "Diario Occidente",
-     "titulo": "Pacto Histórico en Yumbo: el dilema de traducir votos en la Alcaldía",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQlUtd0laaUFFNVZSMVItX2o4M09FVkJ6Q0lRckpmTnV4cy1KZlNCd3RJSnFKOEdaeUVnNUJ6eTdPOU42ckNxZGx5MHhWSjVRT05MQllsVEtsMHZkeWVhWWstb2U2OGx6UW12a1NkNmdlTFZKM016b0FVNGdGMktIR25tZVBpOGpUU1hIbXhXYkE3MnVXSTRqV1NyRdIBpgFBVV95cUxQSU4yZjBsaUJOb0J1UHh4ODVnZ1VBMzZZbGdOdFRiQ0lEdVR5andySGRyR2NtNnFMVXJldVdvTVNkNnAtUzlYNnBLbUxMVm91V0hrTWdWM1dwRnd0OE5yMGRxQmc4dkY4amRtZXlRemhuZ2QtUFhHR1pkbGdHbmN6bW5sVXFkRDFDV29uM0VkS0gzY0RRdjgyQWh6UFJoUGFadEQ2QWtn?oc=5",
-     "fecha": "2026-12-17T17:28:00.000Z",
-     "resumen": ""
-    }
-   ],
-   "medios": [
-    "Diario Occidente"
-   ]
-  },
-  {
-   "id": "78370be9d4a8",
-   "titular": "“No sabíamos qué pasaba”: vecinos de Yumbo cuentan cómo vivieron el atentado",
-   "region": "Yumbo",
-   "fecha": "2026-12-17T16:45:00.000Z",
-   "items": [
-    {
-     "id": "78370be9d4a8",
-     "fuente": "google-yumbo",
-     "medio": "CW+",
-     "titulo": "“No sabíamos qué pasaba”: vecinos de Yumbo cuentan cómo vivieron el atentado",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZjhhY1hOTW9meWZFUXFhVjZLbkNZSVpwOTBaaXBob1J2T2JQbFZ3amdSdExLSS0zZ3E5QVlfUGFnLWFVWnZSTndjeXByS3ZqUFhLWmVWTHFVTzR6d3VxVmVmelRmZklMX2lPLURkQjljRW1hUWgxd0F4Q3BfTXpkMWNtbnFtZlV5RTc0Yg?oc=5",
-     "fecha": "2026-12-17T16:45:00.000Z",
-     "resumen": ""
     }
    ],
    "medios": [
@@ -460,30 +233,50 @@
    ]
   },
   {
-   "id": "c411465123d1",
-   "titular": "Un soldado murió en explosión contra camioneta de la Policía en Yumbo",
-   "region": "Yumbo",
-   "fecha": "2026-12-17T15:54:55.000Z",
+   "id": "eae1669e5c79",
+   "titular": "Novedades musicales: Feid y Álvaro Díaz, Guayacán Orquesta, Discos Fuentes y homenajes a Cali lideran la playlist decembrina",
+   "region": "Cali y Valle",
+   "fecha": "2026-12-19T18:46:40.000Z",
    "items": [
     {
-     "id": "c411465123d1",
-     "fuente": "google-yumbo",
-     "medio": "La Silla Vacía",
-     "titulo": "Un soldado murió en explosión contra camioneta de la Policía en Yumbo",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOTFzS19zRk1razFKY053WEF5Vlcxc29Ddmk2czl3VF9WX1hSWFQxbmN0R1VMZTl6NGpTdEJnX0ZXWmg3ZmtpRnV3OWJkS3AyM3VBWEI5ZUlGU0JoUXY3dEpBMkdXRE1vVmlEZ01Ec1I0UmhVVTVTckR1VWNpUW4wRW1LUk5STUJuRGtQWlQ0SlhDS19qREJtcW41eFpiRnRxeXZhd29rT3hZbDQ?oc=5",
-     "fecha": "2026-12-17T15:54:55.000Z",
+     "id": "eae1669e5c79",
+     "fuente": "elpais-cali",
+     "medio": "El País Cali",
+     "titulo": "Novedades musicales: Feid y Álvaro Díaz, Guayacán Orquesta, Discos Fuentes y homenajes a Cali lideran la playlist decembrina",
+     "url": "https://www.elpais.com.co/entretenimiento/novedades-musicales-feid-y-alvaro-diaz-guayacan-orquesta-discos-fuentes-y-homenajes-a-cali-lideran-la-playlist-decembrina-1940.html",
+     "fecha": "2026-12-19T18:46:40.000Z",
      "resumen": ""
     }
    ],
    "medios": [
-    "La Silla Vacía"
+    "El País Cali"
+   ]
+  },
+  {
+   "id": "57db10fba176",
+   "titular": "Cayó hombre por desaparición de Dilan Campaz en ofensiva anunciada por presidente en Buenaventura",
+   "region": "Cali y Valle",
+   "fecha": "2026-12-19T18:31:06.000Z",
+   "items": [
+    {
+     "id": "57db10fba176",
+     "fuente": "caracol",
+     "medio": "Caracol Radio",
+     "titulo": "Cayó hombre por desaparición de Dilan Campaz en ofensiva anunciada por presidente en Buenaventura",
+     "url": "https://caracol.com.co/2026/12/19/cayo-hombre-por-desaparicion-de-dilan-campaz-en-ofensiva-anunciada-por-presidente-en-buenaventura/",
+     "fecha": "2026-12-19T18:31:06.000Z",
+     "resumen": ""
+    }
+   ],
+   "medios": [
+    "Caracol Radio"
    ]
   },
   {
    "id": "1759e5087fcb",
    "titular": "Once Caldas vs. América - EN VIVO la gran final de la Copa BetPlay: minuto a minuto del partido en Palogrande",
    "region": "Cali y Valle",
-   "fecha": "2026-12-19T14:54:40.000Z",
+   "fecha": "2026-12-19T18:27:15.000Z",
    "items": [
     {
      "id": "1759e5087fcb",
@@ -491,25 +284,70 @@
      "medio": "Infobae Colombia",
      "titulo": "Once Caldas vs. América - EN VIVO la gran final de la Copa BetPlay: minuto a minuto del partido en Palogrande",
      "url": "https://www.infobae.com/colombia/deportes/2026/12/19/once-caldas-vs-america-en-vivo-la-gran-final-de-la-copa-betplay-minuto-a-minuto-del-partido-en-palogrande/",
-     "fecha": "2026-12-19T14:54:40.000Z",
+     "fecha": "2026-12-19T18:27:15.000Z",
      "resumen": "La \"Mechita\" se llevó la ventaja en el juego de ida disputado en Cali y ahora tendrá que viajar a Manizales para jugar ante un \"Blanco Blanco\" con la necesidad de empatar la serie y la motivación de su gente"
     },
     {
-     "id": "8820c53346ea",
+     "id": "f961f1d31657",
      "fuente": "google-cali-valle",
-     "medio": "Infobae",
-     "titulo": "Rueda de prensa del América de Cali en la previa a la final de la Copa BetPlay ante Once Caldas",
-     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPS1JVM2wwa1RTUWJMdjdNa2VZR1FJYUF5VFl0ZTRuTy1SV3owNWo2cHdkV2pwT29lN3NxcFF2aXNGZFprVUF4TzQ2NjdPdlBINGtldnR4QkgwMkxIejNDWEtCbzRIdFZjMGhZR2dkUTdxRElGQ3dEQ19JVS1wX0hXVVM2eU50ekoxaXFrdjIzd3IxRkkzcm9WYXFQb05TQnpQUHVjbTFITGR1MWppZmVqbXQtQzBYS1I1SE10c2xrbHY1aW1PUVQ0akdiOVZHVVJsRlpkVVlMelhFS3oy?oc=5",
-     "fecha": "2026-12-19T13:10:27.000Z",
+     "medio": "Facebook",
+     "titulo": "La Patria Manizales. . El Blanco recibe hoy al América de Cali en la final de la Copa BetPlay, con la ilusión de conseguir su primer título en este torneo. La serie está 1-0 a favor del América, por lo que el Once necesita ganar por un gol para igualar el marcador global o por dos para quedarse con…",
+     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQeU9RQnpRMW14X0ttTGxqS3AtNy1MLWF4WHFUYk9UUkRmdFBSVDlkMVZ4b1Vrc1Zhc2FNV05nNnRhcDJVY0wtYThBc3RBR3lFc2VlNnF1eGYtU0VTX01TRmFfRURDMUNQVmxTUlBIT2tWcHdpWERtXzlzeTlmV09EYkdiWXl2b2hpQkZha0NLX3Y4SXRfZHVYa0p3UXl4M2JUcW1FbFBlZlBpTlNIdWVZUXJyYWFqaUtMRmtMN1F6cU9HTjdUREJacnF0OGNPWWV6LUpiSGVNbG53RDVVSEdRa2JoM3lsN0tFWnc?oc=5",
+     "fecha": "2026-12-19T18:27:12.000Z",
      "resumen": ""
     },
     {
-     "id": "58dba54140f3",
-     "fuente": "caracol",
-     "medio": "Caracol Radio",
-     "titulo": "Once Caldas vs. América HOY: hora y cómo seguir EN VIVO la final de la Copa Colombia",
-     "url": "https://caracol.com.co/2026/12/19/once-caldas-vs-america-hoy-hora-y-como-seguir-en-vivo-la-final-de-la-copa-colombia/",
-     "fecha": "2026-12-19T11:49:41.000Z",
+     "id": "52bf335d3f53",
+     "fuente": "google-cali-valle",
+     "medio": "PrimerTiempo.CO",
+     "titulo": "América de Cali confirma sus convocados y tres bajas para la final ante Once Caldas",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSUJYajk5Zk5BVS1jc1g3RjIzcnB1cnJwNTI5UHlGbUdab0E2X3VWdUNfQlc2aXlsd3k1X0hDdkVGM1NLMjgtSHFhcnFUdzVBRjFBN0swYnlTdmx6OW5yRWNvRzVLcjN1TDE0V2RubkkxbE5uSDJTU2xmNlBfNHFXck9ZZTdFUmJfZGlXcE5fNVY1SndEZHNrT1ZHU29tNThzaTBxY21qZGtwNzlrVGdmbDBKd2pBQQ?oc=5",
+     "fecha": "2026-12-19T17:15:08.000Z",
+     "resumen": ""
+    },
+    {
+     "id": "fefd4854c4c8",
+     "fuente": "google-cali-valle",
+     "medio": "Futbolred",
+     "titulo": "Once Caldas vs. América de Cali: la inteligencia artificial pronostica quién ganará la Copa BetPlay",
+     "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNNG80bTQybTZNSFpucFlqdWxfWjJRSWx1VGN0ZEJsY2pKSEhRLW9PanhjWWszdUpSUzJhUUxEOEh2V2t1UG16VGpNcjE5Y0pZVXk1UFJ1Tzczbk5qUVUtUmR0OUVyOHJvNkRTNlpWZ3ZlMDZ3Vy1vUk14NkxEcm1DOGtwVEYxVXBmZFNFbWNmdzFEdnJDWERJV3FlSlFucExkQXJRY2tBZXhTT1NrYlVPOUVqeTZEcTVtajNMSkxIaUhKQWQ5Zzl5TDh0VnNVaDNMMGxwYWIzeDZmaUhvRWxmWXpuNllpc09HUEJfaXFCMWloZTTSAfgBQVVfeXFMTTVnbHZQT0JaSFBxQ2REejU1WDRiaDhMRHBjR01ZQXNoUlR4cldMWVZ0NWEybThsT1hWU0tTSmRjNjVvMnh6NFI0UGNuVU84QmRNM2xRY0ZCbUFFdXo1d2cyb1Rvd0Z2MU1tTEZHZ0tZMGY2RkxvVERLTnk3ZWs3WmU2dXhBUHFIaWV5OGZBRVNNZUxqZjVoS1dTZ0lTeXZGS3RrTk9KOUtIbnRVOG9tRktaaEVYTGhWampwNzZnMUtWbFp3UENjcEtuUmpHZVVvanFDT1VVYTNuVlhEUDhOTXoxY3VyYmVhbGY4VGU0SlBFbXhRb2NQaFI?oc=5",
+     "fecha": "2026-12-19T16:03:05.000Z",
+     "resumen": ""
+    },
+    {
+     "id": "24862b750ca6",
+     "fuente": "google-cali-valle",
+     "medio": "El Deportivo",
+     "titulo": "América de Cali presentó sus convocados para la final ante Once Caldas",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdXJqOFR5Q2tkX3VXNzN6clJMSjhISUU3YWVHQXdvVkFiMnhjSXFHOGlyTi1VaVlUSDlvemd6anVINlFPTHh2OFJNRkdSME5tTl9rNDlNV2dqTVFBOTVkY0dYVU40dTUwa1U2YkI4Qy1Ga0tHRG9ic1Q3SHpjTWxWXzdkc0NEU3dYMFNPMUpXc29JbjNVRDFSS0VJU0w1LXZEQ25RczFzQ3kzRXNBNDV1QmpCaWt5emM5?oc=5",
+     "fecha": "2026-12-19T15:45:05.000Z",
+     "resumen": ""
+    },
+    {
+     "id": "c60dc12a986e",
+     "fuente": "semana",
+     "medio": "Semana",
+     "titulo": "🔴 Once Caldas vs. América EN VIVO: alineaciones y últimas noticias de la final de la Copa BetPlay 2026",
+     "url": "https://www.semana.com/deportes/articulo/once-caldas-vs-america-en-vivo-minuto-a-minuto-de-la-final-vuelta-de-la-copa-betplay-2026/202611/",
+     "fecha": "2026-12-19T15:37:11.000Z",
+     "resumen": ""
+    },
+    {
+     "id": "bb56b896819d",
+     "fuente": "google-cali-valle",
+     "medio": "Win Sports",
+     "titulo": "Once Caldas vs. América: horario y dónde ver EN VIVO la final vuelta",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSzdaTkpGWnFha0tidzFWT09lbV82VFR1OW5XZnQzWGVPR0xCTmFpMGlCWkpMYzNhbGVtRmxSOE9PX1I5UHliQ0YzWWRaTkNTZ3NSN0d1RHB4eGNXaGJGRjVCNEFsZGN3RVd3U2NQQ0RpbE1pMUJ4NXRMNkF0bFN3ZXphSkJTODV1ZXZBR2dPcmZfUjhSZ2VEcVB4VjhLd1ZQM0p1dGxCMmh6LUwtZTdlejJtTkhnaUZOa2pZdk5xTlBscWs?oc=5",
+     "fecha": "2026-12-19T14:13:29.000Z",
+     "resumen": ""
+    },
+    {
+     "id": "07db5383a0b2",
+     "fuente": "google-cali-valle",
+     "medio": "Radioacktiva.com",
+     "titulo": "Once Caldas vs América de Cali: hora y dónde ver la definición de la Copa BetPlay EN VIVO",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPNUtiZ0tLckxfTnF4Rlp6dWQ4M1lYMVcxeUpQMExHNy1uajI1WUptamhMeFJwOGpKT2hVd2NzZTczRHhrSFRKOGRpcmI3dkxiVDdhTTJhSlRneVhJbXkzMk0zZ0dld3pvS3BRWXJRNnpLR2pqbFN5Y3hQQXRkLTVkR0hnZnJvejI0LTViWTQ0enNUUUN1Rjg0LUJ1RW9vX0toWGxLNGlVZHNLY1dDQXdaak13UExKbk5CdVRiaEw5RkI0czFaTGg5UE5vZkJCbDTSAdQBQVVfeXFMT3RxMm5fNTdZUnloMldyZkxnQmRkQW15UTdpTlJqMnRyVExRV20yRGRzblVHNXNYbzRRaTZsVDh1Vlg1N0VRc0pCWk1DeDB3TXdKeC1ab3RLZ2hsQUFIX2NRMU0xZDdjNWt6bmRDWDZrR3hDWVZJU2Q0TmRXOWRBREZEQkZ4azlEd1pmOWpjUUtWUGgxQzEtV0U0eWR0UmpBNlgzcEZkZlYxTzBnQ3l3VmtldUhfamQzYW56YXV2RVlOTFN5YmhfeGVmSm1aTzF2bHd6UVc?oc=5",
+     "fecha": "2026-12-19T13:00:57.000Z",
      "resumen": ""
     },
     {
@@ -519,15 +357,6 @@
      "titulo": "Once Caldas vs. América de Cali: IA pronostica marcador y campeón de la Copa BetPlay",
      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQczEtT0NtZjlac2d4MFJmT3JxMGdQTkFfb0VtdF9Dck5YbFNZRktPMVNqMGhNQTF2dGs0Yy12OEZJZ0lkSkM5b3h5bnltUC1iSmszX00wbGpmYklkU0VMcEN1TzAtZnJOTlRnLThodGdmRFpieHVuSm92VWpCdzUwbkJPSzNKMXNJUFI0MkNXNGo4YlU2Mi1yb3R6bUxGdWM3WEkzZjZyUGg4THJleldCNkI4NFdiUDhNdzhScTNNUExhblQ2V2hxbEtnTdIB0AFBVV95cUxNZHBHN3NQUlRPdFpJS29lNWpHVDBRd1BraVlLbjloUmEweV9FSm1uQVMxc1pSRmMweEM0MGpxMVRzSDdkTUp6dVhkd19uZUltT0puVEtjSW9oNzlFdFJpcy00V3pRWEVFcUEzQnJ4emRLVUJ1U0F4ZHJQdTRhQjV1ZEJJTFZiRFg4ZVpXV01nN21DUWwzSHppdW9WdjY0eVVKWEJRN2JwRTU1TW1qZGY5Y0xJQlZfejNBMWhtSXc5TU1wVThaRVQ1UTVJTG9QUG5R?oc=5",
      "fecha": "2026-12-19T11:03:42.000Z",
-     "resumen": ""
-    },
-    {
-     "id": "16c90118fbab",
-     "fuente": "semana",
-     "medio": "Semana",
-     "titulo": "Once Caldas vs. América de Cali: IA pronostica marcador y campeón de la Copa BetPlay",
-     "url": "https://www.semana.com/deportes/articulo/once-caldas-vs-america-de-cali-ia-pronostica-marcador-y-campeon-de-la-copa-betplay/202600/",
-     "fecha": "2026-12-19T11:00:00.000Z",
      "resumen": ""
     },
     {
@@ -549,12 +378,12 @@
      "resumen": ""
     },
     {
-     "id": "31dfbb778f7e",
-     "fuente": "google-cali-valle",
-     "medio": "El País",
-     "titulo": "Once Caldas Vs. América de Cali: hora y por dónde ver la final de vuelta de la Copa Colombia 2026",
-     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPcUxtUzJlcVFBSUFJd25NdWxtRm1PMlNjU0RIaVU5TGlHY3FBaWhKbzRBdW1vZjBqU2hfaHNUQnVCakpTMG5vSmtGVHZ6Nk1rS0tRcnE0b1J3eHlzN1FJN2VlNGhPVUZIZzVPLTBsbzhfZ21qay1taXBUcUVPTzI3MkgxMXBnWU14dUJGMm0tcWhYOU1sWGFTalJzYThfNzlmZkFJV0lYV1VwWmN6ZGNGeEloMTlraW5HOUpjampYeG9pUk1sSVZKYVRwc1FiUnBUYU5GblZ5MNIB3AFBVV95cUxOSURMNTFBMXBtUmg3bGkwaVFEMHcwWWNZOGltUEdkMFJZZV9GTEJ2MHVaa1FGRG5XU1lkNDA5d3M0VXBBWjJCc3JONnJhd01NUFBjY0N6Zy1Yc0xDX3RIOGdsa2hKTXZJSGVPMDdXWlg5R3JlbkdsQkVrN3ZOV0dEMFlvbTc5TU5EajRteGh5VWg0MVBKR0NXOWEyRW8zTkxERzRsbzluRjRRQXhSajVUUk52ck5zM1haVUY1Y3RZZnJkdVNaRm13ZDJVZzZVU3BHNVBsbkEzWGhZeTln?oc=5",
-     "fecha": "2026-12-18T20:47:38.000Z",
+     "id": "cd7442a9d18a",
+     "fuente": "google-colombia",
+     "medio": "Win Sports",
+     "titulo": "Once Caldas vs. América: árbitro confirmado para la final de Copa BetPlay",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPTldIMHF1d2t5R3VPdVc0eTJMZzcyX0lzM05sNGUtZ2NCNlk3UTAzdjJNR0VRLXhfdXlfcUVmTkRhSTA4SzA5UnJXNExwMURMOXJjRnlJejZtUXN3SUVtbFlYdWd4TExyUEFpWEVGUVJuVERwT0NYcHl4ZDNfb3MxbUdqNnBKcDhIRDRadkpQaFNFeF9Dc3RlSFVKcFNGekQtdnBhRFR5Q3Y3NkVvRHlZQkJ6cnNnNUdxSDFXUjJTN29FS2VhaWlmTUxn?oc=5",
+     "fecha": "2026-12-18T20:38:40.000Z",
      "resumen": ""
     },
     {
@@ -578,13 +407,346 @@
    ],
    "medios": [
     "Infobae Colombia",
-    "Infobae",
-    "Caracol Radio",
-    "Revista Semana",
+    "Facebook",
+    "PrimerTiempo.CO",
+    "Futbolred",
+    "El Deportivo",
     "Semana",
+    "Win Sports",
+    "Radioacktiva.com",
+    "Revista Semana",
     "AS Colombia",
-    "El País",
     "90 Minutos"
+   ]
+  },
+  {
+   "id": "e1dd4f862a1e",
+   "titular": "Alcaldía anunció la habilitación de los grupos tres, cuatro y cinco de Transmilenio de la Av.68",
+   "region": "Cali y Valle",
+   "fecha": "2026-12-19T18:17:13.000Z",
+   "items": [
+    {
+     "id": "e1dd4f862a1e",
+     "fuente": "larepublica",
+     "medio": "La República",
+     "titulo": "Alcaldía anunció la habilitación de los grupos tres, cuatro y cinco de Transmilenio de la Av.68",
+     "url": "https://www.larepublica.co/economia/alcaldia-anuncio-la-habilitacion-de-los-grupos-tres-cuatro-y-cinco-de-trasnmilenio-de-la-av-68-4550688",
+     "fecha": "2026-12-19T18:17:13.000Z",
+     "resumen": "Los beneficiados serían los usuarios que se movilizan desde la avenida Ciudad de Cali o la avenida de Las Américas hacia la calle 26"
+    }
+   ],
+   "medios": [
+    "La República"
+   ]
+  },
+  {
+   "id": "065f5af3c662",
+   "titular": "En Feria: Cali se Viste de Salsa y con grandes románticos de la salsa",
+   "region": "Cali y Valle",
+   "fecha": "2026-12-19T17:44:51.000Z",
+   "items": [
+    {
+     "id": "065f5af3c662",
+     "fuente": "google-cali-valle",
+     "medio": "El País",
+     "titulo": "En Feria: Cali se Viste de Salsa y con grandes románticos de la salsa",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNlE4Z1oyQW05ajZ1YkZSSHZ0Zld5TmlDRmF1RGFBQjMyMHdJeE1lRk1meVV6aXVLZV9acU1qQzVyMWJkNjFDeTZ3U05nOGlsWFpleGRiWXNKbUpVUjhnMmlpamJFb0stamNoYkdybEJHTFBfSC03aTdLS0FHWTNSamc3ZDRwN0FER3hDZlVGMFpnb2dzNW9pbURzbVlwblBYRm5XZ2hLeXB4QTJjTEZ6M09JZC1vbzJjRkdxSdIBwgFBVV95cUxPSS1xUWZIRlR4c3paOXpHZFNOSFdDUFFNTTRZZ191UVVnZkN2MFdhV3drWW1CYlMwbEc5QVJYWWJ1STgyZUxKN1plNExvRnJIN1pNYjE1bXBNcHFJNTJ3dDVEMmJlS3FnU180bjV0MGNpODNRb01iX2VibHNTRDZqRkxiOE84Y3BEa2hEUE9iZndvQXVJYmFRSFBOQUVQRU9pSXkxdU1naE5jeHRaTjZMcjhmZV9wQ1BnQTE1UllxR05Wdw?oc=5",
+     "fecha": "2026-12-19T17:44:51.000Z",
+     "resumen": ""
+    },
+    {
+     "id": "6a9200708da3",
+     "fuente": "elpais-cali",
+     "medio": "El País Cali",
+     "titulo": "En Feria: Cali se Viste de Salsa y con grandes románticos de la salsa",
+     "url": "https://www.elpais.com.co/entretenimiento/en-feria-cali-se-viste-de-salsa-y-con-grandes-romanticos-de-la-salsa-1951.html",
+     "fecha": "2026-12-19T17:44:51.000Z",
+     "resumen": ""
+    },
+    {
+     "id": "e18e9f0c7d50",
+     "fuente": "google-cali-valle",
+     "medio": "La Nación.com.co",
+     "titulo": "LA NACIÓN en la Feria de Cali",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBveVBTUlpPZVpxMlhrWjhzQXZaYVR0VWJ5WFJ6R0FNWUFWNVNFa21QZkQteFFEOFVzc1kyMGdnSmNXYkpTbjBZUFZNNlNlTGpxbDNrZUd5UGVLcnlWazlaWlZFMlZvMnpxVGc?oc=5",
+     "fecha": "2026-12-19T10:32:34.000Z",
+     "resumen": ""
+    },
+    {
+     "id": "15c9d1d556f6",
+     "fuente": "google-cali-valle",
+     "medio": "El Tiempo",
+     "titulo": "Feria a la Arena encenderá el fin de año en Cali con cuatro noches de salsa: así celebrará la Arena USC sus dos años",
+     "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOa2s1THVPWDlwNlJHcGZybTRjZFloQlAxSXdob3NJb2JkU2RTU2liOGFBRkIwSlNUNC1hVXFKajJmN21MR3dSczVGWjM2WnFTRlgxQ3BEU2FIRHZBYjBxZGlCTUgtcERDUi02OEpzamxsSWNQR1NEMkEtaXJsaTAySmF2OGUxZ3pLbmxkaUU4WWVQdTFvdmJoQkgtVnhZWVBkVTM0cEpEb3U5azBqdk5uUnNaNjlaaFl5T3A4RHp5M1EwQ3dua0FhcDRLd3AxU0tsYVp4NUx1YjlQM3d6Q251VUlUd1ZJakctVEV5S3dYbHJJWS1T0gH6AUFVX3lxTFBCZTBOd3JRM3N3YXFPVVVQMUswMHpGbERvNHUySER0WDVQMDZQZjNTdEdmcDFHNnBVb3ZpcGk0Ymp5REE4ZUIyMm5QY2xiWHdwZUxSWnhCVTFUQUVEN0dPUnJHN2N1M1dsZ0ZOR1lGVHpHWEl4SlNGSHUzdWtLUTl1UzBXQmlwTTJlTUdHcnBFVmFTS3Ytay1Yek5pV3VsNVl6T0JjUmdYYkw2VWRMcEpFaEh5Y29YYW9UNVl4dnFITmhjWkxzZFUtX2N2bHRqZ1FScUd5TFRtWTA4Z2RORDkyR3MzMWY4UjBheFVfZFBNdkExSV9kN2VReXc?oc=5",
+     "fecha": "2026-12-19T02:55:28.000Z",
+     "resumen": ""
+    }
+   ],
+   "medios": [
+    "El País",
+    "El País Cali",
+    "La Nación.com.co",
+    "El Tiempo"
+   ]
+  },
+  {
+   "id": "7c807efe5402",
+   "titular": "El delantero de Selección Colombia que se pelean Santa Fe y Deportivo Cali: ¿quién ganará?",
+   "region": "Cali y Valle",
+   "fecha": "2026-12-19T17:11:25.000Z",
+   "items": [
+    {
+     "id": "7c807efe5402",
+     "fuente": "google-cali-valle",
+     "medio": "Minuto60",
+     "titulo": "El delantero de Selección Colombia que se pelean Santa Fe y Deportivo Cali: ¿quién ganará?",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZVdMWHk3NVhlZHRyZkRSdkdkeWd2UHlNRzdZbE5xVUVZRlh5RnlIZTBtcld4Z2FsTVNZem1Nc29nMnZmai11UFcxOUN5SFpoV2NTV0FhWlk2dTZ0cGF5NWdqXzQ1NkZ6bGdPbmpjWkJtbUtwcm5wUjhIOW5pQ3Z6WGdpblAwWURYYTRZcVNFMnRodVFGeTEzVnBLZTRYUQ?oc=5",
+     "fecha": "2026-12-19T17:11:25.000Z",
+     "resumen": ""
+    },
+    {
+     "id": "f02f3feeaa18",
+     "fuente": "google-cali-valle",
+     "medio": "Revista Semana",
+     "titulo": "El delantero de lujo que se pelean Deportivo Cali y Santa Fe: vuelve al FPC para 2027",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOVVBLT1JBd183dFhhQVQ0eGdJTmNUMzBqUVlIb2J6ekMwTng1a1NiZkloa1VMX2ZYYUhwWGhvVExFZmNBamlOTVVkeDluS3FjOHh4ZGZFMW4zVDN5ZkE3b2tEVGtVUmd2akpURHp0TE1WNlZPQlNVX29OODl1MHFKclJyZWNCWXZfRlVydFZEbUNHYkZqdksxVWh6T1pTX3RZTkpSLW5hTkxOajR4UUFPM1F3SWpuYVdPU1k5YnJhMzVHS0ZtYzR4akh1YWlvYWFucTZ4dGNn0gHbAUFVX3lxTE9QVEJiYWt6TUpaODRlT0hWZnlrWllpZDVQVy1nX2dRV2xDOUlETXdIZ0lnYmlIWGlTbzNwZmZmYUxCZW54cWJ5S01laE41cVRRYk1yVGVJekx2ZXREdXpQY3NqTEhGWDFOUTl5ejFpZUFvTllFRkdFZ2ZNdFRHMmt0akRYaW9vZFVEZ1F1YnljcUFpQWJ1VmlUcHp3Smk4UTZHazJRRmdObnZoSlNDT3ZKdkJjR1hhY2s2cnVmdndWcnZoUHRFdnQ1UGpSUXN4MzVHc0tqZ2t0cUhPNA?oc=5",
+     "fecha": "2026-12-19T12:53:01.000Z",
+     "resumen": ""
+    }
+   ],
+   "medios": [
+    "Minuto60",
+    "Revista Semana"
+   ]
+  },
+  {
+   "id": "bb2d45c5cea5",
+   "titular": "¿Deportivo Cali contará con Juan Dinenno para 2027? Esto se sabe",
+   "region": "Cali y Valle",
+   "fecha": "2026-12-19T17:03:40.000Z",
+   "items": [
+    {
+     "id": "bb2d45c5cea5",
+     "fuente": "google-cali-valle",
+     "medio": "Win Sports",
+     "titulo": "¿Deportivo Cali contará con Juan Dinenno para 2027? Esto se sabe",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOLW9Pa2FPcElCOFE4dFJEbzlaLU9YU2trMjNYazNmQ0dOODVnQjN1SGNyeVQ4UWEwVEdTRm8yUE5GWDZoRjI1cUNrMjNrbzkyeFY3WVBjT09rNEtFTnR4eFdTYlphT1RsR05oRmVMLXlMV01CR1hKMTQtV3RncGxuWHZWa3JIOXdrR3QwYmVRMnhaWWhYTGRlcGxOcW1Zbi1xeVo2T2U1cmpBaW1ZSkFBdXdZNmNEVElJaEpaSnJn?oc=5",
+     "fecha": "2026-12-19T17:03:40.000Z",
+     "resumen": ""
+    }
+   ],
+   "medios": [
+    "Win Sports"
+   ]
+  },
+  {
+   "id": "114bef3a474c",
+   "titular": "Video | El golpe a cabecillas que quedaron en Buenaventura luego de caer 'Diego Optra' y 'Mapaya': megatoma ordenada por el presidente De La Espriella",
+   "region": "Cali y Valle",
+   "fecha": "2026-12-19T16:34:06.000Z",
+   "items": [
+    {
+     "id": "114bef3a474c",
+     "fuente": "eltiempo",
+     "medio": "El Tiempo",
+     "titulo": "Video | El golpe a cabecillas que quedaron en Buenaventura luego de caer 'Diego Optra' y 'Mapaya': megatoma ordenada por el presidente De La Espriella",
+     "url": "https://www.eltiempo.com/colombia/cali/asi-cayeron-los-cabecillas-que-quedaron-en-buenaventura-luego-de-caer-diego-optra-y-mapaya-megatoma-ordenada-por-el-presidente-de-la-espriella-3610629",
+     "fecha": "2026-12-19T16:34:06.000Z",
+     "resumen": "En el marco del plan 'Buenaventura renace segura', 420 uniformados de la Policía y la Armada ejecutaron 10 allanamientos que dejaron 21 capturados."
+    }
+   ],
+   "medios": [
+    "El Tiempo"
+   ]
+  },
+  {
+   "id": "3613c2846374",
+   "titular": "Cali proyecta la llegada de más de 450.000 visitantes en diciembre, con la Feria como protagonista",
+   "region": "Cali y Valle",
+   "fecha": "2026-12-19T16:24:10.000Z",
+   "items": [
+    {
+     "id": "3613c2846374",
+     "fuente": "google-cali-valle",
+     "medio": "CAMBIO Colombia",
+     "titulo": "Cali proyecta la llegada de más de 450.000 visitantes en diciembre, con la Feria como protagonista",
+     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQWDl5SzVxVF9zSzJyMTNUcTlPRXFFcWFmaXNpVjJxaDNGWnV4bngtaVd1TEQyY2Y0bG5JSVFQdnFwbzluODRBUGFJQUNrSXhtWjRlbHVOREZWajZNbUhJanI0aURTVlhjMXdfQUpBNS1VMU0tQ290NE4tQk02MDRIRmtHRmJlWkc2Q3MyMHM1VmJ3WVk5ajh0RzhybHlMVnhBQzJiLW1oVHlhVFdrZ1o0Q2hQeElwVU9obVQzTExWTEk5RWcxM3VJLWt5bG51ekxwLWxSUnQ3d19zczZrWEt0dGR3?oc=5",
+     "fecha": "2026-12-19T16:24:10.000Z",
+     "resumen": ""
+    }
+   ],
+   "medios": [
+    "CAMBIO Colombia"
+   ]
+  },
+  {
+   "id": "b087348722f8",
+   "titular": "Ofensiva contra Los Shottas, Los Espartanos y otras bandas deja 21 capturados en Buenaventura, Valle",
+   "region": "Cali y Valle",
+   "fecha": "2026-12-19T16:01:44.000Z",
+   "items": [
+    {
+     "id": "b087348722f8",
+     "fuente": "elpais-cali",
+     "medio": "El País Cali",
+     "titulo": "Ofensiva contra Los Shottas, Los Espartanos y otras bandas deja 21 capturados en Buenaventura, Valle",
+     "url": "https://www.elpais.com.co/colombia/ofensiva-contra-los-shottas-los-espartanos-y-otras-bandas-deja-21-capturados-en-buenaventura-valle-1944.html",
+     "fecha": "2026-12-19T16:01:44.000Z",
+     "resumen": ""
+    }
+   ],
+   "medios": [
+    "El País Cali"
+   ]
+  },
+  {
+   "id": "6bdbf985a196",
+   "titular": "Distrito Moda Cali fortalece su apuesta empresarial con el expresidente de Inexmoda",
+   "region": "Cali y Valle",
+   "fecha": "2026-12-19T15:39:53.000Z",
+   "items": [
+    {
+     "id": "6bdbf985a196",
+     "fuente": "google-cali-valle",
+     "medio": "Forbes Colombia",
+     "titulo": "Distrito Moda Cali fortalece su apuesta empresarial con el expresidente de Inexmoda",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUjJRSkprRVZqV1JlR0ZRcERpUHZKQi1PUTVoQ3FjRUdIdVRkZ1FvS1E3MzRxXzlKemtUVHFMVkdSREVORkw0VVU2a20tajJLUTI2elpyOHBFUmVZREI4NUpLU1YwYWVjcy13VVF6dWRKRXJyMmZFV2Z2NERyWFZsVjdZR1FFUnhWQ2EyNGpFVjFDeGx6LXJWTkJIX211QXQtV1dOTlN2M1hMUkFVd0E4MGxqb2E4WWp4TVIxZm9ZR1VDdw?oc=5",
+     "fecha": "2026-12-19T15:39:53.000Z",
+     "resumen": ""
+    }
+   ],
+   "medios": [
+    "Forbes Colombia"
+   ]
+  },
+  {
+   "id": "901b3ef698d4",
+   "titular": "América de Cali tiene un sueño y David González lo confesó",
+   "region": "Cali y Valle",
+   "fecha": "2026-12-19T15:30:13.000Z",
+   "items": [
+    {
+     "id": "901b3ef698d4",
+     "fuente": "google-cali-valle",
+     "medio": "Colombia.com",
+     "titulo": "América de Cali tiene un sueño y David González lo confesó",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNU1FLbmVXaVlYM2p2djVUTktXN0JPNjRGeEY5bVRDVkF0S212M3NTa3FWWGdOQnY2T0lyWmE4MGlxRHhPdFNDMHIwNXFnbHhSeHVDRVBhcGowSUJQQVlYZ3NSa2dQakFlSHVaQVJraGJKVHFUNmM0M2w5dlYwZVp0dlVkUk0xdk5xcXlpdGNFUG9EcFkwZ0k1WWN1YVBZMDkySURlNU1OeHQ1VG5G?oc=5",
+     "fecha": "2026-12-19T15:30:13.000Z",
+     "resumen": ""
+    }
+   ],
+   "medios": [
+    "Colombia.com"
+   ]
+  },
+  {
+   "id": "beb898838e5b",
+   "titular": "Inició paquete de 36 demoliciones del Fondo Milagro en articulación con la Alcaldía de Cali",
+   "region": "Cali y Valle",
+   "fecha": "2026-12-19T15:13:00.000Z",
+   "items": [
+    {
+     "id": "beb898838e5b",
+     "fuente": "google-cali-valle",
+     "medio": "Alcaldía de Santiago de Cali",
+     "titulo": "Inició paquete de 36 demoliciones del Fondo Milagro en articulación con la Alcaldía de Cali",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQVFdMVmxmRjFST3A5TU1nOEdENUt0d1BTYkY1bGJfVWRRS1JIMEg0TkNfNGFyNXBPWEl6bm1nU0FVS1BhQllpdUZIMHN6TzdVU21ySDFFSUEzVWdRbVJQRmg2LWZERzZWNWc5NFFIeDlQYmF6U0V5LVVzOVRhMERHNDN1eXlQTDU0MkxiRDh3elY5bzMtMnZRMWVfaUNGTW9qNTJJM0l5a0tkclF6RW1jbU9mbjR3SFBtOXU1LUpqZ0h6aElFZFN2RlpXdW1JY3h3a0JB?oc=5",
+     "fecha": "2026-12-19T15:13:00.000Z",
+     "resumen": ""
+    }
+   ],
+   "medios": [
+    "Alcaldía de Santiago de Cali"
+   ]
+  },
+  {
+   "id": "f1c149717e28",
+   "titular": "Presidente De La Espriella entregó balance del Plan Buenaventura Segura e impartió nueva orden",
+   "region": "Cali y Valle",
+   "fecha": "2026-12-19T15:08:53.000Z",
+   "items": [
+    {
+     "id": "f1c149717e28",
+     "fuente": "semana",
+     "medio": "Semana",
+     "titulo": "Presidente De La Espriella entregó balance del Plan Buenaventura Segura e impartió nueva orden",
+     "url": "https://www.semana.com/nacion/articulo/presidente-de-la-espriella-entrego-balance-del-plan-buenaventura-segura-e-impartio-nueva-orden/202653/",
+     "fecha": "2026-12-19T15:08:53.000Z",
+     "resumen": ""
+    }
+   ],
+   "medios": [
+    "Semana"
+   ]
+  },
+  {
+   "id": "07683e32b0d1",
+   "titular": "Presidente De La Espriella anunció 21 capturas en ofensiva contra bandas criminales en Buenaventura",
+   "region": "Cali y Valle",
+   "fecha": "2026-12-19T15:07:42.000Z",
+   "items": [
+    {
+     "id": "07683e32b0d1",
+     "fuente": "caracol",
+     "medio": "Caracol Radio",
+     "titulo": "Presidente De La Espriella anunció 21 capturas en ofensiva contra bandas criminales en Buenaventura",
+     "url": "https://caracol.com.co/2026/12/19/presidente-de-la-espriella-anuncio-21-capturas-en-ofensiva-contra-bandas-criminales-en-buenaventura/",
+     "fecha": "2026-12-19T15:07:42.000Z",
+     "resumen": ""
+    }
+   ],
+   "medios": [
+    "Caracol Radio"
+   ]
+  },
+  {
+   "id": "891d78df80f8",
+   "titular": "Alcaldía de Cali realizará este domingo la implosión de los edificios Ana Pilar y Multifamiliar Laureles; habrá cierres viales",
+   "region": "Cali y Valle",
+   "fecha": "2026-12-19T15:06:32.000Z",
+   "items": [
+    {
+     "id": "891d78df80f8",
+     "fuente": "google-cali-valle",
+     "medio": "El País",
+     "titulo": "Alcaldía de Cali realizará este domingo la implosión de los edificios Ana Pilar y Multifamiliar Laureles; habrá cierres viales",
+     "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOQUlKQ004RGRBa29RYmVuSzZENVZJUmUyZmdRX1B3LS0wSUNoMHg5aXpQZ2h1cXRxOWswZXVNV1NTMFY1cjlmVjRmYTBod1hOZEZHLThjUF8yc21pZ0QzTGozUHhsTFgzWUZLdUdKalVLcVFRME5aVjNvcWNMS3YyWTBUZWl2SjdBMndkdmlFdnlUUHd2SkJmUHhSeHZEX25vb2dfTjJSdnZaU2lKeGotSkViUDUzeTZQcmVGWlItR0V4TGVsNUVmS002aWtCQTBTMnFXYjB1MXVTeGV5SWNjREt1NU1KLTJUZ0pOMTBDRHFQVHJtRF9Oc2J30gH_AUFVX3lxTFBTV1JrcXd3d1dDRHhzbWh0azRJX1BtdFR6VF85MkR0cDQ3YXVQUDkwaDNPdDVMeFJMT01tdVFsdXVFemY1NnBKZDU2SjlpbGh2QkQ0TTc1V2NmWk94SFA5dURWZC1FeF9ISEhBSHhrSEFrY1ZDTVN2d1p4aXFUdDlVUFAydEdmekFOSXk4WEJxaGpOdW02S01mcUlJajRjVGhtVkllTEowZXB1Y2pyUjFnazVRZmtlYVNqVi1TWl9acl9veDQ5RVNFeHVjX0JGOHY5dzBYRU9lWFV1Q3I1WHRyVUgyUGxFNWstUnN0cjltLXk0MmNDUWI3N1UtMlZLTQ?oc=5",
+     "fecha": "2026-12-19T15:06:32.000Z",
+     "resumen": ""
+    },
+    {
+     "id": "be987b375ab8",
+     "fuente": "elpais-cali",
+     "medio": "El País Cali",
+     "titulo": "Alcaldía de Cali realizará este domingo la implosión de los edificios Ana Pilar y Multifamiliar Laureles; habrá cierres viales",
+     "url": "https://www.elpais.com.co/cali/alcaldia-de-cali-realizara-este-domingo-la-implosion-de-los-edificios-ana-pilar-y-multifamiliar-laureles-habra-cierres-viales-1926.html",
+     "fecha": "2026-12-19T15:06:26.000Z",
+     "resumen": ""
+    }
+   ],
+   "medios": [
+    "El País",
+    "El País Cali"
+   ]
+  },
+  {
+   "id": "788870d8d233",
+   "titular": "Valle del Cauca destinó más de $1,2 billones a la recuperación de sus fuentes hídricas",
+   "region": "Cali y Valle",
+   "fecha": "2026-12-19T15:05:26.000Z",
+   "items": [
+    {
+     "id": "788870d8d233",
+     "fuente": "google-cali-valle",
+     "medio": "Forbes Colombia",
+     "titulo": "Valle del Cauca destinó más de $1,2 billones a la recuperación de sus fuentes hídricas",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxObzBDZ3ZmOGoxaWZZelFVQXBuWVktOHVXSlZwZkd0Z3JPOFpqT3pULU53d25WRmRQd2E3WjFCaWFMRllZZW5DV09JZzUwVkhScVlZa1RjcmJla3EwSkRVRWl0aU1XNEN4QTJsdUZ6ZkkwNFAwY05JQXlmOV9LLVd5QTZjM1VIWUJvZGdnMExHS2ZhTkFUNUxuX180ZXdyYmlabUxLM0VvZE9NOUlWSEtBUjRsa2RDLV9ULTNNekJQYjBRQlJITFViSA?oc=5",
+     "fecha": "2026-12-19T15:05:26.000Z",
+     "resumen": ""
+    }
+   ],
+   "medios": [
+    "Forbes Colombia"
    ]
   },
   {
@@ -601,29 +763,10 @@
      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOcTVJbW9IaEVlT21RQmYwVlNHaTBOUHowaWRYYnBxOG1RN1l3SzhhMzdyX04xbzliTXZmaXJMRGIwQ0h6a3NaQTlyak5weF90TkNrcFdwMW5ReVlVdzUyZ3hJM3FoQ3dFbHJwM1dkSWJyVnU1UGFPYkVKcFpiaGctUTQ3Q1NmSkNINHB1dEJYS1lTbXhLbThCUUh0aG1vVUpOVnR1MjRwUndCczFEcmFsLXo4aDVfcHfSAcsBQVVfeXFMUEFRb3pwdjh2MFAzNkpZUG1lbkxpeXhrc0JBQWpBSlBwZjNnaGpnSDFLVm54Vms1TlRMcWhNLXBvZDduX2o5bks1bU9CemkzUnF0aTVnd0ZpaXRFUFdkR3ZzdnZsV1l3THR2QWUxZFduS00wNDV2bXB2VmU4VEpSYWstQVFJb1RXeXV1Q1U1Z00xZEc5V3ZieW9CTkR4bDZDMUxzQ3dWc0lrTk9UTURLc0I1RlU4WXB1MFZDRVZhR2pVZ3FXMmJkamFEdEE?oc=5",
      "fecha": "2026-12-19T14:47:40.000Z",
      "resumen": ""
-    },
-    {
-     "id": "0a4ffb2b6b18",
-     "fuente": "caracol",
-     "medio": "Caracol Radio",
-     "titulo": "Este domingo serán implosionados dos edificios afectados por el terremoto en Cali",
-     "url": "https://caracol.com.co/2026/12/19/este-domingo-seran-implosionados-dos-edificios-afectados-por-el-terremoto-en-cali/",
-     "fecha": "2026-12-19T14:47:40.000Z",
-     "resumen": ""
-    },
-    {
-     "id": "938b787c7b2d",
-     "fuente": "google-cali-valle",
-     "medio": "hoy diario del magdalena",
-     "titulo": "Terremoto en Cali: 36 edificios serán demolidos y autoridades anuncian cierres viales este domingo 20 de diciembre",
-     "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQT0JNamFnbXpXUHphNHh2aEstTGdBVDZPX0poQkd3NGlWX1VLVnppRE1FRFpVb0lSQndTNVZpV0dyLXhMdUNOWEFONWZGWVZvZEZ5T3kyMjcxa3RjYXMyRk12aWtWSFF6RkJMRjBmU29FYzh0ZWpWcmh0SXV3OU8wQmFDWGJTZHoxcDFGMmx3TzVOaDI1bDR0NnJTWnlBTFlKMlYtWjhKczh4TFFMaHFQWkdwVWs2ekVlbl9VT0p0NlB1Q2pTMzlDMHVmNkF6NzdKZjRwNGQ0NTZYT0tlaXdhS3pUamVTZkYxbHlfMVRqbUpNcDk2RzVSQU9zS2k?oc=5",
-     "fecha": "2026-12-19T13:40:00.000Z",
-     "resumen": ""
     }
    ],
    "medios": [
-    "Caracol Radio",
-    "hoy diario del magdalena"
+    "Caracol Radio"
    ]
   },
   {
@@ -647,26 +790,6 @@
    ]
   },
   {
-   "id": "eaffed286412",
-   "titular": "Frontier Airlines inicia vuelos directos entre Cartagena y Orlando- Florida",
-   "region": "Cali y Valle",
-   "fecha": "2026-12-19T14:32:49.000Z",
-   "items": [
-    {
-     "id": "eaffed286412",
-     "fuente": "caracol",
-     "medio": "Caracol Radio",
-     "titulo": "Frontier Airlines inicia vuelos directos entre Cartagena y Orlando- Florida",
-     "url": "https://caracol.com.co/2026/12/19/frontier-airlines-inicia-vuelos-directos-entre-cartagena-y-orlando-florida/",
-     "fecha": "2026-12-19T14:32:49.000Z",
-     "resumen": ""
-    }
-   ],
-   "medios": [
-    "Caracol Radio"
-   ]
-  },
-  {
    "id": "2f8a8497ca5b",
    "titular": "Ciudadanos destacaron los resultados de la Alcaldía de Cali durante la Rendición de Cuentas 2026",
    "region": "Cali y Valle",
@@ -687,40 +810,11 @@
    ]
   },
   {
-   "id": "703733eba59b",
-   "titular": "Alcaldía de Cali activa PMU para coordinar la implosión controlada de los edificios Ana Pilar y Multifamiliar Laureles este domingo",
-   "region": "Cali y Valle",
-   "fecha": "2026-12-19T14:03:00.000Z",
-   "items": [
-    {
-     "id": "703733eba59b",
-     "fuente": "google-cali-valle",
-     "medio": "Alcaldía de Santiago de Cali",
-     "titulo": "Alcaldía de Cali activa PMU para coordinar la implosión controlada de los edificios Ana Pilar y Multifamiliar Laureles este domingo",
-     "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNb3FHallYb0MxSTlzM2pYZmU4UlZQamc2eHdtTU41aTc4MnZwdFNvM3JNNklLcFVQbm9penlLM1ktbElCLWNUTlh3WmFPT04xOFFMVXNzaVRybWZUdjlyOWpaOS0yT0FVVmNnUldIZUIta2tIQ1pfSEIybm9MUFRlUUt2VXlLRlktN2dmSHZYRHJxWTAwSW82ZnZUcGhVWEJla0h2UE5PS0d3V3E3OHdIcHhRb3ZmRFh5d3JJclVHV1lxdEh4NFc0SVlMcl9uVjlvR3N0SnFuZEdRMU0wakExSzlKSXI0SnRFYlYza2xoQXJsQnVJV3BfX014aGJFYldoSzM0MV9lQWY?oc=5",
-     "fecha": "2026-12-19T14:03:00.000Z",
-     "resumen": ""
-    }
-   ],
-   "medios": [
-    "Alcaldía de Santiago de Cali"
-   ]
-  },
-  {
-   "id": "c49a6ea9af86",
+   "id": "9c1f44beef4d",
    "titular": "Imágenes | Desprendimiento de una pared afectó una vivienda en el barrio Alameda, Cali: esto informó Gestión del Riesgo",
    "region": "Cali y Valle",
-   "fecha": "2026-12-19T13:51:22.000Z",
+   "fecha": "2026-12-19T13:51:16.000Z",
    "items": [
-    {
-     "id": "c49a6ea9af86",
-     "fuente": "google-cali-valle",
-     "medio": "El País",
-     "titulo": "Imágenes | Desprendimiento de una pared afectó una vivienda en el barrio Alameda, Cali: esto informó Gestión del Riesgo",
-     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPMW1zb2JvRDgyYjBwMHFlUXZCZ0hVUVNFSmEwX2M5SnNJNlFVaGRVTEE2T0lIOW1yQW5BZHh3MDdEeHExbGhqSWY4Nm9Qd2tjMU0xbVFuVmxaZ1ZuZDlrbjI2X0ZXcGljTHhkVTFIRWYwWmJ6eTNLcjdiWVZzRm5BZXEyeGVrTXNxV1BFb0hBMkhDS1hiaFo3dnZqYnV6WFhLbmZUbjVvNTZQbU9pb0NKVFlEbjNFT21KZVcwa0wwN2hrYk1vbkdqVGlHTTVFZV9iVEtlWkNQRGlfOFVITFc4TmdkbXhITmc1MnB5R9IB8gFBVV95cUxQRFZ6UXhRTTBmX1drOWpFQlhKQXdYTEdXQXlOZzRrZi1CUE1XSi1YN040eWNzRm1memNycXZkVnoycGpCdlQ1d2poVk1VRmMxZjRBcFpOVElTV2R4cmtDRV9RR01RZGpYcXFSRTl6THJZbjhpUEg0Ukc5OVhmT2pNbTZkZ1Rrd1Vldi1sZDdYRXNfWDlUZUF1V1lGS3ZGR3B0ZEVNNUxtSWNESkdKV2IzdnEwZHAyelZOZVd1bDJQa2Y3bTFpbE9wVGJaeTMzTUlPSElkc3hmak1USWVOWVB6Q1NXUG5qVFQwRTVfd3gyMmk5QQ?oc=5",
-     "fecha": "2026-12-19T13:51:22.000Z",
-     "resumen": ""
-    },
     {
      "id": "9c1f44beef4d",
      "fuente": "elpais-cali",
@@ -732,28 +826,7 @@
     }
    ],
    "medios": [
-    "El País",
     "El País Cali"
-   ]
-  },
-  {
-   "id": "00d3b8ce75e6",
-   "titular": "Ojo con lo que consuma este Fin de Año, la gobernación invita a lo vallecaucanos a cuidar su salud",
-   "region": "Cali y Valle",
-   "fecha": "2026-12-19T13:00:00.000Z",
-   "items": [
-    {
-     "id": "00d3b8ce75e6",
-     "fuente": "google-cali-valle",
-     "medio": "Gobernación del valle",
-     "titulo": "Ojo con lo que consuma este Fin de Año, la gobernación invita a lo vallecaucanos a cuidar su salud",
-     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPYlU3dTQtdjloaHlFS2NTakhMOENneGNOSkFTOXM0UVh6bkhIcG9JelFtcHRMTWlKVDg2RHAzNnM1ZEdoSm9UX2FXVk5GV2RYcDNqVUZ1aUZFN29pMDFRcExlMnVsQjFpUkdvQnI3VXV1aEhEOU1NZHhlSnM5bEthMHMyU1FTaXRkYUVZQndnb09IVC1yNlhNT2N6a0VwcHpSYmdjbXJDYUp0dTJYbGRMN0dYN0cyczFfMmZ1eXZhQjZOdUVMX0pMWlVWcjFlRy1Ka0lsUkhzN054YndfR1l4UzlWNFU4QQ?oc=5",
-     "fecha": "2026-12-19T13:00:00.000Z",
-     "resumen": ""
-    }
-   ],
-   "medios": [
-    "Gobernación del valle"
    ]
   },
   {
@@ -777,36 +850,6 @@
    ]
   },
   {
-   "id": "f02f3feeaa18",
-   "titular": "El delantero de lujo que se pelean Deportivo Cali y Santa Fe: vuelve al FPC para 2027",
-   "region": "Cali y Valle",
-   "fecha": "2026-12-19T12:53:01.000Z",
-   "items": [
-    {
-     "id": "f02f3feeaa18",
-     "fuente": "google-cali-valle",
-     "medio": "Revista Semana",
-     "titulo": "El delantero de lujo que se pelean Deportivo Cali y Santa Fe: vuelve al FPC para 2027",
-     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOVVBLT1JBd183dFhhQVQ0eGdJTmNUMzBqUVlIb2J6ekMwTng1a1NiZkloa1VMX2ZYYUhwWGhvVExFZmNBamlOTVVkeDluS3FjOHh4ZGZFMW4zVDN5ZkE3b2tEVGtVUmd2akpURHp0TE1WNlZPQlNVX29OODl1MHFKclJyZWNCWXZfRlVydFZEbUNHYkZqdksxVWh6T1pTX3RZTkpSLW5hTkxOajR4UUFPM1F3SWpuYVdPU1k5YnJhMzVHS0ZtYzR4akh1YWlvYWFucTZ4dGNn0gHbAUFVX3lxTE9QVEJiYWt6TUpaODRlT0hWZnlrWllpZDVQVy1nX2dRV2xDOUlETXdIZ0lnYmlIWGlTbzNwZmZmYUxCZW54cWJ5S01laE41cVRRYk1yVGVJekx2ZXREdXpQY3NqTEhGWDFOUTl5ejFpZUFvTllFRkdFZ2ZNdFRHMmt0akRYaW9vZFVEZ1F1YnljcUFpQWJ1VmlUcHp3Smk4UTZHazJRRmdObnZoSlNDT3ZKdkJjR1hhY2s2cnVmdndWcnZoUHRFdnQ1UGpSUXN4MzVHc0tqZ2t0cUhPNA?oc=5",
-     "fecha": "2026-12-19T12:53:01.000Z",
-     "resumen": ""
-    },
-    {
-     "id": "4d6d7ebf4e03",
-     "fuente": "semana",
-     "medio": "Semana",
-     "titulo": "El delantero de lujo que se pelean Deportivo Cali y Santa Fe: vuelve al FPC para 2027",
-     "url": "https://www.semana.com/deportes/articulo/el-delantero-de-lujo-que-se-pelean-entre-deportivo-cali-y-santa-fe-vuelve-al-fpc-para-2027/202626/",
-     "fecha": "2026-12-19T12:50:26.000Z",
-     "resumen": ""
-    }
-   ],
-   "medios": [
-    "Revista Semana",
-    "Semana"
-   ]
-  },
-  {
    "id": "6cb2815406c0",
    "titular": "Scarsa reabre su sede en La Flora, en Cali, y mantiene el 100 % de sus puestos de trabajo tras el terremoto",
    "region": "Cali y Valle",
@@ -827,20 +870,11 @@
    ]
   },
   {
-   "id": "b4307ee39b24",
+   "id": "b6e3e05a24a4",
    "titular": "Clima en Cali: conoce el pronóstico y prepárate antes de salir",
    "region": "Cali y Valle",
-   "fecha": "2026-12-19T11:31:59.000Z",
+   "fecha": "2026-12-19T11:31:00.000Z",
    "items": [
-    {
-     "id": "b4307ee39b24",
-     "fuente": "infobae-colombia",
-     "medio": "Infobae Colombia",
-     "titulo": "Clima en Cali: conoce el pronóstico y prepárate antes de salir",
-     "url": "https://www.infobae.com/colombia/2026/12/19/clima-en-cali-conoce-el-pronostico-y-preparate-antes-de-salir/",
-     "fecha": "2026-12-19T11:31:59.000Z",
-     "resumen": "El clima en Colombia es muy variado, por eso es importante mantenerse actualizado y estar preparado ante las adversidades atmosféricas de este día"
-    },
     {
      "id": "b6e3e05a24a4",
      "fuente": "google-cali-valle",
@@ -852,144 +886,15 @@
     }
    ],
    "medios": [
-    "Infobae Colombia",
     "Infobae"
    ]
   },
   {
-   "id": "478ed93261be",
-   "titular": "Vivienda de lujo en Cali: Jaramillo Mora presenta Arboleo, un proyecto que destina el 42 % de su terreno a conservar la naturaleza",
-   "region": "Cali y Valle",
-   "fecha": "2026-12-19T11:00:00.000Z",
-   "items": [
-    {
-     "id": "478ed93261be",
-     "fuente": "semana",
-     "medio": "Semana",
-     "titulo": "Vivienda de lujo en Cali: Jaramillo Mora presenta Arboleo, un proyecto que destina el 42 % de su terreno a conservar la naturaleza",
-     "url": "https://www.semana.com/hablan-las-marcas/articulo/vivienda-de-lujo-en-cali-jaramillo-mora-presenta-arboleo-un-proyecto-que-destina-el-42-de-su-terreno-a-conservar-la-naturaleza/202600/",
-     "fecha": "2026-12-19T11:00:00.000Z",
-     "resumen": ""
-    }
-   ],
-   "medios": [
-    "Semana"
-   ]
-  },
-  {
-   "id": "e18e9f0c7d50",
-   "titular": "LA NACIÓN en la Feria de Cali",
-   "region": "Cali y Valle",
-   "fecha": "2026-12-19T10:32:34.000Z",
-   "items": [
-    {
-     "id": "e18e9f0c7d50",
-     "fuente": "google-cali-valle",
-     "medio": "La Nación.com.co",
-     "titulo": "LA NACIÓN en la Feria de Cali",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBveVBTUlpPZVpxMlhrWjhzQXZaYVR0VWJ5WFJ6R0FNWUFWNVNFa21QZkQteFFEOFVzc1kyMGdnSmNXYkpTbjBZUFZNNlNlTGpxbDNrZUd5UGVLcnlWazlaWlZFMlZvMnpxVGc?oc=5",
-     "fecha": "2026-12-19T10:32:34.000Z",
-     "resumen": ""
-    },
-    {
-     "id": "15c9d1d556f6",
-     "fuente": "google-cali-valle",
-     "medio": "El Tiempo",
-     "titulo": "Feria a la Arena encenderá el fin de año en Cali con cuatro noches de salsa: así celebrará la Arena USC sus dos años",
-     "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOa2s1THVPWDlwNlJHcGZybTRjZFloQlAxSXdob3NJb2JkU2RTU2liOGFBRkIwSlNUNC1hVXFKajJmN21MR3dSczVGWjM2WnFTRlgxQ3BEU2FIRHZBYjBxZGlCTUgtcERDUi02OEpzamxsSWNQR1NEMkEtaXJsaTAySmF2OGUxZ3pLbmxkaUU4WWVQdTFvdmJoQkgtVnhZWVBkVTM0cEpEb3U5azBqdk5uUnNaNjlaaFl5T3A4RHp5M1EwQ3dua0FhcDRLd3AxU0tsYVp4NUx1YjlQM3d6Q251VUlUd1ZJakctVEV5S3dYbHJJWS1T0gH6AUFVX3lxTFBCZTBOd3JRM3N3YXFPVVVQMUswMHpGbERvNHUySER0WDVQMDZQZjNTdEdmcDFHNnBVb3ZpcGk0Ymp5REE4ZUIyMm5QY2xiWHdwZUxSWnhCVTFUQUVEN0dPUnJHN2N1M1dsZ0ZOR1lGVHpHWEl4SlNGSHUzdWtLUTl1UzBXQmlwTTJlTUdHcnBFVmFTS3Ytay1Yek5pV3VsNVl6T0JjUmdYYkw2VWRMcEpFaEh5Y29YYW9UNVl4dnFITmhjWkxzZFUtX2N2bHRqZ1FScUd5TFRtWTA4Z2RORDkyR3MzMWY4UjBheFVfZFBNdkExSV9kN2VReXc?oc=5",
-     "fecha": "2026-12-19T02:55:28.000Z",
-     "resumen": ""
-    },
-    {
-     "id": "868c89046165",
-     "fuente": "eltiempo",
-     "medio": "El Tiempo",
-     "titulo": "Feria a la Arena encenderá el fin de año en Cali con cuatro noches de salsa: así celebrará la Arena USC sus dos años",
-     "url": "https://www.eltiempo.com/colombia/cali/feria-a-la-arena-encendera-el-fin-de-ano-en-cali-con-cuatro-noches-de-salsa-asi-celebrara-la-arena-usc-sus-dos-anos-3610568",
-     "fecha": "2026-12-19T02:55:28.000Z",
-     "resumen": "Del 26 al 30 de diciembre, el escenario presentará una cartelera encabezada por Guayacán Orquesta, Víctor Manuelle y Grupo Niche."
-    }
-   ],
-   "medios": [
-    "La Nación.com.co",
-    "El Tiempo"
-   ]
-  },
-  {
-   "id": "9e97fe500858",
-   "titular": "La Patria Manizales. . Hinchas de América de Cali realizan un banderazo en Manizales este viernes (13 de diciembre), previo al partido frente a Once Caldas. 🎥 Cortesía Paula Rodríguez",
-   "region": "Cali y Valle",
-   "fecha": "2026-12-19T01:49:58.000Z",
-   "items": [
-    {
-     "id": "9e97fe500858",
-     "fuente": "google-cali-valle",
-     "medio": "Facebook",
-     "titulo": "La Patria Manizales. . Hinchas de América de Cali realizan un banderazo en Manizales este viernes (13 de diciembre), previo al partido frente a Once Caldas. 🎥 Cortesía Paula Rodríguez",
-     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPaXNhQWljQU5qS0N2NjhWTkszbXlsTmJMOFFsb1RCYmxDUDRnNkR3U0xnWFBRNEdOS2txN0lCWjBEMERGVlJHTGxZV0U1cHVfWWl4cEE2UGVLZXdJNENEUk1wNHRHZ2NHSm4yUGRWT3RVT195WWg4a09zX0xENlVmVTMzSXFKSE5HbHpySzd5cnVJbUgwdnZwb1N6WTB5MUFjSTV1VWZfbUVwbTI0RXl1T2lBbmdPa2xLNkkwUXhNdUNLYmFCXzNqZ1d0SzRRdTQ1NkZQcTVpanNGZ2xHcU9COXNyQ1hPS3pCNWc?oc=5",
-     "fecha": "2026-12-19T01:49:58.000Z",
-     "resumen": ""
-    }
-   ],
-   "medios": [
-    "Facebook"
-   ]
-  },
-  {
-   "id": "61583d41142e",
-   "titular": "'Cali se viste de Salsa' confirma su cartel: cinco referentes del género se presentarán el 26 de diciembre en el Diamante de Béisbol",
-   "region": "Cali y Valle",
-   "fecha": "2026-12-19T01:35:00.000Z",
-   "items": [
-    {
-     "id": "61583d41142e",
-     "fuente": "eltiempo",
-     "medio": "El Tiempo",
-     "titulo": "'Cali se viste de Salsa' confirma su cartel: cinco referentes del género se presentarán el 26 de diciembre en el Diamante de Béisbol",
-     "url": "https://www.eltiempo.com/colombia/cali/cali-se-viste-de-salsa-confirma-su-cartel-cinco-referentes-del-genero-se-presentaran-el-26-de-diciembre-en-el-diamante-de-beisbol-3610554",
-     "fecha": "2026-12-19T01:35:00.000Z",
-     "resumen": "Eddie Santiago, Víctor Manuelle, Luis Enrique, Rey Ruiz y Grupo Niche protagonizarán el concierto, que proyecta un aforo de 17.000 asistentes."
-    }
-   ],
-   "medios": [
-    "El Tiempo"
-   ]
-  },
-  {
-   "id": "7de6b2930036",
-   "titular": "Línea azul para motos en Colombia: ¿cómo funciona en Cali?",
-   "region": "Cali y Valle",
-   "fecha": "2026-12-19T01:00:09.000Z",
-   "items": [
-    {
-     "id": "7de6b2930036",
-     "fuente": "google-cali-valle",
-     "medio": "Publimotos",
-     "titulo": "Línea azul para motos en Colombia: ¿cómo funciona en Cali?",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZlRHcVVTT3d2czJoU09RbEJwTVZyLW8zWkxsUGVTbVd5S2xleWs2Wkh1ZlJwTXVyU1FJaUJ5Z2JsUUIzc2RBbGFmTENWN09CNm9yM0w2V3pkT0NKM00zYTItU3JjVkd4TFpYYnJRX1gtWEJYNXN1UWpRX2ZfY2FZUTItc2NfZFBKTURNal93?oc=5",
-     "fecha": "2026-12-19T01:00:09.000Z",
-     "resumen": ""
-    }
-   ],
-   "medios": [
-    "Publimotos"
-   ]
-  },
-  {
-   "id": "2b98d19eec45",
+   "id": "ad71440aa6a5",
    "titular": "Copa Sudamericana: Conmebol revela los días y horarios de los duelos entre Deportivo Cali y Atlético Bucaramanga",
    "region": "Cali y Valle",
    "fecha": "2026-12-19T00:42:07.000Z",
    "items": [
-    {
-     "id": "2b98d19eec45",
-     "fuente": "google-cali-valle",
-     "medio": "El País",
-     "titulo": "Copa Sudamericana: Conmebol revela los días y horarios de los duelos entre Deportivo Cali y Atlético Bucaramanga",
-     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOTGZrYjRBa0NSWlFRM1lGWjZYRE1PVWMyZ3A5QnNKMm9IRE9DdDNkSlgxRGlxc01RS1VFaUpsZU0zXzk0QVM0Z0xGWFRmbUkzR0RFOVFNeFQxYXN3bXlyanhtSUNBeFhEYVgyQk9aT3UyVWxRZVBKMHFrYW45aEloSU8xQ0hzSDB5Vk9HQ3ZELXdxQ2RyV2JNNFVGejlpUWE3U0lfRXNMZkpWZmtKT0hIbTJ5S0otRXhhX1lnbHZ5cXRjS2FjMVB0aE5zNW1XdEtfV3J1UGZZTV9ZSkdXX241ajd4VGdxTG9tVFpoRNIB8gFBVV95cUxPQ29PVFJPRkEwWEJGN3FHZ29CZmNwcTAxZ1EzQjd3TmRWMEpxY19rbEdfN2pWcC1SRjdqaXBlNXNyeU4yZUkzNUcya0l5ektZb2ZGanUyYWxfaG9mYWpUZm5jLVNXc2Nuc1VYNGx0M01KeTQwcV9OeW9ldXNGQVNrMGRUZVB3cGUzN1l5UVgxQ1B4b2k4bDZwZ3FtSHlOZFpseklVZ2JxV2hsZE9YcG0tbS1FUDBuNE5ZYm5SWEdLWGtWMEFWYzVhTXA3d2UxUFlWbzd2VnY3U2FGelpvbERrMlZmRG9GWm16Tlh1ZFpkMWZSQQ?oc=5",
-     "fecha": "2026-12-19T00:42:07.000Z",
-     "resumen": ""
-    },
     {
      "id": "ad71440aa6a5",
      "fuente": "elpais-cali",
@@ -1001,7 +906,6 @@
     }
    ],
    "medios": [
-    "El País",
     "El País Cali"
    ]
   },
@@ -1046,116 +950,6 @@
    ]
   },
   {
-   "id": "70b82e0b19e3",
-   "titular": "El alcalde de Cali presentó su balance de gestión en 2026: más de 436 kilómetros de vías recuperadas, inversión en salud y atención a damnificados",
-   "region": "Cali y Valle",
-   "fecha": "2026-12-19T00:08:16.000Z",
-   "items": [
-    {
-     "id": "70b82e0b19e3",
-     "fuente": "eltiempo",
-     "medio": "El Tiempo",
-     "titulo": "El alcalde de Cali presentó su balance de gestión en 2026: más de 436 kilómetros de vías recuperadas, inversión en salud y atención a damnificados",
-     "url": "https://www.eltiempo.com/colombia/cali/el-alcalde-de-cali-presento-su-balance-de-gestion-en-2026-mas-de-436-kilometros-de-vias-recuperadas-inversion-en-salud-y-atencion-a-damnificados-3610544",
-     "fecha": "2026-12-19T00:08:16.000Z",
-     "resumen": "El mandatario Alejandro Eder reconoció que aún hay retos pendientes y reiteró su compromiso de seguir trabajando por la recuperación de la ciudad."
-    },
-    {
-     "id": "71dda2c392b7",
-     "fuente": "google-cali-valle",
-     "medio": "Alcaldía de Santiago de Cali",
-     "titulo": "Alcaldía de Cali presentó balance de gestión 2026: más de 436 kilómetros de vías recuperadas, inversión en salud y atención a las familias damnificadas",
-     "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPbkNGNE1KcGtGMEZJMVhlRFdCQ3Z0UUVqMmpJUm4yTnZmOG9HeW1PYnlzUXRxeVNqLU5XYXoxN3lTUEdVaHRsQ0RVMWwwazBHbmFtaC1nQWczV0lUTXg4RVRoNXNCbGZ1R01WUUJxVDVHUVNyMVpSUG9XLUQtbmVrbFpXUEJEZi1VaGpNclAtdUZWbThOb0l1cXBNT2U5TG1rWkI4N2RmeXNFb0FwaFVfcUFiVF8tMW5UT0V3RTRxcWNqb3IyNGlNbWhIUmxiUlg3dzBCeDZtbE41QnNaeWstZlF4N3M1Vjc3bklGdHVCNzJGb2NweEh1WVlsbWRmWUZDU3lVc2lqR2VRMm9YLTE5RVFUbEVLenRrZ1Rvai1hUGc?oc=5",
-     "fecha": "2026-12-18T05:00:00.000Z",
-     "resumen": ""
-    }
-   ],
-   "medios": [
-    "El Tiempo",
-    "Alcaldía de Santiago de Cali"
-   ]
-  },
-  {
-   "id": "4ba222424231",
-   "titular": "Luis Quiñones podría irse del América de Cali; Alcalde de Barranquilla confirma negociación para posible fichaje con el Junior",
-   "region": "Cali y Valle",
-   "fecha": "2026-12-18T23:10:24.000Z",
-   "items": [
-    {
-     "id": "4ba222424231",
-     "fuente": "elpais-cali",
-     "medio": "El País Cali",
-     "titulo": "Luis Quiñones podría irse del América de Cali; Alcalde de Barranquilla confirma negociación para posible fichaje con el Junior",
-     "url": "https://www.elpais.com.co/deportes/luis-quinones-podria-irse-del-america-de-cali-alcalde-de-barranquilla-confirma-negociacion-para-posible-fichaje-con-el-junior-1824.html",
-     "fecha": "2026-12-18T23:10:24.000Z",
-     "resumen": ""
-    }
-   ],
-   "medios": [
-    "El País Cali"
-   ]
-  },
-  {
-   "id": "9f7909368443",
-   "titular": "Alcaldía de Cali rindió cuentas: así va el panorama de la reconstrucción, semáforos y alumbrado navideño",
-   "region": "Cali y Valle",
-   "fecha": "2026-12-18T22:58:21.000Z",
-   "items": [
-    {
-     "id": "9f7909368443",
-     "fuente": "elpais-cali",
-     "medio": "El País Cali",
-     "titulo": "Alcaldía de Cali rindió cuentas: así va el panorama de la reconstrucción, semáforos y alumbrado navideño",
-     "url": "https://www.elpais.com.co/cali/alcaldia-de-cali-rindio-cuentas-asi-va-el-panorama-de-la-reconstruccion-semaforos-y-alumbrado-navideno-1821.html",
-     "fecha": "2026-12-18T22:58:21.000Z",
-     "resumen": ""
-    }
-   ],
-   "medios": [
-    "El País Cali"
-   ]
-  },
-  {
-   "id": "4ea07ebe12ee",
-   "titular": "Estaciones de servicio en Cali y Valle están listas para ofrecer carga a los carros eléctricos; este es el plan",
-   "region": "Cali y Valle",
-   "fecha": "2026-12-18T22:42:08.000Z",
-   "items": [
-    {
-     "id": "4ea07ebe12ee",
-     "fuente": "elpais-cali",
-     "medio": "El País Cali",
-     "titulo": "Estaciones de servicio en Cali y Valle están listas para ofrecer carga a los carros eléctricos; este es el plan",
-     "url": "https://www.elpais.com.co/cali/estaciones-de-servicio-en-cali-y-valle-estan-listas-para-ofrecer-carga-a-los-carros-electricos-este-es-el-plan-1808.html",
-     "fecha": "2026-12-18T22:42:08.000Z",
-     "resumen": ""
-    }
-   ],
-   "medios": [
-    "El País Cali"
-   ]
-  },
-  {
-   "id": "a7e6514ff78d",
-   "titular": "Alumbrado navideño de Cali irá hasta el 31 de diciembre según confirmó Diego Hau, director de la UAESP",
-   "region": "Cali y Valle",
-   "fecha": "2026-12-18T22:13:42.000Z",
-   "items": [
-    {
-     "id": "a7e6514ff78d",
-     "fuente": "elpais-cali",
-     "medio": "El País Cali",
-     "titulo": "Alumbrado navideño de Cali irá hasta el 31 de diciembre según confirmó Diego Hau, director de la UAESP",
-     "url": "https://www.elpais.com.co/cali/alumbrado-navideno-de-cali-ira-hasta-el-31-de-diciembre-segun-confirmo-diego-hau-director-de-la-uaesp-1842.html",
-     "fecha": "2026-12-18T22:13:42.000Z",
-     "resumen": ""
-    }
-   ],
-   "medios": [
-    "El País Cali"
-   ]
-  },
-  {
    "id": "3d91bbdf7db0",
    "titular": "Harold Preciado tendría acuerdo de palabra con Santa Fe: Cali busca quitárselo",
    "region": "Cali y Valle",
@@ -1173,26 +967,6 @@
    ],
    "medios": [
     "Futbolred"
-   ]
-  },
-  {
-   "id": "83860a35503e",
-   "titular": "Contratación con propósito: 389 cupos de inclusión social se generaron en contratos de aseo y vigilancia en Cali durante 2026",
-   "region": "Cali y Valle",
-   "fecha": "2026-12-18T21:09:00.000Z",
-   "items": [
-    {
-     "id": "83860a35503e",
-     "fuente": "google-cali-valle",
-     "medio": "Alcaldía de Santiago de Cali",
-     "titulo": "Contratación con propósito: 389 cupos de inclusión social se generaron en contratos de aseo y vigilancia en Cali durante 2026",
-     "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPQkhNYThvME1qeTBkWHF2d2ZibzJhLUhlUE9oUUFjVkoyRjVrWTdUMUI4N2I0ZjRCVGpTVHhFRHdsejZIeHR2R0tRdjRfeGFsNFJnMEFPQ1ZzZmxvSjZxN0tJa1hjZGllZ0d2eHRlSlltb2wzVVY3Qi1SWTZzNmkwN0xOZ3dzWk1IaU5pc2JGdjZaVlh3dUFCZ2J1dWNsdGJRVkp6MW5tU3lLcmtLRTQxcDgyTTlqTTRhcVBfZzJHc200YjljRGMwN0pfOWtvTTF2WENodExiRW9CcWVyVjF0d3ZRZzh4MV9mZ096MHFFcWxNbE1VSEZIY0R2Rk1XR0U?oc=5",
-     "fecha": "2026-12-18T21:09:00.000Z",
-     "resumen": ""
-    }
-   ],
-   "medios": [
-    "Alcaldía de Santiago de Cali"
    ]
   },
   {
@@ -1303,26 +1077,6 @@
    ],
    "medios": [
     "90 Minutos"
-   ]
-  },
-  {
-   "id": "775fd3300f41",
-   "titular": "Valle del Cauca fortalece su apuesta por la economía circular con proyección a 2036",
-   "region": "Cali y Valle",
-   "fecha": "2026-12-18T16:28:00.000Z",
-   "items": [
-    {
-     "id": "775fd3300f41",
-     "fuente": "google-cali-valle",
-     "medio": "Gobernación del valle",
-     "titulo": "Valle del Cauca fortalece su apuesta por la economía circular con proyección a 2036",
-     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOaHJwS0tkVHlGeVhUMDMyRDZ3anFKbkFPa0E3djVDOVRybU94SnE2Zk9sM2ZIdkpnbG9kbnQyVjBZVmEtaWFDOEJPT25hZnpORXJBbm1lRXJrXzJScEVTN0JYdXhFb1hTZmhVYmdHeTV5WGozTFpOUjJXc1AxV1VJbG5ySm9tR0RQb1BkWlFnUVhSNWpiTXlGWXNFbHIzWF9HZG5rY2Y0ZmRTUUl0YnFJcmwxdXpseE55WUZVVE1neElqWTM5N3dWUGNrX1poc1BoNU1J?oc=5",
-     "fecha": "2026-12-18T16:28:00.000Z",
-     "resumen": ""
-    }
-   ],
-   "medios": [
-    "Gobernación del valle"
    ]
   },
   {
@@ -1446,23 +1200,23 @@
    ]
   },
   {
-   "id": "985a795a3244",
-   "titular": "Cargos a exalcalde de El Dovio, Valle del Cauca, por presunto uso indebido de las vigencias futuras",
+   "id": "71dda2c392b7",
+   "titular": "Alcaldía de Cali presentó balance de gestión 2026: más de 436 kilómetros de vías recuperadas, inversión en salud y atención a las familias damnificadas",
    "region": "Cali y Valle",
-   "fecha": "2026-12-18T03:30:17.000Z",
+   "fecha": "2026-12-18T05:00:00.000Z",
    "items": [
     {
-     "id": "985a795a3244",
+     "id": "71dda2c392b7",
      "fuente": "google-cali-valle",
-     "medio": "Procuraduria General de la Nación",
-     "titulo": "Cargos a exalcalde de El Dovio, Valle del Cauca, por presunto uso indebido de las vigencias futuras",
-     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOOUoyRkNBRnhyUzhnZkwtaWVNcF9jejl0N1dpeDdWRWFRN25aY3gzRmY0ODBCdVVVbUlfcWoxbDF3VXZzNjdMdkdta0hVTzYtcmc3SWZ2SGZGalBET3Y2enlDNWFkQlBiZ1hpenlGMmEwakZObXNhTEdRTDBOYkV3eWNZcHFBT2Z1SXFLT3VSTkh4ZXFuLWctLVA0OE5yTl9oSlBYYTBCNlBIZVJvV1hQRTFVWW8ySmlnbzFaekdnS0JiMWdOcGpwQ1Q1X0J5SFZy?oc=5",
-     "fecha": "2026-12-18T03:30:17.000Z",
+     "medio": "Alcaldía de Santiago de Cali",
+     "titulo": "Alcaldía de Cali presentó balance de gestión 2026: más de 436 kilómetros de vías recuperadas, inversión en salud y atención a las familias damnificadas",
+     "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPbkNGNE1KcGtGMEZJMVhlRFdCQ3Z0UUVqMmpJUm4yTnZmOG9HeW1PYnlzUXRxeVNqLU5XYXoxN3lTUEdVaHRsQ0RVMWwwazBHbmFtaC1nQWczV0lUTXg4RVRoNXNCbGZ1R01WUUJxVDVHUVNyMVpSUG9XLUQtbmVrbFpXUEJEZi1VaGpNclAtdUZWbThOb0l1cXBNT2U5TG1rWkI4N2RmeXNFb0FwaFVfcUFiVF8tMW5UT0V3RTRxcWNqb3IyNGlNbWhIUmxiUlg3dzBCeDZtbE41QnNaeWstZlF4N3M1Vjc3bklGdHVCNzJGb2NweEh1WVlsbWRmWUZDU3lVc2lqR2VRMm9YLTE5RVFUbEVLenRrZ1Rvai1hUGc?oc=5",
+     "fecha": "2026-12-18T05:00:00.000Z",
      "resumen": ""
     }
    ],
    "medios": [
-    "Procuraduria General de la Nación"
+    "Alcaldía de Santiago de Cali"
    ]
   },
   {
@@ -1486,98 +1240,103 @@
    ]
   },
   {
-   "id": "5a3e5ad9c925",
-   "titular": "Javeriana Cali, distinguida como Aliada Pionera del Sello de Cultura Ciudadana de Santiago de Cali",
-   "region": "Cali y Valle",
-   "fecha": "2026-12-17T21:08:43.000Z",
-   "items": [
-    {
-     "id": "5a3e5ad9c925",
-     "fuente": "google-cali-valle",
-     "medio": "Pontificia Universidad Javeriana Cali",
-     "titulo": "Javeriana Cali, distinguida como Aliada Pionera del Sello de Cultura Ciudadana de Santiago de Cali",
-     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNR3FkQTMzZ1R0dVoxUE1OVjREeFZVRUFSR2Zzc2FHSUZRZFhnTUhkMlRoaXRKUUgzQlNwaWtuek5qbnM2YXROc3g0dFpQOVRTNnJQOGRES3ZIU09JbGxFZGtzQTJ3TWJnZ2QwYmpkQTRWeEE1T2JDREU2c21laWxYcG4wVXU4SkFOS3d1NnpteVVEbTJWQmZKNE5iZWhOSzZnWG9HaDNqQzF0UWhMZk5SVUpTbWlVMWd6UHM3TWQtd21BcU41aFVrYjR5aw?oc=5",
-     "fecha": "2026-12-17T21:08:43.000Z",
-     "resumen": ""
-    }
-   ],
-   "medios": [
-    "Pontificia Universidad Javeriana Cali"
-   ]
-  },
-  {
-   "id": "a2c4f20439e8",
-   "titular": "Alcaldía de Cali abre convocatoria para que familias afectadas por el terremoto accedan a 21 viviendas transitorias",
-   "region": "Cali y Valle",
-   "fecha": "2026-12-17T17:13:00.000Z",
-   "items": [
-    {
-     "id": "a2c4f20439e8",
-     "fuente": "google-cali-valle",
-     "medio": "Alcaldía de Santiago de Cali",
-     "titulo": "Alcaldía de Cali abre convocatoria para que familias afectadas por el terremoto accedan a 21 viviendas transitorias",
-     "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOT0EtMUstUW1DWEhFd0VHMXpxbEtKYWJXNVdnZUFkeGdTbWcwS2xtQ0MtcldkZUJKVGljUnd6amdQbkNUank5VTRtM3A3LVRjcHQxbERFbG42dVJMY0NKemFERUpCVXRWNXZwdnE0YU1hcjZzbF9mMjZ2b0EzN0Z5ZjlnZXJRWVBNVm12SXZpY1pvWDdTNzZRcDB0TzNqRmcySmxyTzB1bV9oajBBVXo0RGVSSUJBcUEtU2tUYldLN1pXS04wdW96b1pqQlp4OGxsRTROTXlGeGVLYmxKOVJHc1RYVkF1cGZYY1YtV0VYV21PRy1HUTVLb1JyR0tWYTVG?oc=5",
-     "fecha": "2026-12-17T17:13:00.000Z",
-     "resumen": ""
-    }
-   ],
-   "medios": [
-    "Alcaldía de Santiago de Cali"
-   ]
-  },
-  {
-   "id": "80c2bc514b96",
-   "titular": "Copa Libertadores 2027: los rivales de Atlético Nacional y América de Cali en la fase previa",
-   "region": "Cali y Valle",
-   "fecha": "2026-12-17T16:45:29.000Z",
-   "items": [
-    {
-     "id": "80c2bc514b96",
-     "fuente": "google-cali-valle",
-     "medio": "El Espectador",
-     "titulo": "Copa Libertadores 2027: los rivales de Atlético Nacional y América de Cali en la fase previa",
-     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPMzVjRVM5SGJsQmRJbzhQY29LT0Rueks4ZlZYQUQxdFhhVzJGU3lpSFUtbUNmUXNVV01ndzlVWHNNSkpiQXhYQWRMQTNmYW5pdnlaOFN2UUREX2ttRUN0MGhYOVlHQmd4VTNoaFVoSEtLazA5eURDRDk0WXUybDZ1aUJuWjBIMnNVV2V0T05sdFN0SE9zSER1cmFwcGZiYVVvalpfOUJzZEkwM1R3YTB0Ym5KOEdfUmZHbU1haWJ4aS1UTlhyQ0dzMHlsWEZqX0ZfM2tmX3VqNHZDbmVYaHNybjRn0gH2AUFVX3lxTFBIN2o5Vm9qQnNoWThsR05XZ05IamtQQmg0Z1Yyc19yRmMxalpud0Z1dUlrcG1KQlpTQ1V1Y1FVc2U0QVNZcnFqYlZ3MjNHUm1vV3hPTGNmeDFXVVYxVWRxWllhVUZNZXBEOC1jcmpRcnBRTU54Q0t2OUxzX2V1TlllTjFTT1EzQ1I2Zk1GSU9qOW54T0sxMnUwMGJQX0Z2eEZUMDJUbzhfLUR6Tk1HT1p4a0lvWnZmWkJnOVJwUnhnZnI5X09EUWpTX29xWEUtTlNmVnAwbEJHTTVNcE96SThjTU5UTmtMb1F4X2JfUTBOTmpOUEpGQQ?oc=5",
-     "fecha": "2026-12-17T16:45:29.000Z",
-     "resumen": ""
-    },
-    {
-     "id": "4e014e8c37e4",
-     "fuente": "google-cali-valle",
-     "medio": "El País",
-     "titulo": "América de Cali se enfrentará en la fase 2 de la Copa Libertadores ante Coquimbo de Chile, así será la confrontación",
-     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQcGFnNFRlQjJjTjhVZ3VPWU1VQVVxbkdWd3FoZXFrdE9LYlZwdE9hNUYtNzZlVlJYckNzODJWR3QtSFBjMWVmSk94OU44akVHYlVETGg0Nll6SWs1cERfZUlBdXlHZDNYdnB5U2cyV1JUNXo5Zi1WOWFpNjJMMGJvclBheUJvdklmMWdmWmhGYmlsUnpNSm5fcWtJMkF3ZTB6alAydkpkd2pSbU9FNkRRbzctX01TakV3YU5jdHFtNmlSYlBaN2gtYkdqV2tNdzJDQ21vTXdxSUFrM2RtQnZ4alk0enJzS3BNMDZpQTVEdmJJQdIB9wFBVV95cUxQQmFod3hzcmMzVGxjcVp3UGdWLUhQb242eWpHNDkwakd0SnY3QjJyekZmcXB5cC15andpQks2RG56WlU3Z2RqUXlnZENWOUZDUTAtUnlaZ3d4VGxoLTVuWjh6Q3lWZjJIWkd3MVlIUFdoR29uOGZoVTJGSDVLeU1uUnlIcTdod0Vmaml4cWdnTzB2UFRqN2VTRzZWSzFkaU90dC05eVV4NWx2NWFKeEVOVGR6OEhDWGxKREtuZWYxcTg2VVRPY01vRmxHeDVjM0JobUp6bkVEdktVdE5za3NiR2FyQjMwWHlUTFV5T3lzbXltVk9QbC1j?oc=5",
-     "fecha": "2026-12-17T16:21:01.000Z",
-     "resumen": ""
-    },
-    {
-     "id": "ed3ec7a42fc5",
-     "fuente": "google-cali-valle",
-     "medio": "AS Colombia",
-     "titulo": "Copa Libertadores 2027: partidos y rivales de Atlético Nacional y América de Cali en la Fase 2",
-     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZ19aeGs1ak9RY18wRzNxYlpiX29JNnlMS0RVTjNaWWNtMDFCX1d5TUwzS0RSZXNmYXJHT3NXZ1NLVFd5U1JTTU1LVzA0Y1BKbGxMYVRjT19FT0FqTU04WTFzd21Eb2w4V1p3MDlCN1VKcmpmV0VfclpmQ0ZST2NQQTNfbklTXzVwT0R6dHBVLWVGWXRDRU5ac2piX2JmWTM1THJ4ZU90Wmp1ekVHSmlPNXFkVVdOeGI3VXFzRzF4MjM4M1JkYzZyX2VzTG9FNEtx0gHkAUFVX3lxTE1vU1d1aGVOcVJIUlRGc2tFUzhtT3pST2Q0STd2ZFFZZUFDS2JZUHZrUjBCUm5aUndwdXhBaVdkWTdheUcwa0xhSVRlVGVYbXdtdHpCd3VuR29wOUQwVlozWWJOU2l4OUZaSDBDTE45SmNQbnBPRXlkUEtMN3FseWFEUXlNU09KS0FZZ2VMN21TVzRlU0N1ZDF1NEVURFBYek5kSWFNWER3eGNjYnRHNTZmbm5zbC0ycTlnOUUyVDNXQVdHZUNNQk9nMWVld2FKczhtaFAzZlRTNWNjcjJlUTZJSXRYSA?oc=5",
-     "fecha": "2026-12-17T15:56:00.000Z",
-     "resumen": ""
-    }
-   ],
-   "medios": [
-    "El Espectador",
-    "El País",
-    "AS Colombia"
-   ]
-  },
-  {
-   "id": "a14407ba9ff1",
-   "titular": "Senador Alex Flórez de nuevo en líos; expareja le reclama el pago del colegio de su hijo: “Lástima tener que recurrir a esto”",
+   "id": "0f5097c32fcc",
+   "titular": "Las lluvias en Ecuador dejan más de 74 fallecidos y cerca de 142.000 damnificados",
    "region": "Nacional",
-   "fecha": "2026-12-19T14:53:33.000Z",
+   "fecha": "2026-12-19T19:00:54.000Z",
    "items": [
     {
-     "id": "a14407ba9ff1",
+     "id": "0f5097c32fcc",
+     "fuente": "larepublica",
+     "medio": "La República",
+     "titulo": "Las lluvias en Ecuador dejan más de 74 fallecidos y cerca de 142.000 damnificados",
+     "url": "https://www.larepublica.co/globoeconomia/las-lluvias-en-ecuador-dejan-mas-de-74-fallecidos-y-cerca-de-142-000-damnificados-4550722",
+     "fecha": "2026-12-19T19:00:54.000Z",
+     "resumen": "El balance de la Secretaría Nacional de Gestión de Riesgos también reportó 83 heridos entre el 29 de agosto y el 18 de diciembr"
+    }
+   ],
+   "medios": [
+    "La República"
+   ]
+  },
+  {
+   "id": "cc1dedec3617",
+   "titular": "Nueva Zelanda vs. Egipto: hora y dónde ver en Colombia el duelo entre Mohamed Salah y Chris Wood en el Mundial 2026",
+   "region": "Nacional",
+   "fecha": "2026-12-19T19:00:43.000Z",
+   "items": [
+    {
+     "id": "cc1dedec3617",
+     "fuente": "infobae-colombia",
+     "medio": "Infobae Colombia",
+     "titulo": "Nueva Zelanda vs. Egipto: hora y dónde ver en Colombia el duelo entre Mohamed Salah y Chris Wood en el Mundial 2026",
+     "url": "https://www.infobae.com/colombia/deportes/2026/06/20/nueva-zelanda-vs-egipto-hora-y-donde-ver-en-colombia-el-duelo-entre-mohamed-salah-y-chris-wood-en-el-mundial-2026/",
+     "fecha": "2026-12-19T19:00:43.000Z",
+     "resumen": "El equipo de los \"All Whites\" buscará su primera victoria en el grupo G, en una zona en la cual las cuatro selecciones están empatadas"
+    },
+    {
+     "id": "3dbd7a5261ce",
+     "fuente": "infobae-colombia",
+     "medio": "Infobae Colombia",
+     "titulo": "Croacia vs. Ghana: hora y dónde ver en Colombia el duelo decisivo del grupo L del Mundial 2026",
+     "url": "https://www.infobae.com/colombia/deportes/2026/06/26/croacia-vs-ghana-hora-y-donde-ver-en-colombia-el-duelo-decisivo-del-grupo-l-del-mundial-2026/",
+     "fecha": "2026-12-19T18:47:46.000Z",
+     "resumen": "El cuadro de Luka Modrić buscará asegurar la clasificación a la siguiente instancia frente a los \"Black Stars\" de Thomas Partey, Jordan Ayew e Iñaki Williams"
+    },
+    {
+     "id": "1d37b241d1ee",
+     "fuente": "infobae-colombia",
+     "medio": "Infobae Colombia",
+     "titulo": "Brasil vs. Noruega: hora y dónde ver en Colombia el duelo entre Vinicius Jr. y Erling Haaland por el Mundial 2026",
+     "url": "https://www.infobae.com/colombia/deportes/2026/07/04/brasil-vs-noruega-hora-y-donde-ver-en-colombia-el-duelo-entre-vinicius-jr-y-erling-halaand-por-el-mundial-2026/",
+     "fecha": "2026-12-19T18:39:13.000Z",
+     "resumen": "El duelo de los octavos de final de la Copa del Mundo tendrá un choque de superestrellas tanto del Real Madrid como del Manchester City"
+    },
+    {
+     "id": "f7b2bfe4d2e6",
+     "fuente": "infobae-colombia",
+     "medio": "Infobae Colombia",
+     "titulo": "Noruega vs. Inglaterra: hora y dónde ver en Colombia los cuartos de final del Mundial 2026",
+     "url": "https://www.infobae.com/colombia/deportes/2026/07/10/noruega-vs-inglaterra-hora-y-donde-ver-en-colombia-los-cuartos-de-final-del-mundial-2026/",
+     "fecha": "2026-12-19T18:22:18.000Z",
+     "resumen": "Los “Vikingos” y los “Tres Leones” buscarán instalarse entre los cuatro mejores equipos del planeta en la cita que se lleva a cabo en Norteamérica, México y Canadá"
+    },
+    {
+     "id": "0981ac957a6c",
+     "fuente": "infobae-colombia",
+     "medio": "Infobae Colombia",
+     "titulo": "Argentina vs. Suiza: hora y dónde ver en Colombia a Lionel Messi y otras figuras en acción por los cuartos de final del Mundial 2026",
+     "url": "https://www.infobae.com/colombia/deportes/2026/07/10/argentina-vs-suiza-hora-y-donde-ver-en-colombia-a-lionel-messi-y-otras-figuras-en-accion-por-los-cuartos-de-final-del-mundial-2026/",
+     "fecha": "2026-12-19T18:19:24.000Z",
+     "resumen": "El campeón del mundo buscará instalarse entre las cuatro mejores selecciones del planeta, mientras que el equipo dirigido por Murat Yakin sueña con dar el golpe del mundo deportivo"
+    },
+    {
+     "id": "9c412c1ab503",
+     "fuente": "infobae-colombia",
+     "medio": "Infobae Colombia",
+     "titulo": "Argentina vs. Inglaterra: hora y dónde ver en Colombia la semifinal del Mundial 2026",
+     "url": "https://www.infobae.com/colombia/deportes/2026/07/14/argentina-vs-inglaterra-hora-y-donde-ver-en-colombia-la-semifinal-del-mundial-2026/",
+     "fecha": "2026-12-19T18:15:15.000Z",
+     "resumen": "El campeón del mundo se medirá ante los \"Tres Leones\", en uno de los clásicos del fútbol mundial que definirá el segundo cupo al partido decisivo que se jugará en Nueva York-Nueva Jersey"
+    }
+   ],
+   "medios": [
+    "Infobae Colombia"
+   ]
+  },
+  {
+   "id": "6f320af9c5f9",
+   "titular": "¿Vienen problemas en el amor?: las reveladoras predicciones de Walter Mercado para este 20 de diciembre",
+   "region": "Nacional",
+   "fecha": "2026-12-19T18:59:48.000Z",
+   "items": [
+    {
+     "id": "6f320af9c5f9",
      "fuente": "semana",
      "medio": "Semana",
-     "titulo": "Senador Alex Flórez de nuevo en líos; expareja le reclama el pago del colegio de su hijo: “Lástima tener que recurrir a esto”",
-     "url": "https://www.semana.com/politica/articulo/senador-alex-florez-de-nuevo-en-lios-expareja-le-reclama-el-pago-del-colegio-de-su-hijo-lastima-tener-que-recurrir-a-esto/202633/",
-     "fecha": "2026-12-19T14:53:33.000Z",
+     "titulo": "¿Vienen problemas en el amor?: las reveladoras predicciones de Walter Mercado para este 20 de diciembre",
+     "url": "https://www.semana.com/gente/articulo/vienen-problemas-en-el-amor-las-reveladoras-predicciones-de-walter-mercado-para-este-20-de-diciembre/202648/",
+     "fecha": "2026-12-19T18:59:48.000Z",
      "resumen": ""
     }
    ],
@@ -1586,48 +1345,58 @@
    ]
   },
   {
-   "id": "c09531a4aff7",
-   "titular": "Pitbull, uno de los artistas que cantará en Barranquilla durante el Carnaval 2027",
+   "id": "3914adbfd584",
+   "titular": "Escocia vs. Brasil: hora y dónde ver en Colombia al equipo de Andrew Robertson en el Mundial 2026",
    "region": "Nacional",
-   "fecha": "2026-12-19T14:48:59.000Z",
+   "fecha": "2026-12-19T18:58:21.000Z",
    "items": [
     {
-     "id": "c09531a4aff7",
-     "fuente": "caracol",
-     "medio": "Caracol Radio",
-     "titulo": "Pitbull, uno de los artistas que cantará en Barranquilla durante el Carnaval 2027",
-     "url": "https://caracol.com.co/2026/12/19/pitbull-uno-de-los-artistas-que-cantara-en-barranquilla-durante-el-carnaval-2027/",
-     "fecha": "2026-12-19T14:48:59.000Z",
-     "resumen": ""
-    },
-    {
-     "id": "50035fd5a12f",
+     "id": "3914adbfd584",
      "fuente": "infobae-colombia",
      "medio": "Infobae Colombia",
-     "titulo": "Pitbull es el primer artista confirmado del SuperMetro Concierto del Carnaval de Barranquilla 2027: todos los detalles",
-     "url": "https://www.infobae.com/colombia/2026/12/19/pitbull-es-el-primer-artista-confirmado-del-supermetro-concierto-del-carnaval-de-barranquilla-2027-todos-los-detalles/",
-     "fecha": "2026-12-19T01:54:11.000Z",
-     "resumen": "El cantante cubanoamericano será el primer nombre de la cartelera musical, que regresará renovada a este escenario tras las obras de remodelación que se adelantaron durante todo 2026"
+     "titulo": "Escocia vs. Brasil: hora y dónde ver en Colombia al equipo de Andrew Robertson en el Mundial 2026",
+     "url": "https://www.infobae.com/colombia/deportes/2026/06/23/escocia-vs-brasil-hora-y-donde-ver-en-colombia-al-equipo-de-andrew-robertson-en-el-mundial-2026/",
+     "fecha": "2026-12-19T18:58:21.000Z",
+     "resumen": "El equipo escocés dirigido por Steve Clarke buscará hacer historia cuando enfrente a la cinco veces campeona del mundo, al intentar buscar la clasificación a la siguiente fase"
     }
    ],
    "medios": [
-    "Caracol Radio",
     "Infobae Colombia"
    ]
   },
   {
-   "id": "50217fb34983",
-   "titular": "Luz Stella Murgas reconoció gestión tras lograr que US$2.100 millones en exportaciones se lleven a EE. UU. sin arancel",
+   "id": "fbde9ec7e8b7",
+   "titular": "Ordenan a Anglo cerrar una mina en Chile durante 10 días tras un nuevo derrame",
    "region": "Nacional",
-   "fecha": "2026-12-19T14:45:06.000Z",
+   "fecha": "2026-12-19T18:57:40.000Z",
    "items": [
     {
-     "id": "50217fb34983",
+     "id": "fbde9ec7e8b7",
+     "fuente": "larepublica",
+     "medio": "La República",
+     "titulo": "Ordenan a Anglo cerrar una mina en Chile durante 10 días tras un nuevo derrame",
+     "url": "https://www.larepublica.co/globoeconomia/ordenan-a-anglo-cerrar-una-mina-en-chile-durante-10-dias-tras-un-nuevo-derrame-4550716",
+     "fecha": "2026-12-19T18:57:40.000Z",
+     "resumen": "La suspensión ordenada por el regulador ambiental de Chile se suma a la preocupación mundial por el suministro de cobre tras varios contratiempos en la producción en Chile"
+    }
+   ],
+   "medios": [
+    "La República"
+   ]
+  },
+  {
+   "id": "4221ede2d07a",
+   "titular": "“Quien se robe la plata pública se encontrará de frente con el Tigre”: advierte secretaria de Transparencia",
+   "region": "Nacional",
+   "fecha": "2026-12-19T18:57:38.000Z",
+   "items": [
+    {
+     "id": "4221ede2d07a",
      "fuente": "semana",
      "medio": "Semana",
-     "titulo": "Luz Stella Murgas reconoció gestión tras lograr que US$2.100 millones en exportaciones se lleven a EE. UU. sin arancel",
-     "url": "https://www.semana.com/economia/empresas/articulo/luz-stella-murgas-reconocio-gestion-tras-lograr-que-us2100-millones-en-exportaciones-se-lleven-a-ee-uu-sin-arancel/202606/",
-     "fecha": "2026-12-19T14:45:06.000Z",
+     "titulo": "“Quien se robe la plata pública se encontrará de frente con el Tigre”: advierte secretaria de Transparencia",
+     "url": "https://www.semana.com/nacion/articulo/quien-se-robe-la-plata-publica-se-encontrara-de-frente-con-el-tigre-advierte-secretaria-de-transparencia/202638/",
+     "fecha": "2026-12-19T18:57:38.000Z",
      "resumen": ""
     }
    ],
@@ -1636,58 +1405,18 @@
    ]
   },
   {
-   "id": "802ffc9ae687",
-   "titular": "Capitán del América lanzó crítica antes de la final de Copa por la sequía de títulos: “La molestia es comprensible”",
+   "id": "785afbf9b6d3",
+   "titular": "Zulma Guzmán sería imputada en 2027 por el caso de las frambuesas con talio: esto anunció la Fiscalía",
    "region": "Nacional",
-   "fecha": "2026-12-19T14:41:11.000Z",
+   "fecha": "2026-12-19T18:57:25.000Z",
    "items": [
     {
-     "id": "802ffc9ae687",
-     "fuente": "infobae-colombia",
-     "medio": "Infobae Colombia",
-     "titulo": "Capitán del América lanzó crítica antes de la final de Copa por la sequía de títulos: “La molestia es comprensible”",
-     "url": "https://www.infobae.com/colombia/deportes/2026/12/19/capitan-del-america-lanzo-critica-antes-de-la-final-de-copa-por-la-sequia-de-titulos-la-molestia-es-comprensible/",
-     "fecha": "2026-12-19T14:41:11.000Z",
-     "resumen": "Rafael Carrascal afirmó que la definición en Manizales representa una oportunidad para seguir el camino de los referentes del club y convertirse en inspiración para las nuevas generaciones de aficionados de los rojos"
-    }
-   ],
-   "medios": [
-    "Infobae Colombia"
-   ]
-  },
-  {
-   "id": "be82802ca3de",
-   "titular": "Extracción de datos y trayectorias: así apoyó el Comando Sur la pesquisa por el dron en Pasto",
-   "region": "Nacional",
-   "fecha": "2026-12-19T14:40:21.000Z",
-   "items": [
-    {
-     "id": "be82802ca3de",
-     "fuente": "infobae-colombia",
-     "medio": "Infobae Colombia",
-     "titulo": "Extracción de datos y trayectorias: así apoyó el Comando Sur la pesquisa por el dron en Pasto",
-     "url": "https://www.infobae.com/colombia/2026/12/19/extraccion-de-datos-y-trayectorias-asi-apoyo-el-comando-sur-la-pesquisa-por-el-dron-en-pasto/",
-     "fecha": "2026-12-19T14:40:21.000Z",
-     "resumen": "La cooperación técnica permitió orientar en tiempo récord la investigación logrando la captura de cinco personas, quienes tendrían vínculos con las disidencias de “Iván Mordisco”, una hipótesis bajo verificación"
-    }
-   ],
-   "medios": [
-    "Infobae Colombia"
-   ]
-  },
-  {
-   "id": "9fd4c8f64f7a",
-   "titular": "Recuperan 30 vacas avaluadas en $130 millones tras ser hurtadas en Caquetá: un capturado en Popayán",
-   "region": "Nacional",
-   "fecha": "2026-12-19T14:40:12.000Z",
-   "items": [
-    {
-     "id": "9fd4c8f64f7a",
+     "id": "785afbf9b6d3",
      "fuente": "elpais-cali",
      "medio": "El País Cali",
-     "titulo": "Recuperan 30 vacas avaluadas en $130 millones tras ser hurtadas en Caquetá: un capturado en Popayán",
-     "url": "https://www.elpais.com.co/judicial/recuperan-30-vacas-avaluadas-en-130-millones-tras-ser-hurtadas-en-caqueta-un-capturado-en-popayan-1912.html",
-     "fecha": "2026-12-19T14:40:12.000Z",
+     "titulo": "Zulma Guzmán sería imputada en 2027 por el caso de las frambuesas con talio: esto anunció la Fiscalía",
+     "url": "https://www.elpais.com.co/judicial/zulma-guzman-seria-imputada-en-2027-por-el-caso-de-las-frambuesas-con-talio-esto-anuncio-la-fiscalia-1925.html",
+     "fecha": "2026-12-19T18:57:25.000Z",
      "resumen": ""
     }
    ],
@@ -1696,98 +1425,64 @@
    ]
   },
   {
-   "id": "c720f4dcd4b5",
-   "titular": "Investigan doble homicidio en Galapa, Atlántico: sicarios se movilizaban en una moto",
+   "id": "13bdb556ff16",
+   "titular": "Colombia vs. RD Congo: hora y dónde ver a la Tricolor en la segunda fecha del grupo K del Mundial 2026",
    "region": "Nacional",
-   "fecha": "2026-12-19T14:38:29.000Z",
+   "fecha": "2026-12-19T18:56:23.000Z",
    "items": [
     {
-     "id": "c720f4dcd4b5",
-     "fuente": "caracol",
-     "medio": "Caracol Radio",
-     "titulo": "Investigan doble homicidio en Galapa, Atlántico: sicarios se movilizaban en una moto",
-     "url": "https://caracol.com.co/2026/12/19/investigan-doble-homicidio-en-galapa-atlantico-sicarios-se-movilizaban-en-una-moto/",
-     "fecha": "2026-12-19T14:38:29.000Z",
-     "resumen": ""
-    }
-   ],
-   "medios": [
-    "Caracol Radio"
-   ]
-  },
-  {
-   "id": "ce91722c3c92",
-   "titular": "Lluvias y temperaturas de hasta 40°C: así estará el clima del fin de semana 19 y 20 de diciembre",
-   "region": "Nacional",
-   "fecha": "2026-12-19T14:38:13.000Z",
-   "items": [
-    {
-     "id": "ce91722c3c92",
-     "fuente": "caracol",
-     "medio": "Caracol Radio",
-     "titulo": "Lluvias y temperaturas de hasta 40°C: así estará el clima del fin de semana 19 y 20 de diciembre",
-     "url": "https://caracol.com.co/2026/12/19/lluvias-y-temperaturas-de-hasta-40c-asi-estara-el-clima-del-fin-de-semana-19-y-20-de-diciembre/",
-     "fecha": "2026-12-19T14:38:13.000Z",
-     "resumen": ""
+     "id": "13bdb556ff16",
+     "fuente": "infobae-colombia",
+     "medio": "Infobae Colombia",
+     "titulo": "Colombia vs. RD Congo: hora y dónde ver a la Tricolor en la segunda fecha del grupo K del Mundial 2026",
+     "url": "https://www.infobae.com/colombia/deportes/2026/06/23/colombia-vs-rd-congo-hora-y-donde-ver-a-la-tricolor-en-la-segunda-fecha-del-grupo-k-del-mundial-2026/",
+     "fecha": "2026-12-19T18:56:23.000Z",
+     "resumen": "Los “Cafeteros” dirigidos por Néstor Lorenzo buscará su pase a la siguiente ronda cuando enfrente a los “Leopardos”"
     },
     {
-     "id": "77ce5852d089",
+     "id": "9d46f71df969",
      "fuente": "infobae-colombia",
      "medio": "Infobae Colombia",
-     "titulo": "¿Cómo estará el clima en Barranquilla este 19 de diciembre?",
-     "url": "https://www.infobae.com/colombia/2026/12/19/como-estara-el-clima-en-barranquilla-este-19-de-diciembre/",
-     "fecha": "2026-12-19T11:32:37.000Z",
-     "resumen": "El clima en Colombia se ve alterado debido a su complejidad geográfica como lo son las costas del Mar Caribe al Norte, la corriente del Océano Pacífico, así como las cordilleras que lo atraviesan por el centro de norte a sur."
+     "titulo": "Sudáfrica vs. Corea del Sur: hora y dónde ver en Colombia el partido del grupo A del Mundial 2026",
+     "url": "https://www.infobae.com/colombia/deportes/2026/06/23/sudafrica-vs-corea-del-sur-hora-y-donde-ver-en-colombia-el-partido-del-grupo-a-del-mundial-2026/",
+     "fecha": "2026-12-19T18:53:57.000Z",
+     "resumen": "El cuadro de los \"Tigres\" buscarán la victoria para seguir con vida en la Copa del Mundo, mientras que los \"Bafana Bafana\" hacen cuentas"
     },
     {
-     "id": "b514a2e914e3",
+     "id": "20204c6a0c1a",
      "fuente": "infobae-colombia",
      "medio": "Infobae Colombia",
-     "titulo": "Clima en Cartagena para hoy, sábado 19 de diciembre de 2026: Adiós a la incertidumbre así estará el clima en la arenosa",
-     "url": "https://www.infobae.com/colombia/2026/12/19/clima-en-cartagena-para-hoy-sabado-19-de-diciembre-de-2026-adios-a-la-incertidumbre-asi-estara-el-clima-en-la-arenosa/",
-     "fecha": "2026-12-19T10:30:00.000Z",
-     "resumen": "El estado del tiempo en Colombia cambia constantemente, por eso es importante mantenerse actualizado y estar preparado ante las adversidades atmosféricas de este día"
-    }
-   ],
-   "medios": [
-    "Caracol Radio",
-    "Infobae Colombia"
-   ]
-  },
-  {
-   "id": "1b8573faf971",
-   "titular": "Asciende el número de lesionados por pólvora en Norte de Santander",
-   "region": "Nacional",
-   "fecha": "2026-12-19T14:36:34.000Z",
-   "items": [
+     "titulo": "Inglaterra vs. RD Congo: hora y dónde ver a los “Leopardos” por el Mundial 2026",
+     "url": "https://www.infobae.com/colombia/deportes/2026/06/30/inglaterra-vs-rd-congo-hora-y-donde-ver-a-los-leopardos-por-el-mundial-2026/",
+     "fecha": "2026-12-19T18:45:20.000Z",
+     "resumen": "El cuadro dirigido por Sébastien Desabre buscará dar el golpe ante uno de los favoritos a llevarse el trofeo"
+    },
     {
-     "id": "1b8573faf971",
-     "fuente": "caracol",
-     "medio": "Caracol Radio",
-     "titulo": "Asciende el número de lesionados por pólvora en Norte de Santander",
-     "url": "https://caracol.com.co/2026/12/19/asciende-el-numero-de-lesionados-por-polvora-en-norte-de-santander/",
-     "fecha": "2026-12-19T14:36:34.000Z",
-     "resumen": ""
-    }
-   ],
-   "medios": [
-    "Caracol Radio"
-   ]
-  },
-  {
-   "id": "be3b86503eb2",
-   "titular": "Restrepo responde a Petro por el acuerdo con EE. UU. y le reprocha cuatro rebajas de calificación",
-   "region": "Nacional",
-   "fecha": "2026-12-19T14:35:50.000Z",
-   "items": [
-    {
-     "id": "be3b86503eb2",
+     "id": "fe1e2a99f981",
      "fuente": "infobae-colombia",
      "medio": "Infobae Colombia",
-     "titulo": "Restrepo responde a Petro por el acuerdo con EE. UU. y le reprocha cuatro rebajas de calificación",
-     "url": "https://www.infobae.com/colombia/2026/12/19/restrepo-responde-a-petro-por-el-acuerdo-con-ee-uu-y-le-reprocha-cuatro-rebajas-de-calificacion/",
-     "fecha": "2026-12-19T14:35:50.000Z",
-     "resumen": "El vicepresidente cuestionó al exmandatario por vincularlo con la pérdida del grado de inversión y defendió la negociación que amplía las exportaciones colombianas libres de aranceles"
+     "titulo": "México vs. Inglaterra: hora y dónde ver en Colombia el partidazo de los octavos de final del Mundial 2026",
+     "url": "https://www.infobae.com/colombia/deportes/2026/07/04/mexico-vs-inglaterra-hora-y-donde-ver-en-colombia-el-partidazo-de-los-octavos-de-final-del-mundial-2026/",
+     "fecha": "2026-12-19T18:34:41.000Z",
+     "resumen": "El local sueña con pasar por primera vez a los cuartos de final en su historia, mientras que el equipo inglés busca ser protagonista, 60 años después"
+    },
+    {
+     "id": "b6fcecaec26c",
+     "fuente": "infobae-colombia",
+     "medio": "Infobae Colombia",
+     "titulo": "Francia vs. Marruecos: hora y dónde ver en Colombia el partidazo por los cuartos de final del Mundial 2026",
+     "url": "https://www.infobae.com/colombia/deportes/2026/07/08/francia-vs-marruecos-hora-y-donde-ver-en-colombia-el-partidazo-por-los-cuartos-de-final-del-mundial-2026/",
+     "fecha": "2026-12-19T18:29:02.000Z",
+     "resumen": "\"Les Bleus\" quieren tomar revancha de lo ocurrido en Qatar 2022, al igual que los \"Leones del Atlas\" ante su rival de turno"
+    },
+    {
+     "id": "3eb366f34dac",
+     "fuente": "infobae-colombia",
+     "medio": "Infobae Colombia",
+     "titulo": "España vs. Bélgica: hora y dónde ver en Colombia los cuartos del final del Mundial 2026",
+     "url": "https://www.infobae.com/colombia/deportes/2026/07/09/espana-vs-belgica-hora-y-donde-ver-en-colombia-los-cuartos-del-final-del-mundial-2026/",
+     "fecha": "2026-12-19T18:25:33.000Z",
+     "resumen": "Las ocho mejores selecciones del mundo comenzarán a medir sus condiciones de favoritos a llevarse el trofeo en el Metlife Stadium"
     }
    ],
    "medios": [
@@ -1795,18 +1490,38 @@
    ]
   },
   {
-   "id": "cff68362b881",
-   "titular": "Lula le promete prótesis a una mujer en vivo y su respuesta se volvió viral: “En el 2025 me dijiste lo mismo”",
+   "id": "9f0e12d9c572",
+   "titular": "El Ministerio TIC impuso sanciones a operadores móviles por más de $9.450 millones",
    "region": "Nacional",
-   "fecha": "2026-12-19T14:35:21.000Z",
+   "fecha": "2026-12-19T18:54:29.000Z",
    "items": [
     {
-     "id": "cff68362b881",
+     "id": "9f0e12d9c572",
+     "fuente": "larepublica",
+     "medio": "La República",
+     "titulo": "El Ministerio TIC impuso sanciones a operadores móviles por más de $9.450 millones",
+     "url": "https://www.larepublica.co/economia/multas-a-operadores-moviles-4550725",
+     "fecha": "2026-12-19T18:54:29.000Z",
+     "resumen": "Desde el 7 de agosto la entidad ha puesto estas multas por fallas en los servicios he indagaciones preliminares sobre las interrupciones que han afectado a los usuarios"
+    }
+   ],
+   "medios": [
+    "La República"
+   ]
+  },
+  {
+   "id": "35244157c225",
+   "titular": "Operadores de telefonía móvil reciben millonarias sanciones por incumplimientos: MinTIC revela balance",
+   "region": "Nacional",
+   "fecha": "2026-12-19T18:52:15.000Z",
+   "items": [
+    {
+     "id": "35244157c225",
      "fuente": "semana",
      "medio": "Semana",
-     "titulo": "Lula le promete prótesis a una mujer en vivo y su respuesta se volvió viral: “En el 2025 me dijiste lo mismo”",
-     "url": "https://www.semana.com/mundo/articulo/lula-le-promete-protesis-a-una-mujer-en-vivo-y-su-respuesta-se-volvio-viral-en-el-2025-me-dijiste-lo-mismo/202621/",
-     "fecha": "2026-12-19T14:35:21.000Z",
+     "titulo": "Operadores de telefonía móvil reciben millonarias sanciones por incumplimientos: MinTIC revela balance",
+     "url": "https://www.semana.com/tecnologia/articulo/operadores-de-telefonia-movil-reciben-millonarias-sanciones-por-incumplimientos-mintic-revela-balance/202615/",
+     "fecha": "2026-12-19T18:52:15.000Z",
      "resumen": ""
     }
    ],
@@ -1815,38 +1530,67 @@
    ]
   },
   {
-   "id": "1e956d3b8fc2",
-   "titular": "Las herramientas tecnológicas que se están usando para el aseo navideño",
+   "id": "23b4aec3d6a3",
+   "titular": "Noruega vs. Francia: hora y dónde ver en Colombia el partido entre Kylian Mbappé y Erling Haaland en el Mundial 2026",
    "region": "Nacional",
-   "fecha": "2026-12-19T14:35:16.000Z",
+   "fecha": "2026-12-19T18:50:30.000Z",
    "items": [
     {
-     "id": "1e956d3b8fc2",
-     "fuente": "larepublica",
-     "medio": "La República",
-     "titulo": "Las herramientas tecnológicas que se están usando para el aseo navideño",
-     "url": "https://www.larepublica.co/internet-economy/las-herramientas-tecnologicas-que-se-estan-usando-para-el-aseo-navideno-4550629",
-     "fecha": "2026-12-19T14:35:16.000Z",
-     "resumen": "Una de las opciones son los robots aspiradores, dispositivos que recorren automáticamente las habitaciones para recoger polvo, residuos y pelos de mascotas"
+     "id": "23b4aec3d6a3",
+     "fuente": "infobae-colombia",
+     "medio": "Infobae Colombia",
+     "titulo": "Noruega vs. Francia: hora y dónde ver en Colombia el partido entre Kylian Mbappé y Erling Haaland en el Mundial 2026",
+     "url": "https://www.infobae.com/colombia/deportes/2026/06/25/noruega-vs-francia-hora-y-donde-ver-en-colombia-el-duelo-entre-kylian-mbappe-y-erling-haaland-en-el-mundial-2026/",
+     "fecha": "2026-12-19T18:50:30.000Z",
+     "resumen": "El juego entre escandinavos y “Les Blues” será fundamental en la lucha del primer puesto en el grupo I"
+    },
+    {
+     "id": "cf4caeab3ab3",
+     "fuente": "infobae-colombia",
+     "medio": "Infobae Colombia",
+     "titulo": "Paraguay vs. Francia: hora y dónde ver en Colombia el partidazo de los octavos de final del Mundial 2026",
+     "url": "https://www.infobae.com/colombia/deportes/2026/07/03/paraguay-vs-francia-hora-y-donde-ver-en-colombia-el-partidazo-de-los-octavos-de-final-del-mundial-2026/",
+     "fecha": "2026-12-19T18:43:12.000Z",
+     "resumen": "El equipo guaraní dirigido por Gustavo Alfaro, sueña con dar el golpe eliminando al subcampeón del mundo, tras vencer a Alemania"
     }
    ],
    "medios": [
-    "La República"
+    "Infobae Colombia"
    ]
   },
   {
-   "id": "30131fdf9378",
-   "titular": "Vuelo inaugural entre Madrid – Barranquilla aterrizó con 290 pasajeros de varios países",
+   "id": "54bdad265b46",
+   "titular": "Desmantelan gigantesco centro de licor adulterado en Medellín: 7.800 botellas y 50.000 estampillas incautadas",
    "region": "Nacional",
-   "fecha": "2026-12-19T14:32:11.000Z",
+   "fecha": "2026-12-19T18:44:25.000Z",
    "items": [
     {
-     "id": "30131fdf9378",
+     "id": "54bdad265b46",
+     "fuente": "semana",
+     "medio": "Semana",
+     "titulo": "Desmantelan gigantesco centro de licor adulterado en Medellín: 7.800 botellas y 50.000 estampillas incautadas",
+     "url": "https://www.semana.com/nacion/medellin/articulo/desmantelan-gigantesco-centro-de-licor-adulterado-en-medellin-7800-botellas-y-50000-estampillas-incautadas/202625/",
+     "fecha": "2026-12-19T18:44:25.000Z",
+     "resumen": ""
+    }
+   ],
+   "medios": [
+    "Semana"
+   ]
+  },
+  {
+   "id": "f35455019685",
+   "titular": "Comerciantes en Barranquilla advierten pérdidas económicas por sobretasa energética de $25",
+   "region": "Nacional",
+   "fecha": "2026-12-19T18:38:11.000Z",
+   "items": [
+    {
+     "id": "f35455019685",
      "fuente": "caracol",
      "medio": "Caracol Radio",
-     "titulo": "Vuelo inaugural entre Madrid – Barranquilla aterrizó con 290 pasajeros de varios países",
-     "url": "https://caracol.com.co/2026/12/19/vuelo-inaugural-entre-madrid-barranquilla-aterrizo-con-290-pasajeros-de-varios-paises/",
-     "fecha": "2026-12-19T14:32:11.000Z",
+     "titulo": "Comerciantes en Barranquilla advierten pérdidas económicas por sobretasa energética de $25",
+     "url": "https://caracol.com.co/2026/12/19/comerciantes-en-barranquilla-advierten-perdidas-economicas-por-sobretasa-energetica-de-25/",
+     "fecha": "2026-12-19T18:38:11.000Z",
      "resumen": ""
     }
    ],
@@ -1855,19 +1599,169 @@
    ]
   },
   {
-   "id": "f1fc1d644b9f",
-   "titular": "Ataque de drones rusos a petrolero en Rumanía extiende la tensión de la guerra al mar Negro",
+   "id": "9462086cb465",
+   "titular": "De La Espriella condecoró a generales de la Policía que lideraron rescate de secuestrados del Éxito, en Cartagena",
    "region": "Nacional",
-   "fecha": "2026-12-19T14:31:34.000Z",
+   "fecha": "2026-12-19T18:36:43.000Z",
    "items": [
     {
-     "id": "f1fc1d644b9f",
+     "id": "9462086cb465",
+     "fuente": "elpais-cali",
+     "medio": "El País Cali",
+     "titulo": "De La Espriella condecoró a generales de la Policía que lideraron rescate de secuestrados del Éxito, en Cartagena",
+     "url": "https://www.elpais.com.co/judicial/de-la-espriella-condecoro-a-generales-de-la-policia-que-lideraron-rescate-de-secuestrados-del-exito-en-cartagena-1943.html",
+     "fecha": "2026-12-19T18:36:43.000Z",
+     "resumen": ""
+    },
+    {
+     "id": "8507078fdd2e",
+     "fuente": "infobae-colombia",
+     "medio": "Infobae Colombia",
+     "titulo": "Abelardo de la Espriella condecoró a generales de la Policía que participaron en el rescate de los secuestrados en el Éxito de Cartagena",
+     "url": "https://www.infobae.com/colombia/2026/12/19/abelardo-de-la-espriella-condecoro-a-generales-de-la-policia-que-participaron-en-el-rescate-de-los-secuestrados-en-el-exito-de-cartagena/",
+     "fecha": "2026-12-19T18:09:16.000Z",
+     "resumen": "El acto incluyó distinciones para integrantes del Comando de Operaciones Especiales (Copes) que intervinieron en el procedimiento, así como para otros miembros de la cúpula militar y policial"
+    }
+   ],
+   "medios": [
+    "El País Cali",
+    "Infobae Colombia"
+   ]
+  },
+  {
+   "id": "5577e7acdc4e",
+   "titular": "Trump presiona a Corea del Sur sobre brecha comercial y costos de tropas",
+   "region": "Nacional",
+   "fecha": "2026-12-19T18:34:48.000Z",
+   "items": [
+    {
+     "id": "5577e7acdc4e",
+     "fuente": "larepublica",
+     "medio": "La República",
+     "titulo": "Trump presiona a Corea del Sur sobre brecha comercial y costos de tropas",
+     "url": "https://www.larepublica.co/globoeconomia/trump-presiono-a-corea-sobre-brecha-comercial-y-costos-de-tropas-en-el-g20-4550718",
+     "fecha": "2026-12-19T18:34:48.000Z",
+     "resumen": "Durante las conversaciones, Estados Unidos \"hizo especial énfasis\" en el creciente desequilibrio comercial"
+    }
+   ],
+   "medios": [
+    "La República"
+   ]
+  },
+  {
+   "id": "2b257404b39c",
+   "titular": "El pueblo que quedó completamente inhabitado: 110 familias campesinas huyeron de sus hogares por grupos armados en Valdivia, Antioquia",
+   "region": "Nacional",
+   "fecha": "2026-12-19T18:34:19.000Z",
+   "items": [
+    {
+     "id": "2b257404b39c",
+     "fuente": "eltiempo",
+     "medio": "El Tiempo",
+     "titulo": "El pueblo que quedó completamente inhabitado: 110 familias campesinas huyeron de sus hogares por grupos armados en Valdivia, Antioquia",
+     "url": "https://www.eltiempo.com/colombia/medellin/el-pueblo-que-quedo-completamente-inhabitado-340-campesinos-huyeron-de-sus-hogares-por-grupos-armados-en-valdivia-antioquia-3610638",
+     "fecha": "2026-12-19T18:34:19.000Z",
+     "resumen": "Consejo de seguridad confirmó que 110 familias abandonaron la zona tras los combates entre 'clan del Golfo', el Eln y disidencias."
+    }
+   ],
+   "medios": [
+    "El Tiempo"
+   ]
+  },
+  {
+   "id": "a23b4d809c25",
+   "titular": "Dos presos escapan de una cárcel en Bélgica tras descender con sábanas anudadas",
+   "region": "Nacional",
+   "fecha": "2026-12-19T18:33:54.000Z",
+   "items": [
+    {
+     "id": "a23b4d809c25",
+     "fuente": "caracol",
+     "medio": "Caracol Radio",
+     "titulo": "Dos presos escapan de una cárcel en Bélgica tras descender con sábanas anudadas",
+     "url": "https://caracol.com.co/2026/12/19/dos-presos-escapan-de-una-carcel-en-belgica-tras-descender-con-sabanas-anudadas/",
+     "fecha": "2026-12-19T18:33:54.000Z",
+     "resumen": ""
+    }
+   ],
+   "medios": [
+    "Caracol Radio"
+   ]
+  },
+  {
+   "id": "6ce467f4d29e",
+   "titular": "Vela del cuarto domingo de Adviento 2026: color, significado y oración en familia",
+   "region": "Nacional",
+   "fecha": "2026-12-19T18:33:45.000Z",
+   "items": [
+    {
+     "id": "6ce467f4d29e",
+     "fuente": "infobae-colombia",
+     "medio": "Infobae Colombia",
+     "titulo": "Vela del cuarto domingo de Adviento 2026: color, significado y oración en familia",
+     "url": "https://www.infobae.com/colombia/2026/12/19/vela-del-cuarto-domingo-de-adviento-2026-color-significado-y-oracion-en-familia/",
+     "fecha": "2026-12-19T18:33:45.000Z",
+     "resumen": "La celebración católica será el 20 de diciembre y propone una reflexión sobre la Anunciación, María y la cercanía del nacimiento de Jesús"
+    }
+   ],
+   "medios": [
+    "Infobae Colombia"
+   ]
+  },
+  {
+   "id": "2fd83f8c3c37",
+   "titular": "Colombia es Música Sacra recorrerá seis destinos del país con conciertos gratuitos",
+   "region": "Nacional",
+   "fecha": "2026-12-19T18:30:31.000Z",
+   "items": [
+    {
+     "id": "2fd83f8c3c37",
+     "fuente": "caracol",
+     "medio": "Caracol Radio",
+     "titulo": "Colombia es Música Sacra recorrerá seis destinos del país con conciertos gratuitos",
+     "url": "https://caracol.com.co/2026/12/19/colombia-es-musica-sacra-recorrera-seis-destinos-del-pais-con-conciertos-gratuitos/",
+     "fecha": "2026-12-19T18:30:31.000Z",
+     "resumen": ""
+    }
+   ],
+   "medios": [
+    "Caracol Radio"
+   ]
+  },
+  {
+   "id": "aff179d212be",
+   "titular": "Abelardo De La Espriella pide al Inpec que traslade a Sneyder Pinilla a la cárcel de máxima seguridad de Cómbita",
+   "region": "Nacional",
+   "fecha": "2026-12-19T18:29:05.000Z",
+   "items": [
+    {
+     "id": "aff179d212be",
+     "fuente": "semana",
+     "medio": "Semana",
+     "titulo": "Abelardo De La Espriella pide al Inpec que traslade a Sneyder Pinilla a la cárcel de máxima seguridad de Cómbita",
+     "url": "https://www.semana.com/nacion/articulo/abelardo-de-la-espriella-pide-al-inpec-que-traslade-a-sneyder-pinilla-a-la-carcel-de-maxima-seguridad-de-combita/202605/",
+     "fecha": "2026-12-19T18:29:05.000Z",
+     "resumen": ""
+    }
+   ],
+   "medios": [
+    "Semana"
+   ]
+  },
+  {
+   "id": "0c8451532944",
+   "titular": "\"Mientras siga en el cargo\": EE. UU. mantiene la inmunidad judicial de Delcy Rodríguez",
+   "region": "Nacional",
+   "fecha": "2026-12-19T18:28:33.000Z",
+   "items": [
+    {
+     "id": "0c8451532944",
      "fuente": "elespectador",
      "medio": "El Espectador",
-     "titulo": "Ataque de drones rusos a petrolero en Rumanía extiende la tensión de la guerra al mar Negro",
-     "url": "https://www.elespectador.com/mundo/europa/ataque-de-drones-rusos-a-petrolero-en-rumania-extiende-la-tension-de-la-guerra-al-mar-negro/",
-     "fecha": "2026-12-19T14:31:34.000Z",
-     "resumen": "Tres buques mercantes reportaron incidentes en aguas rumanas del mar Negro, incluido un petrolero alcanzado por un dron que se incendió."
+     "titulo": "\"Mientras siga en el cargo\": EE. UU. mantiene la inmunidad judicial de Delcy Rodríguez",
+     "url": "https://www.elespectador.com/mundo/america/mientras-siga-en-el-cargo-ee-uu-mantiene-la-inmunidad-judicial-de-delcy-rodriguez/",
+     "fecha": "2026-12-19T18:28:33.000Z",
+     "resumen": "El Gobierno de Donald Trump reconoció la inmunidad de Delcy Rodríguez como presidenta encargada de Venezuela ante los tribunales estadounidenses."
     }
    ],
    "medios": [
@@ -1875,119 +1769,59 @@
    ]
   },
   {
-   "id": "16dedcbfe058",
-   "titular": "El papa León XIV recibió en audiencia privada al rey Juan Carlos I",
+   "id": "248a2adff1cf",
+   "titular": "Carlos Carrillo arremetió contra Angie Rodríguez tras su salida a EE. UU., en donde contaría detalles del Gobierno Petro: \"¡Todo adulador es traidor!\"",
    "region": "Nacional",
-   "fecha": "2026-12-19T14:30:43.000Z",
+   "fecha": "2026-12-19T18:28:23.000Z",
    "items": [
     {
-     "id": "16dedcbfe058",
-     "fuente": "caracol",
-     "medio": "Caracol Radio",
-     "titulo": "El papa León XIV recibió en audiencia privada al rey Juan Carlos I",
-     "url": "https://caracol.com.co/2026/12/19/el-papa-leon-xiv-recibio-en-audiencia-privada-al-rey-juan-carlos-i/",
-     "fecha": "2026-12-19T14:30:43.000Z",
-     "resumen": ""
+     "id": "248a2adff1cf",
+     "fuente": "infobae-colombia",
+     "medio": "Infobae Colombia",
+     "titulo": "Carlos Carrillo arremetió contra Angie Rodríguez tras su salida a EE. UU., en donde contaría detalles del Gobierno Petro: \"¡Todo adulador es traidor!\"",
+     "url": "https://www.infobae.com/colombia/2026/12/19/carlos-carrillo-arremetio-contra-angie-rodriguez-tras-su-salida-a-ee-uu-en-donde-contaria-detalles-del-gobierno-petro-todo-adulador-es-traidor/",
+     "fecha": "2026-12-19T18:28:23.000Z",
+     "resumen": "El exfuncionario tildó de traición el cambio de postura de la exdirectora del Dapre y publicó un video en el que ella elogiaba la figura del mandatario ante su inclusión en la lista de la Oficina de Control de Activos Extranjeros (Ofac)"
     }
    ],
    "medios": [
-    "Caracol Radio"
+    "Infobae Colombia"
    ]
   },
   {
-   "id": "239c7c360ecc",
-   "titular": "“Me cautiva la inteligencia”: Felipe Zuleta habló de la pareja ideal y terminó reconociendo virtud de Gustavo Petro",
+   "id": "153e68d8867c",
+   "titular": "Karen Martínez reveló por qué perdonó infidelidad de Juanes y decidió seguir a su lado",
    "region": "Nacional",
-   "fecha": "2026-12-19T14:28:52.000Z",
+   "fecha": "2026-12-19T18:25:00.000Z",
    "items": [
     {
-     "id": "239c7c360ecc",
-     "fuente": "semana",
-     "medio": "Semana",
-     "titulo": "“Me cautiva la inteligencia”: Felipe Zuleta habló de la pareja ideal y terminó reconociendo virtud de Gustavo Petro",
-     "url": "https://www.semana.com/gente/articulo/me-cautiva-la-inteligencia-felipe-zuleta-hablo-de-la-pareja-ideal-y-termino-reconociendo-virtud-de-gustavo-petro/202636/",
-     "fecha": "2026-12-19T14:28:52.000Z",
-     "resumen": ""
+     "id": "153e68d8867c",
+     "fuente": "elespectador",
+     "medio": "El Espectador",
+     "titulo": "Karen Martínez reveló por qué perdonó infidelidad de Juanes y decidió seguir a su lado",
+     "url": "https://www.elespectador.com/revista-vea/famosos/karen-martinez-revelo-por-que-perdono-infidelidad-de-juanes-y-decidio-seguir-a-su-lado/",
+     "fecha": "2026-12-19T18:25:00.000Z",
+     "resumen": "La actriz habló sobre uno de los momentos más difíciles de su matrimonio con Juanes y explicó qué la llevó a darle una segunda oportunidad al cantante."
     }
    ],
    "medios": [
-    "Semana"
+    "El Espectador"
    ]
   },
   {
-   "id": "9be82ae307dc",
-   "titular": "Dos ataques con explosivos contra establecimientos comerciales en menos de 24 horas en Campoalegre",
+   "id": "a1fbe209736d",
+   "titular": "Bbva apunta a financiar al menos 35% de los planos de infraestructura de México",
    "region": "Nacional",
-   "fecha": "2026-12-19T14:25:53.000Z",
+   "fecha": "2026-12-19T18:24:32.000Z",
    "items": [
     {
-     "id": "9be82ae307dc",
-     "fuente": "caracol",
-     "medio": "Caracol Radio",
-     "titulo": "Dos ataques con explosivos contra establecimientos comerciales en menos de 24 horas en Campoalegre",
-     "url": "https://caracol.com.co/2026/12/19/dos-ataques-con-explosivos-contra-establecimientos-comerciales-en-menos-de-24-horas-en-campoalegre/",
-     "fecha": "2026-12-19T14:25:53.000Z",
-     "resumen": ""
-    }
-   ],
-   "medios": [
-    "Caracol Radio"
-   ]
-  },
-  {
-   "id": "19cea2d2e857",
-   "titular": "Video | Momentos de miedo y zozobra por las llamas y gigantesca cortina de humo en la vía Panamericana tras incineración de tractomula con 9 carros",
-   "region": "Nacional",
-   "fecha": "2026-12-19T14:24:13.000Z",
-   "items": [
-    {
-     "id": "19cea2d2e857",
-     "fuente": "eltiempo",
-     "medio": "El Tiempo",
-     "titulo": "Video | Momentos de miedo y zozobra por las llamas y gigantesca cortina de humo en la vía Panamericana tras incineración de tractomula con 9 carros",
-     "url": "https://www.eltiempo.com/colombia/cali/video-momentos-de-miedo-y-zozobra-por-las-llamas-y-gigantesca-cortina-de-humo-en-la-via-panamericana-tras-incineracion-de-tractomula-con-9-carros-3610611",
-     "fecha": "2026-12-19T14:24:13.000Z",
-     "resumen": "Viajeros y motociclistas quedaron atrapados en jurisdicción de Mercaderes, Cauca, mientras hombres armados quemaban la carga y hurtaban otra niñera."
-    }
-   ],
-   "medios": [
-    "El Tiempo"
-   ]
-  },
-  {
-   "id": "8d6ff0917be2",
-   "titular": "Renta Ciudadana iniciará pagos en Bolívar el 18 de enero de 2027",
-   "region": "Nacional",
-   "fecha": "2026-12-19T14:23:11.000Z",
-   "items": [
-    {
-     "id": "8d6ff0917be2",
-     "fuente": "caracol",
-     "medio": "Caracol Radio",
-     "titulo": "Renta Ciudadana iniciará pagos en Bolívar el 18 de enero de 2027",
-     "url": "https://caracol.com.co/2026/12/19/renta-ciudadana-iniciara-pagos-en-bolivar-el-18-de-enero-de-2027/",
-     "fecha": "2026-12-19T14:23:11.000Z",
-     "resumen": ""
-    }
-   ],
-   "medios": [
-    "Caracol Radio"
-   ]
-  },
-  {
-   "id": "29ecf68d6c74",
-   "titular": "Andi respalda acuerdo con EE.UU. y reconoce iniciativas de Ministerio de Agricultura",
-   "region": "Nacional",
-   "fecha": "2026-12-19T14:19:57.000Z",
-   "items": [
-    {
-     "id": "29ecf68d6c74",
+     "id": "a1fbe209736d",
      "fuente": "larepublica",
      "medio": "La República",
-     "titulo": "Andi respalda acuerdo con EE.UU. y reconoce iniciativas de Ministerio de Agricultura",
-     "url": "https://www.larepublica.co/economia/andi-respalda-acuerdo-con-ee-uu-y-reconoce-iniciativas-de-minagricultura-4550606",
-     "fecha": "2026-12-19T14:19:57.000Z",
-     "resumen": "Murgas dijo que el TLC con EE.UU., que se firmó en 2012, ya contemplaba la eliminación gradual de aranceles a 2030"
+     "titulo": "Bbva apunta a financiar al menos 35% de los planos de infraestructura de México",
+     "url": "https://www.larepublica.co/globoeconomia/bbva-apunta-a-financiar-un-tercio-de-los-planos-de-infraestructura-de-mexico-4550704",
+     "fecha": "2026-12-19T18:24:32.000Z",
+     "resumen": "Aunque el monto total de las inversiones aún está por definirse conforme el gobierno licita los proyectos, el banco español está preparado para financiar alrededor de 35% de las iniciativas en los próximos año"
     }
    ],
    "medios": [
@@ -1995,18 +1829,18 @@
    ]
   },
   {
-   "id": "6bcf07f27e6c",
-   "titular": "Concejal de Circasia, Quindío que fue robado y herido lamenta que sindicado haya quedado en libertad",
+   "id": "989521ee15c7",
+   "titular": "‘Cayenita’, la novena que nació del amor de una abuela por su nieta",
    "region": "Nacional",
-   "fecha": "2026-12-19T14:18:37.000Z",
+   "fecha": "2026-12-19T18:23:18.000Z",
    "items": [
     {
-     "id": "6bcf07f27e6c",
+     "id": "989521ee15c7",
      "fuente": "caracol",
      "medio": "Caracol Radio",
-     "titulo": "Concejal de Circasia, Quindío que fue robado y herido lamenta que sindicado haya quedado en libertad",
-     "url": "https://caracol.com.co/2026/12/19/concejal-de-circasia-quindio-que-fue-robado-y-herido-lamenta-que-sindicado-haya-quedado-en-libertad/",
-     "fecha": "2026-12-19T14:18:37.000Z",
+     "titulo": "‘Cayenita’, la novena que nació del amor de una abuela por su nieta",
+     "url": "https://caracol.com.co/2026/12/19/cayenita-la-novena-que-nacio-del-amor-de-una-abuela-por-su-nieta/",
+     "fecha": "2026-12-19T18:23:18.000Z",
      "resumen": ""
     }
    ],
@@ -2015,38 +1849,98 @@
    ]
   },
   {
-   "id": "b01bd3b675d3",
-   "titular": "El mapa de las más de 185 acciones terroristas que han paralizado la vía Panamericana en 2026: van más de 690 cierres en un poco más de tres años",
+   "id": "7e79d5305de0",
+   "titular": "TransMilenio estrenó un nuevo tramo de la Avenida 68, así fueron los primeros recorridos y la habilitación de estaciones",
    "region": "Nacional",
-   "fecha": "2026-12-19T14:18:28.000Z",
+   "fecha": "2026-12-19T18:23:09.000Z",
    "items": [
     {
-     "id": "b01bd3b675d3",
-     "fuente": "eltiempo",
-     "medio": "El Tiempo",
-     "titulo": "El mapa de las más de 185 acciones terroristas que han paralizado la vía Panamericana en 2026: van más de 690 cierres en un poco más de tres años",
-     "url": "https://www.eltiempo.com/colombia/cali/el-mapa-de-las-mas-de-185-acciones-terroristas-que-paralizan-la-via-panamericana-en-2026-van-mas-de-690-cierres-en-un-poco-mas-de-tres-anos-3610601",
-     "fecha": "2026-12-19T14:18:28.000Z",
-     "resumen": "Explosivos, retenes ilegales y vehículos quemados marcan puntos críticos entre Valle, Cauca y Nariño tras la quema de una tractomula y robo de camión."
+     "id": "7e79d5305de0",
+     "fuente": "infobae-colombia",
+     "medio": "Infobae Colombia",
+     "titulo": "TransMilenio estrenó un nuevo tramo de la Avenida 68, así fueron los primeros recorridos y la habilitación de estaciones",
+     "url": "https://www.infobae.com/colombia/2026/12/19/transmilenio-estreno-un-nuevo-tramo-de-la-avenida-68-asi-fueron-los-primeros-recorridos-y-la-habilitacion-de-estaciones/",
+     "fecha": "2026-12-19T18:23:09.000Z",
+     "resumen": "Los primeros articulados ya conectan Las Américas con la calle 26, mientras seis grupos de la obra continúan pendientes de entrega para 2027"
+    },
+    {
+     "id": "f9ea52a7873b",
+     "fuente": "caracol",
+     "medio": "Caracol Radio",
+     "titulo": "Entra en operación primer tramo de TransMilenio por la Avenida 68: estas son las nuevas estaciones",
+     "url": "https://caracol.com.co/2026/12/19/entra-en-operacion-primer-tramo-de-transmilenio-por-la-avenida-68-estas-son-las-nuevas-estaciones/",
+     "fecha": "2026-12-19T18:20:43.000Z",
+     "resumen": ""
     }
    ],
    "medios": [
-    "El Tiempo"
+    "Infobae Colombia",
+    "Caracol Radio"
    ]
   },
   {
-   "id": "ff0d0fe4ddee",
-   "titular": "“Durante 22 años he preguntado a Sayco por las regalías de ‘Pasión de gavilanes’ y nadie me responde”: Lady Noriega",
+   "id": "77d22e296aa4",
+   "titular": "Paola Jara y Jessi Uribe unen sus voces en Bogotá con ‘Despecho a 2 Voces’",
    "region": "Nacional",
-   "fecha": "2026-12-19T14:17:47.000Z",
+   "fecha": "2026-12-19T18:22:37.000Z",
    "items": [
     {
-     "id": "ff0d0fe4ddee",
+     "id": "77d22e296aa4",
+     "fuente": "caracol",
+     "medio": "Caracol Radio",
+     "titulo": "Paola Jara y Jessi Uribe unen sus voces en Bogotá con ‘Despecho a 2 Voces’",
+     "url": "https://caracol.com.co/2026/12/19/paola-jara-y-jessi-uribe-unen-sus-voces-en-bogota-con-despecho-a-2-voces/",
+     "fecha": "2026-12-19T18:22:37.000Z",
+     "resumen": ""
+    },
+    {
+     "id": "6645dc6f7a18",
+     "fuente": "larepublica",
+     "medio": "La República",
+     "titulo": "Jessi Uribe y Paola Jara se preparan para cerrar su gira ‘Despecho a 2 Voces’ en Bogotá",
+     "url": "https://www.larepublica.co/ocio/jessi-uribe-y-paola-jara-se-preparan-para-cerrar-su-gira-despecho-a-2-voces-en-bogota-4550211",
+     "fecha": "2026-12-19T05:01:58.000Z",
+     "resumen": "Los artistas despedirán su gira ‘Despecho a 2 Voces’ el 19 de diciembre en el Movistar Arena, con invitados especiales y sorpresas"
+    }
+   ],
+   "medios": [
+    "Caracol Radio",
+    "La República"
+   ]
+  },
+  {
+   "id": "fc7f9c2e1965",
+   "titular": "La Superintendencia de Industria y Comercio limitó el uso obligatorio del reconocimiento facial en los conjuntos residenciales",
+   "region": "Nacional",
+   "fecha": "2026-12-19T18:22:10.000Z",
+   "items": [
+    {
+     "id": "fc7f9c2e1965",
+     "fuente": "infobae-colombia",
+     "medio": "Infobae Colombia",
+     "titulo": "La Superintendencia de Industria y Comercio limitó el uso obligatorio del reconocimiento facial en los conjuntos residenciales",
+     "url": "https://www.infobae.com/colombia/2026/12/19/la-superintendencia-de-industria-y-comercio-limito-el-uso-obligatorio-del-reconocimiento-facial-en-los-conjuntos-residenciales/",
+     "fecha": "2026-12-19T18:22:10.000Z",
+     "resumen": "La SIC señaló que los administradores deben garantizar mecanismos alternativos de acceso para quienes no autoricen la entrega de información biométrica personal, sin imponer barreras ni condiciones desproporcionadas para entrar a sus viviendas"
+    }
+   ],
+   "medios": [
+    "Infobae Colombia"
+   ]
+  },
+  {
+   "id": "9c8eaed90fd8",
+   "titular": "Dane demandará a Juan Daniel Oviedo ante el Consejo de Estado por millonario pago, ¿de cuánto es el monto?",
+   "region": "Nacional",
+   "fecha": "2026-12-19T18:18:42.000Z",
+   "items": [
+    {
+     "id": "9c8eaed90fd8",
      "fuente": "elpais-cali",
      "medio": "El País Cali",
-     "titulo": "“Durante 22 años he preguntado a Sayco por las regalías de ‘Pasión de gavilanes’ y nadie me responde”: Lady Noriega",
-     "url": "https://www.elpais.com.co/colombia/durante-22-anos-he-preguntado-a-sayco-por-las-regalias-de-pasion-de-gavilanes-y-nadie-me-responde-lady-noriega-1947.html",
-     "fecha": "2026-12-19T14:17:47.000Z",
+     "titulo": "Dane demandará a Juan Daniel Oviedo ante el Consejo de Estado por millonario pago, ¿de cuánto es el monto?",
+     "url": "https://www.elpais.com.co/colombia/dane-demandara-a-juan-daniel-oviedo-ante-el-consejo-de-estado-por-millonario-pago-de-cuanto-es-el-monto-1942.html",
+     "fecha": "2026-12-19T18:18:42.000Z",
      "resumen": ""
     }
    ],
@@ -2055,19 +1949,39 @@
    ]
   },
   {
-   "id": "fc6698d05783",
-   "titular": "Colombianos pagarían hasta $621.000 más al mes y el Estado recortaría $12 billones con la Ley de Rescate Económico",
+   "id": "bdcae79749fb",
+   "titular": "Discos Fuentes presenta el volumen 66 de los 14 Cañonazos Bailables",
    "region": "Nacional",
-   "fecha": "2026-12-19T14:13:42.000Z",
+   "fecha": "2026-12-19T18:16:31.000Z",
    "items": [
     {
-     "id": "fc6698d05783",
+     "id": "bdcae79749fb",
+     "fuente": "caracol",
+     "medio": "Caracol Radio",
+     "titulo": "Discos Fuentes presenta el volumen 66 de los 14 Cañonazos Bailables",
+     "url": "https://caracol.com.co/2026/12/19/discos-fuentes-presenta-el-volumen-66-de-los-14-canonazos-bailables/",
+     "fecha": "2026-12-19T18:16:31.000Z",
+     "resumen": ""
+    }
+   ],
+   "medios": [
+    "Caracol Radio"
+   ]
+  },
+  {
+   "id": "98571a25aede",
+   "titular": "Chontico Día resultados de hoy sábado 19 de diciembre, esta fue la jugada ganadora",
+   "region": "Nacional",
+   "fecha": "2026-12-19T18:16:12.000Z",
+   "items": [
+    {
+     "id": "98571a25aede",
      "fuente": "infobae-colombia",
      "medio": "Infobae Colombia",
-     "titulo": "Colombianos pagarían hasta $621.000 más al mes y el Estado recortaría $12 billones con la Ley de Rescate Económico",
-     "url": "https://www.infobae.com/colombia/2026/12/19/colombianos-pagarian-hasta-621000-mas-al-mes-y-el-estado-recortaria-12-billones-con-la-ley-de-rescate-economico/",
-     "fecha": "2026-12-19T14:13:42.000Z",
-     "resumen": "El monto avalado por los representantes resulta $21,3 billones inferior a la solicitud inicial del Ejecutivo y deberá conciliarse con la propuesta del Senado, estimada en $52,7 billones antes de su sanción definitiva"
+     "titulo": "Chontico Día resultados de hoy sábado 19 de diciembre, esta fue la jugada ganadora",
+     "url": "https://www.infobae.com/colombia/2026/12/19/chontico-dia-resultados-de-hoy-sabado-19-de-diciembre-esta-fue-la-jugada-ganadora/",
+     "fecha": "2026-12-19T18:16:12.000Z",
+     "resumen": "Este juego ofrece a sus participantes diferentes oportunidades para ganar grandes premios, conoce cuáles fueron los cinco números sorteados"
     }
    ],
    "medios": [
@@ -2075,38 +1989,78 @@
    ]
   },
   {
-   "id": "beff3a2cbcba",
-   "titular": "China extiende los aranceles antidumping sobre el caucho a EE. UU., la UE y Corea del Sur",
+   "id": "6c4c6728cf7c",
+   "titular": "Luis Alfonso reveló los problemas de salud que enfrenta su hijo Jerónimo, quien padece síndrome de Williams",
    "region": "Nacional",
-   "fecha": "2026-12-19T14:11:24.000Z",
+   "fecha": "2026-12-19T18:13:45.000Z",
    "items": [
     {
-     "id": "beff3a2cbcba",
-     "fuente": "larepublica",
-     "medio": "La República",
-     "titulo": "China extiende los aranceles antidumping sobre el caucho a EE. UU., la UE y Corea del Sur",
-     "url": "https://www.larepublica.co/globoeconomia/china-extiende-los-aranceles-antidumping-sobre-el-caucho-a-ee-uu-la-ue-y-corea-del-sur-4550614",
-     "fecha": "2026-12-19T14:11:24.000Z",
-     "resumen": "Según un comunicado publicado en la página web del ministerio, los gravámenes seguirán oscilando entre 214,9% y 222% para las empresas estadounidenses"
+     "id": "6c4c6728cf7c",
+     "fuente": "infobae-colombia",
+     "medio": "Infobae Colombia",
+     "titulo": "Luis Alfonso reveló los problemas de salud que enfrenta su hijo Jerónimo, quien padece síndrome de Williams",
+     "url": "https://www.infobae.com/colombia/2026/12/19/luis-alfonso-revelo-los-problemas-de-salud-que-enfrenta-su-hijo-jeronimo-quien-padece-sindrome-de-williams/",
+     "fecha": "2026-12-19T18:13:45.000Z",
+     "resumen": "El cantante contó que el niño tiene afecciones cardíacas, renales y óseas, además de convulsiones, a causa de esta condición genética poco frecuente"
     }
    ],
    "medios": [
-    "La República"
+    "Infobae Colombia"
    ]
   },
   {
-   "id": "cb6a783ba536",
-   "titular": "Policía se llevó tremenda sorpresa con lo que encontró en una piñatería de Bogotá: se encendieron las alarmas",
+   "id": "f35c58aa69e4",
+   "titular": "Tabla de posiciones de la Premier League: Manchester City ganó y se acerca al Arsenal",
    "region": "Nacional",
-   "fecha": "2026-12-19T14:08:43.000Z",
+   "fecha": "2026-12-19T18:10:08.000Z",
    "items": [
     {
-     "id": "cb6a783ba536",
+     "id": "f35c58aa69e4",
+     "fuente": "caracol",
+     "medio": "Caracol Radio",
+     "titulo": "Tabla de posiciones de la Premier League: Manchester City ganó y se acerca al Arsenal",
+     "url": "https://caracol.com.co/2026/12/19/tabla-de-posiciones-de-la-premier-league-manchester-city-gano-y-se-acerca-al-arsenal/",
+     "fecha": "2026-12-19T18:10:08.000Z",
+     "resumen": ""
+    }
+   ],
+   "medios": [
+    "Caracol Radio"
+   ]
+  },
+  {
+   "id": "73cb2397ad26",
+   "titular": "Asesinan en Juan de Acosta a hombre que resultó herido en un atentado en 2018",
+   "region": "Nacional",
+   "fecha": "2026-12-19T18:10:06.000Z",
+   "items": [
+    {
+     "id": "73cb2397ad26",
+     "fuente": "caracol",
+     "medio": "Caracol Radio",
+     "titulo": "Asesinan en Juan de Acosta a hombre que resultó herido en un atentado en 2018",
+     "url": "https://caracol.com.co/2026/12/19/asesinan-en-juan-de-acosta-a-hombre-que-resulto-herido-de-un-atentado-en-2018/",
+     "fecha": "2026-12-19T18:10:06.000Z",
+     "resumen": ""
+    }
+   ],
+   "medios": [
+    "Caracol Radio"
+   ]
+  },
+  {
+   "id": "a5997309241e",
+   "titular": "Alberto Gamero se pronunció sobre el futuro de Rodrigo Ureña y la oferta de Universitario",
+   "region": "Nacional",
+   "fecha": "2026-12-19T18:09:08.000Z",
+   "items": [
+    {
+     "id": "a5997309241e",
      "fuente": "semana",
      "medio": "Semana",
-     "titulo": "Policía se llevó tremenda sorpresa con lo que encontró en una piñatería de Bogotá: se encendieron las alarmas",
-     "url": "https://www.semana.com/nacion/articulo/policia-se-llevo-tremenda-sorpresa-con-lo-que-encontro-en-una-pinateria-de-bogota-se-encendieron-las-alarmas/202643/",
-     "fecha": "2026-12-19T14:08:43.000Z",
+     "titulo": "Alberto Gamero se pronunció sobre el futuro de Rodrigo Ureña y la oferta de Universitario",
+     "url": "https://www.semana.com/deportes/articulo/alberto-gamero-se-pronuncio-sobre-el-futuro-de-rodrigo-urena-y-la-oferta-de-universitario/202608/",
+     "fecha": "2026-12-19T18:09:08.000Z",
      "resumen": ""
     }
    ],
@@ -2115,38 +2069,18 @@
    ]
   },
   {
-   "id": "3cbdc73ccd8b",
-   "titular": "'Somos frutos del baile': Bumbayé 2026 cruza electrónica global y talento local con una apuesta por reducir plásticos",
+   "id": "a3fd6ffc17ba",
+   "titular": "Dueños de busetas le piden a la Alcaldía de Ibagué aumento de $500 en el pasaje",
    "region": "Nacional",
-   "fecha": "2026-12-19T14:08:24.000Z",
+   "fecha": "2026-12-19T18:08:33.000Z",
    "items": [
     {
-     "id": "3cbdc73ccd8b",
-     "fuente": "eltiempo",
-     "medio": "El Tiempo",
-     "titulo": "'Somos frutos del baile': Bumbayé 2026 cruza electrónica global y talento local con una apuesta por reducir plásticos",
-     "url": "https://www.eltiempo.com/colombia/cali/somos-frutos-del-baile-bumbaye-2026-cruza-electronica-global-y-talento-local-con-una-apuesta-por-reducir-plasticos-3610593",
-     "fecha": "2026-12-19T14:08:24.000Z",
-     "resumen": "El encuentro se realizará el sábado 26 de diciembre en la Hacienda Las Mañanitas. Jus Ed, Kotoe y Ella Knight, entre los invitados especiales."
-    }
-   ],
-   "medios": [
-    "El Tiempo"
-   ]
-  },
-  {
-   "id": "ba0601677e7d",
-   "titular": "Destruyen dos cilindros con explosivos en zona rural de Cúcuta",
-   "region": "Nacional",
-   "fecha": "2026-12-19T14:06:36.000Z",
-   "items": [
-    {
-     "id": "ba0601677e7d",
+     "id": "a3fd6ffc17ba",
      "fuente": "caracol",
      "medio": "Caracol Radio",
-     "titulo": "Destruyen dos cilindros con explosivos en zona rural de Cúcuta",
-     "url": "https://caracol.com.co/2026/12/19/destruyen-dos-cilindros-con-explosivos-en-zona-rural-de-cucuta/",
-     "fecha": "2026-12-19T14:06:36.000Z",
+     "titulo": "Dueños de busetas le piden a la Alcaldía de Ibagué aumento de $500 en el pasaje",
+     "url": "https://caracol.com.co/2026/12/19/duenos-de-busetas-le-piden-a-la-alcaldia-de-ibague-aumento-de-500-en-el-pasaje/",
+     "fecha": "2026-12-19T18:08:33.000Z",
      "resumen": ""
     }
    ],
@@ -2155,178 +2089,18 @@
    ]
   },
   {
-   "id": "fea74cff695b",
-   "titular": "Zona de Casebanco en la vereda San Juan de la China en Ibagué tiene por primera vez internet",
+   "id": "5ff65a3a8dd8",
+   "titular": "Pronto llegará el eclipse solar más largo, que oscurecerá el día durante varios minutos: fecha, países y hora para verlo",
    "region": "Nacional",
-   "fecha": "2026-12-19T14:06:22.000Z",
+   "fecha": "2026-12-19T18:07:16.000Z",
    "items": [
     {
-     "id": "fea74cff695b",
-     "fuente": "caracol",
-     "medio": "Caracol Radio",
-     "titulo": "Zona de Casebanco en la vereda San Juan de la China en Ibagué tiene por primera vez internet",
-     "url": "https://caracol.com.co/2026/12/19/zona-de-casebanco-en-la-vereda-san-juan-de-la-china-en-ibague-tiene-por-primera-vez-internet/",
-     "fecha": "2026-12-19T14:06:22.000Z",
-     "resumen": ""
-    }
-   ],
-   "medios": [
-    "Caracol Radio"
-   ]
-  },
-  {
-   "id": "859535e80fb6",
-   "titular": "El sabor de la tradición: comienza HOY el Festival de la Hoja en el barrio La Joya en Bucaramanga",
-   "region": "Nacional",
-   "fecha": "2026-12-19T14:06:00.000Z",
-   "items": [
-    {
-     "id": "859535e80fb6",
-     "fuente": "caracol",
-     "medio": "Caracol Radio",
-     "titulo": "El sabor de la tradición: comienza HOY el Festival de la Hoja en el barrio La Joya en Bucaramanga",
-     "url": "https://caracol.com.co/2026/12/19/el-sabor-de-la-tradicion-comienza-hoy-el-festival-de-la-hoja-en-el-barrio-la-joya-en-bucaramanga/",
-     "fecha": "2026-12-19T14:06:00.000Z",
-     "resumen": ""
-    }
-   ],
-   "medios": [
-    "Caracol Radio"
-   ]
-  },
-  {
-   "id": "8233d02fad4d",
-   "titular": "Se cancela estreno de 'Dune' en China en medio de supuesta polémica con Dalai Lama",
-   "region": "Nacional",
-   "fecha": "2026-12-19T14:04:20.000Z",
-   "items": [
-    {
-     "id": "8233d02fad4d",
-     "fuente": "larepublica",
-     "medio": "La República",
-     "titulo": "Se cancela estreno de 'Dune' en China en medio de supuesta polémica con Dalai Lama",
-     "url": "https://www.larepublica.co/ocio/se-cancela-estreno-de-dune-en-china-en-medio-de-supuesta-polemica-con-dalai-lama-4550603",
-     "fecha": "2026-12-19T14:04:20.000Z",
-     "resumen": "El estreno y los eventos relacionados programados para el 21 y 22 de diciembre fueron suspendidos debido a cambios en los planes"
-    }
-   ],
-   "medios": [
-    "La República"
-   ]
-  },
-  {
-   "id": "9881133b8ff3",
-   "titular": "Caso Angie Baquero, 9S: denuncian fraude por pérdida de pruebas y cambio del cañón del arma",
-   "region": "Nacional",
-   "fecha": "2026-12-19T14:00:00.000Z",
-   "items": [
-    {
-     "id": "9881133b8ff3",
-     "fuente": "elespectador",
-     "medio": "El Espectador",
-     "titulo": "Caso Angie Baquero, 9S: denuncian fraude por pérdida de pruebas y cambio del cañón del arma",
-     "url": "https://www.elespectador.com/bogota/caso-angie-baquero-9s-denuncian-fraude-por-perdida-de-pruebas-y-cambio-del-canon-del-arma/",
-     "fecha": "2026-12-19T14:00:00.000Z",
-     "resumen": "La familia de Angie Baquero denunció un presunto fraude procesal por la desaparición y posible alteración de pruebas clave del homicidio."
-    }
-   ],
-   "medios": [
-    "El Espectador"
-   ]
-  },
-  {
-   "id": "bd2e56d36c63",
-   "titular": "Alberto Aguirre, un disidente coherente",
-   "region": "Nacional",
-   "fecha": "2026-12-19T14:00:00.000Z",
-   "items": [
-    {
-     "id": "bd2e56d36c63",
-     "fuente": "elespectador",
-     "medio": "El Espectador",
-     "titulo": "Alberto Aguirre, un disidente coherente",
-     "url": "https://www.elespectador.com/el-magazin-cultural/alberto-aguirre-un-disidente-coherente/",
-     "fecha": "2026-12-19T14:00:00.000Z",
-     "resumen": "Descripción"
-    }
-   ],
-   "medios": [
-    "El Espectador"
-   ]
-  },
-  {
-   "id": "6b8ba61684fb",
-   "titular": "Las películas más taquilleras del 2026: Desde Tom Holland hasta Ryan Gosling, ¿Cuáles son?",
-   "region": "Nacional",
-   "fecha": "2026-12-19T14:00:00.000Z",
-   "items": [
-    {
-     "id": "6b8ba61684fb",
-     "fuente": "elespectador",
-     "medio": "El Espectador",
-     "titulo": "Las películas más taquilleras del 2026: Desde Tom Holland hasta Ryan Gosling, ¿Cuáles son?",
-     "url": "https://www.elespectador.com/revista-vea/peliculas-series-y-novelas/las-peliculas-mas-taquilleras-del-2026-desde-tom-holland-hasta-ryan-gosling-cuales-son/",
-     "fecha": "2026-12-19T14:00:00.000Z",
-     "resumen": "Aunque el 2026 no se ha acabado, ya trascendió el top ten de las películas más taquilleras del año. No obstante, hay que mencionar dos estrenos recientes, que prometen bastante, como lo son ‘Avengers: Doomsday y ‘Dune 3’ podrían modificar este listado. A continuación, tramas,…"
-    }
-   ],
-   "medios": [
-    "El Espectador"
-   ]
-  },
-  {
-   "id": "31245b49bb49",
-   "titular": "Mono fue rescatado con signos de maltrato y hoy protagoniza las novenas de la Policía",
-   "region": "Nacional",
-   "fecha": "2026-12-19T14:00:00.000Z",
-   "items": [
-    {
-     "id": "31245b49bb49",
-     "fuente": "elespectador",
-     "medio": "El Espectador",
-     "titulo": "Mono fue rescatado con signos de maltrato y hoy protagoniza las novenas de la Policía",
-     "url": "https://www.elespectador.com/la-red-zoocial/perros/mono-fue-rescatado-con-signos-de-maltrato-y-hoy-protagoniza-las-novenas-de-la-policia/",
-     "fecha": "2026-12-19T14:00:00.000Z",
-     "resumen": "En el municipio de Herveo, Tolima, los policías encontraron a Mono en condiciones de abandono, delgado y con señales de maltrato. Según la institución, al parecer, habría sido arrojado desde un vehículo y dejado a su suerte."
-    }
-   ],
-   "medios": [
-    "El Espectador"
-   ]
-  },
-  {
-   "id": "388d55aa3ebb",
-   "titular": "¿Por qué el dolor lumbar afecta más a las mujeres que a los hombres? ¿Qué lo causa?",
-   "region": "Nacional",
-   "fecha": "2026-12-19T14:00:00.000Z",
-   "items": [
-    {
-     "id": "388d55aa3ebb",
-     "fuente": "elespectador",
-     "medio": "El Espectador",
-     "titulo": "¿Por qué el dolor lumbar afecta más a las mujeres que a los hombres? ¿Qué lo causa?",
-     "url": "https://www.elespectador.com/salud/por-que-el-dolor-lumbar-afecta-mas-a-las-mujeres-que-a-los-hombres-que-lo-causa/",
-     "fecha": "2026-12-19T14:00:00.000Z",
-     "resumen": "El dolor lumbar es la principal causa de discapacidad en todo el mundo. Pero, ¿por qué afecta más a las mujeres que a los hombres?"
-    }
-   ],
-   "medios": [
-    "El Espectador"
-   ]
-  },
-  {
-   "id": "9fbce5a8bfa0",
-   "titular": "Así es como el representante de BMW en Colombia lideró la transformación del negocio ante la llegada de nuevos eléctricos al país",
-   "region": "Nacional",
-   "fecha": "2026-12-19T14:00:00.000Z",
-   "items": [
-    {
-     "id": "9fbce5a8bfa0",
+     "id": "5ff65a3a8dd8",
      "fuente": "semana",
      "medio": "Semana",
-     "titulo": "Así es como el representante de BMW en Colombia lideró la transformación del negocio ante la llegada de nuevos eléctricos al país",
-     "url": "https://www.semana.com/hablan-las-marcas/articulo/asi-es-como-el-representante-de-bmw-en-colombia-lidero-la-transformacion-del-negocio-ante-la-llegada-de-nuevos-electricos-al-pais/202600/",
-     "fecha": "2026-12-19T14:00:00.000Z",
+     "titulo": "Pronto llegará el eclipse solar más largo, que oscurecerá el día durante varios minutos: fecha, países y hora para verlo",
+     "url": "https://www.semana.com/tecnologia/articulo/pronto-llegara-el-eclipse-solar-mas-largo-que-oscurecera-el-dia-durante-varios-minutos-fecha-paises-y-hora-para-verlo/202616/",
+     "fecha": "2026-12-19T18:07:16.000Z",
      "resumen": ""
     }
    ],
@@ -2335,18 +2109,38 @@
    ]
   },
   {
-   "id": "74a6534e6459",
-   "titular": "¿Cuánto sería la quincena del salario mínimo 2027? Desglose 1 SMMLV con descuento salud y pensión",
+   "id": "316b20335e7a",
+   "titular": "Series - MasterChef Celebrity Colombia 2026 - T8:E122 - A un paso de la final",
    "region": "Nacional",
-   "fecha": "2026-12-19T13:59:28.000Z",
+   "fecha": "2026-12-19T18:06:25.000Z",
    "items": [
     {
-     "id": "74a6534e6459",
+     "id": "316b20335e7a",
+     "fuente": "google-colombia",
+     "medio": "Canal RCN",
+     "titulo": "Series - MasterChef Celebrity Colombia 2026 - T8:E122 - A un paso de la final",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1wOFFwMC00MTBDazB3RGI0aWowSHpZLW1qU3hPZFo0bW9tbE13Y1RJX2k5RFVBSFplMkZ3SmtPdTU4S2dDSTEtaDh0eDlwUnBJYmFhWmJRb25Pc0FYM3Bva0g0M19CdmQ0N25N?oc=5",
+     "fecha": "2026-12-19T18:06:25.000Z",
+     "resumen": ""
+    }
+   ],
+   "medios": [
+    "Canal RCN"
+   ]
+  },
+  {
+   "id": "1c6a2c58722b",
+   "titular": "Reykon le canta a la soltería con su nuevo sencillo: así suena ‘Soltera’",
+   "region": "Nacional",
+   "fecha": "2026-12-19T18:04:20.000Z",
+   "items": [
+    {
+     "id": "1c6a2c58722b",
      "fuente": "caracol",
      "medio": "Caracol Radio",
-     "titulo": "¿Cuánto sería la quincena del salario mínimo 2027? Desglose 1 SMMLV con descuento salud y pensión",
-     "url": "https://caracol.com.co/2026/12/19/cuanto-seria-la-quincena-del-salario-minimo-2027-desglose-1-smmlv-con-descuento-salud-y-pension/",
-     "fecha": "2026-12-19T13:59:28.000Z",
+     "titulo": "Reykon le canta a la soltería con su nuevo sencillo: así suena ‘Soltera’",
+     "url": "https://caracol.com.co/2026/12/19/reykon-le-canta-a-la-solteria-con-su-nuevo-sencillo-asi-suena-soltera/",
+     "fecha": "2026-12-19T18:04:20.000Z",
      "resumen": ""
     }
    ],
@@ -2355,18 +2149,467 @@
    ]
   },
   {
-   "id": "be21e7cf6b7c",
-   "titular": "Uribe cuestionó el impuesto al patrimonio que revivió en la Cámara para la Ley de Financiamiento",
+   "id": "a38ac6a818cc",
+   "titular": "Ministerio de Agricultura confirma que acompañará a cultivadores en proceso de adopción de acuerdo recíproco con EE. UU.",
    "region": "Nacional",
-   "fecha": "2026-12-19T13:57:27.000Z",
+   "fecha": "2026-12-19T18:02:51.000Z",
    "items": [
     {
-     "id": "be21e7cf6b7c",
+     "id": "a38ac6a818cc",
+     "fuente": "semana",
+     "medio": "Semana",
+     "titulo": "Ministerio de Agricultura confirma que acompañará a cultivadores en proceso de adopción de acuerdo recíproco con EE. UU.",
+     "url": "https://www.semana.com/nacion/articulo/ministerio-de-agricultura-confirma-que-acompanara-a-cultivadores-en-proceso-de-adopcion-de-acuerdo-reciproco-con-ee-uu/202651/",
+     "fecha": "2026-12-19T18:02:51.000Z",
+     "resumen": ""
+    }
+   ],
+   "medios": [
+    "Semana"
+   ]
+  },
+  {
+   "id": "4729a8784413",
+   "titular": "Conozca las rutas que operan en la nueva Av. 68: ¿para cuándo están las demás estaciones?",
+   "region": "Nacional",
+   "fecha": "2026-12-19T18:02:29.000Z",
+   "items": [
+    {
+     "id": "4729a8784413",
+     "fuente": "elespectador",
+     "medio": "El Espectador",
+     "titulo": "Conozca las rutas que operan en la nueva Av. 68: ¿para cuándo están las demás estaciones?",
+     "url": "https://www.elespectador.com/bogota/conozca-las-rutas-que-operan-en-la-nueva-av-68-para-cuando-estan-las-demas-estaciones/",
+     "fecha": "2026-12-19T18:02:29.000Z",
+     "resumen": "Cinco años después, la Avenida 68 recibió este sábado a sus primeros pasajeros de Transmilenio."
+    }
+   ],
+   "medios": [
+    "El Espectador"
+   ]
+  },
+  {
+   "id": "78f072b9676a",
+   "titular": "Oro en Colombia hoy: Cotización del gramo, precios de compra y venta para este 19 de diciembre",
+   "region": "Nacional",
+   "fecha": "2026-12-19T18:01:06.000Z",
+   "items": [
+    {
+     "id": "78f072b9676a",
+     "fuente": "infobae-colombia",
+     "medio": "Infobae Colombia",
+     "titulo": "Oro en Colombia hoy: Cotización del gramo, precios de compra y venta para este 19 de diciembre",
+     "url": "https://www.infobae.com/colombia/2026/12/19/oro-en-colombia-hoy-cotizacion-del-gramo-precios-de-compra-y-venta-para-este-19-de-diciembre/",
+     "fecha": "2026-12-19T18:01:06.000Z",
+     "resumen": "Consulta en cuánto quedó la cotización del precio de uno de los metales preciosos más importantes"
+    }
+   ],
+   "medios": [
+    "Infobae Colombia"
+   ]
+  },
+  {
+   "id": "1f5dde94cf48",
+   "titular": "Gran novena de Navidad en la Plaza de Variedades este 22 de diciembre",
+   "region": "Nacional",
+   "fecha": "2026-12-19T18:00:40.000Z",
+   "items": [
+    {
+     "id": "1f5dde94cf48",
      "fuente": "caracol",
      "medio": "Caracol Radio",
-     "titulo": "Uribe cuestionó el impuesto al patrimonio que revivió en la Cámara para la Ley de Financiamiento",
-     "url": "https://caracol.com.co/2026/12/19/uribe-cuestiono-el-impuesto-al-patrimonio-en-ley-de-financiamiento-que-revivio-en-la-camara/",
-     "fecha": "2026-12-19T13:57:27.000Z",
+     "titulo": "Gran novena de Navidad en la Plaza de Variedades este 22 de diciembre",
+     "url": "https://caracol.com.co/2026/12/19/gran-novena-de-navidad-en-la-plaza-de-variedades-este-22-de-diciembre/",
+     "fecha": "2026-12-19T18:00:40.000Z",
+     "resumen": ""
+    }
+   ],
+   "medios": [
+    "Caracol Radio"
+   ]
+  },
+  {
+   "id": "5b2f3053a755",
+   "titular": "CRA aplazó hasta julio de 2027 la entrada en vigencia del nuevo marco tarifario de aseo",
+   "region": "Nacional",
+   "fecha": "2026-12-19T18:00:10.000Z",
+   "items": [
+    {
+     "id": "5b2f3053a755",
+     "fuente": "larepublica",
+     "medio": "La República",
+     "titulo": "CRA aplazó hasta julio de 2027 la entrada en vigencia del nuevo marco tarifario de aseo",
+     "url": "https://www.larepublica.co/economia/cra-aplazo-hasta-julio-de-2027-la-entrada-en-vigencia-del-nuevo-marco-tarifario-de-aseo-4550674",
+     "fecha": "2026-12-19T18:00:10.000Z",
+     "resumen": "Andesco respaldó la decisión mientras el Consejo de Estado resuelve las demandas de nulidad contra la regulación"
+    }
+   ],
+   "medios": [
+    "La República"
+   ]
+  },
+  {
+   "id": "874020e5850d",
+   "titular": "El apodo que le puso Hugo Rodallega a Pablo Repetto, a pesar de salir campeones con Santa Fe",
+   "region": "Nacional",
+   "fecha": "2026-12-19T17:57:34.000Z",
+   "items": [
+    {
+     "id": "874020e5850d",
+     "fuente": "semana",
+     "medio": "Semana",
+     "titulo": "El apodo que le puso Hugo Rodallega a Pablo Repetto, a pesar de salir campeones con Santa Fe",
+     "url": "https://www.semana.com/deportes/articulo/el-apodo-que-le-puso-hugo-rodallega-a-pablo-repetto-a-pesar-de-salir-campeones-con-santa-fe/202634/",
+     "fecha": "2026-12-19T17:57:34.000Z",
+     "resumen": ""
+    }
+   ],
+   "medios": [
+    "Semana"
+   ]
+  },
+  {
+   "id": "a7413f668fb6",
+   "titular": "Rival de Zelensky renuncia de cara a su candidatura a presidencia de Ucrania",
+   "region": "Nacional",
+   "fecha": "2026-12-19T17:57:10.000Z",
+   "items": [
+    {
+     "id": "a7413f668fb6",
+     "fuente": "larepublica",
+     "medio": "La República",
+     "titulo": "Rival de Zelensky renuncia de cara a su candidatura a presidencia de Ucrania",
+     "url": "https://www.larepublica.co/globoeconomia/rival-de-zelensky-renuncia-de-cara-a-su-candidatura-a-presidencia-de-ucrania-4550690",
+     "fecha": "2026-12-19T17:57:10.000Z",
+     "resumen": "Esta decisión supondría desafío para Zelenskyy, quien enfrenta presión del presidente Trump para celebrar elecciones"
+    }
+   ],
+   "medios": [
+    "La República"
+   ]
+  },
+  {
+   "id": "1e12243c5910",
+   "titular": "Ciudadano colombo-venezolano relató las dificultades de estar preso cinco años por el régimen de Nicolás Maduro: “Meses durmiendo desnudos”",
+   "region": "Nacional",
+   "fecha": "2026-12-19T17:56:38.000Z",
+   "items": [
+    {
+     "id": "1e12243c5910",
+     "fuente": "infobae-colombia",
+     "medio": "Infobae Colombia",
+     "titulo": "Ciudadano colombo-venezolano relató las dificultades de estar preso cinco años por el régimen de Nicolás Maduro: “Meses durmiendo desnudos”",
+     "url": "https://www.infobae.com/colombia/2026/12/19/ciudadano-colombo-venezolano-relato-las-dificultades-de-estar-preso-cinco-anos-por-el-regimen-de-nicolas-maduro-meses-durmiendo-desnudos/",
+     "fecha": "2026-12-19T17:56:38.000Z",
+     "resumen": "El hombre denunció golpes, hambre y castigos durante su reclusión, y afirmó que teme represalias contra su familia pese al documento judicial que le permite movilizarse e identificarse sin restricciones"
+    }
+   ],
+   "medios": [
+    "Infobae Colombia"
+   ]
+  },
+  {
+   "id": "7843c3be1796",
+   "titular": "JEP imputa al exgobernador Álvaro Pacheco y 19 militares por paramilitarismo y falsos positivos",
+   "region": "Nacional",
+   "fecha": "2026-12-19T17:56:15.000Z",
+   "items": [
+    {
+     "id": "7843c3be1796",
+     "fuente": "caracol",
+     "medio": "Caracol Radio",
+     "titulo": "JEP imputa al exgobernador Álvaro Pacheco y 19 militares por paramilitarismo y falsos positivos",
+     "url": "https://caracol.com.co/2026/12/19/jep-imputa-al-exgobernador-alvaro-pacheco-y-19-militares-por-paramilitarismo-y-falsos-positivos/",
+     "fecha": "2026-12-19T17:56:15.000Z",
+     "resumen": ""
+    }
+   ],
+   "medios": [
+    "Caracol Radio"
+   ]
+  },
+  {
+   "id": "67edaeb92f84",
+   "titular": "Árbitro Carlos Ortega de Bolívar pitará final de la Copa BetPlay",
+   "region": "Nacional",
+   "fecha": "2026-12-19T17:55:55.000Z",
+   "items": [
+    {
+     "id": "67edaeb92f84",
+     "fuente": "caracol",
+     "medio": "Caracol Radio",
+     "titulo": "Árbitro Carlos Ortega de Bolívar pitará final de la Copa BetPlay",
+     "url": "https://caracol.com.co/2026/12/19/arbitro-carlos-ortega-de-bolivar-pitara-final-de-la-copa-betplay/",
+     "fecha": "2026-12-19T17:55:55.000Z",
+     "resumen": ""
+    }
+   ],
+   "medios": [
+    "Caracol Radio"
+   ]
+  },
+  {
+   "id": "a0c9157b4fcf",
+   "titular": "Detienen a islamista en Berlín ante el temor a atentado contra mercadillo navideño",
+   "region": "Nacional",
+   "fecha": "2026-12-19T17:54:34.000Z",
+   "items": [
+    {
+     "id": "a0c9157b4fcf",
+     "fuente": "caracol",
+     "medio": "Caracol Radio",
+     "titulo": "Detienen a islamista en Berlín ante el temor a atentado contra mercadillo navideño",
+     "url": "https://caracol.com.co/2026/12/19/detienen-a-islamista-en-berlin-ante-el-temor-a-atentado-contra-mercadillo-navideno/",
+     "fecha": "2026-12-19T17:54:34.000Z",
+     "resumen": ""
+    }
+   ],
+   "medios": [
+    "Caracol Radio"
+   ]
+  },
+  {
+   "id": "b3ee03117507",
+   "titular": "Cancelan el concierto de Shakira para Año Nuevo en Brasil: la productora local argumentó incumplimientos contractuales",
+   "region": "Nacional",
+   "fecha": "2026-12-19T17:53:31.000Z",
+   "items": [
+    {
+     "id": "b3ee03117507",
+     "fuente": "infobae-colombia",
+     "medio": "Infobae Colombia",
+     "titulo": "Cancelan el concierto de Shakira para Año Nuevo en Brasil: la productora local argumentó incumplimientos contractuales",
+     "url": "https://www.infobae.com/colombia/2026/12/19/cancelan-el-concierto-de-shakira-para-ano-nuevo-en-brasil-la-productora-local-argumento-incumplimientos-contractuales/",
+     "fecha": "2026-12-19T17:53:31.000Z",
+     "resumen": "La Alcaldía de Balneário Camboriú contempla presentar una demanda para exigir a la compañía una reparación por los daños"
+    }
+   ],
+   "medios": [
+    "Infobae Colombia"
+   ]
+  },
+  {
+   "id": "92396907e282",
+   "titular": "Joven de 18 años fue enviado a prisión por homicidio en Barranquilla; sonrió en la foto de su captura y generó polémica",
+   "region": "Nacional",
+   "fecha": "2026-12-19T17:53:26.000Z",
+   "items": [
+    {
+     "id": "92396907e282",
+     "fuente": "elpais-cali",
+     "medio": "El País Cali",
+     "titulo": "Joven de 18 años fue enviado a prisión por homicidio en Barranquilla; sonrió en la foto de su captura y generó polémica",
+     "url": "https://www.elpais.com.co/judicial/joven-de-18-anos-fue-enviado-a-prision-por-homicidio-en-barranquilla-sonrio-en-la-foto-de-su-captura-y-genero-polemica-1926.html",
+     "fecha": "2026-12-19T17:53:26.000Z",
+     "resumen": ""
+    }
+   ],
+   "medios": [
+    "El País Cali"
+   ]
+  },
+  {
+   "id": "4c7aedfb3885",
+   "titular": "Francia despliega 70.000 policías ante las protestas contra el alto costo de vida",
+   "region": "Nacional",
+   "fecha": "2026-12-19T17:52:52.000Z",
+   "items": [
+    {
+     "id": "4c7aedfb3885",
+     "fuente": "caracol",
+     "medio": "Caracol Radio",
+     "titulo": "Francia despliega 70.000 policías ante las protestas contra el alto costo de vida",
+     "url": "https://caracol.com.co/2026/12/19/francia-despliega-70000-policias-ante-las-protestas-contra-el-alto-costo-de-vida/",
+     "fecha": "2026-12-19T17:52:52.000Z",
+     "resumen": ""
+    },
+    {
+     "id": "9b3f907bee91",
+     "fuente": "semana",
+     "medio": "Semana",
+     "titulo": "70.000 policías se movilizan en Francia por nuevas protestas a pocos días de Navidad",
+     "url": "https://www.semana.com/mundo/articulo/70000-policias-se-movilizan-en-francia-por-nuevas-protestas-a-pocos-dias-de-navidad/202634/",
+     "fecha": "2026-12-19T16:13:34.000Z",
+     "resumen": ""
+    }
+   ],
+   "medios": [
+    "Caracol Radio",
+    "Semana"
+   ]
+  },
+  {
+   "id": "dcf2d87bc2da",
+   "titular": "Tatán Mejía se disculpó con Isabella Santiago tras sus comentarios sobre supuesta brujería en ‘MasterChef Celebrity’",
+   "region": "Nacional",
+   "fecha": "2026-12-19T17:50:52.000Z",
+   "items": [
+    {
+     "id": "dcf2d87bc2da",
+     "fuente": "infobae-colombia",
+     "medio": "Infobae Colombia",
+     "titulo": "Tatán Mejía se disculpó con Isabella Santiago tras sus comentarios sobre supuesta brujería en ‘MasterChef Celebrity’",
+     "url": "https://www.infobae.com/colombia/2026/12/19/tatan-mejia-se-disculpo-con-isabella-santiago-tras-sus-comentarios-sobre-supuesta-brujeria-en-masterchef-celebrity/",
+     "fecha": "2026-12-19T17:50:52.000Z",
+     "resumen": "El motociclista aseguró que habló con la actriz después de que ella rechazara las insinuaciones sobre presuntas prácticas durante la competencia de cocina"
+    }
+   ],
+   "medios": [
+    "Infobae Colombia"
+   ]
+  },
+  {
+   "id": "dbcb3db57795",
+   "titular": "Canciller Omar Bula explicó los alcances de la decisión de De la Espriella de romper relaciones con Cuba y Nicaragua: “Parte de tranquilidad”",
+   "region": "Nacional",
+   "fecha": "2026-12-19T17:48:04.000Z",
+   "items": [
+    {
+     "id": "dbcb3db57795",
+     "fuente": "infobae-colombia",
+     "medio": "Infobae Colombia",
+     "titulo": "Canciller Omar Bula explicó los alcances de la decisión de De la Espriella de romper relaciones con Cuba y Nicaragua: “Parte de tranquilidad”",
+     "url": "https://www.infobae.com/colombia/2026/12/19/canciller-omar-bula-explico-los-alcances-de-la-decision-de-de-la-espriella-de-romper-relaciones-con-cuba-y-nicaragua-parte-de-tranquilidad/",
+     "fecha": "2026-12-19T17:48:04.000Z",
+     "resumen": "El jefe del Ministerio de Relaciones Exteriores afirmó que los ciudadanos colombianos conservarán protección estatal pese a la salida de diplomáticos y al cierre formal de los vínculos políticos con ambos gobiernos"
+    }
+   ],
+   "medios": [
+    "Infobae Colombia"
+   ]
+  },
+  {
+   "id": "c9965f9b136e",
+   "titular": "Murió hija de Lisandro Meza a pocos días del tercer aniversario de fallecido del cantante",
+   "region": "Nacional",
+   "fecha": "2026-12-19T17:42:07.000Z",
+   "items": [
+    {
+     "id": "c9965f9b136e",
+     "fuente": "elespectador",
+     "medio": "El Espectador",
+     "titulo": "Murió hija de Lisandro Meza a pocos días del tercer aniversario de fallecido del cantante",
+     "url": "https://www.elespectador.com/revista-vea/lo-ultimo/murio-hija-de-lisandro-meza-a-pocos-dias-del-tercer-aniversario-de-fallecido-del-cantante/",
+     "fecha": "2026-12-19T17:42:07.000Z",
+     "resumen": "La noticia se conoce en vísperas de una fecha significativa para la familia, pues el próximo 23 de diciembre se cumplirán tres años de la muerte de Lisandro Meza."
+    }
+   ],
+   "medios": [
+    "El Espectador"
+   ]
+  },
+  {
+   "id": "7fa89bc16a37",
+   "titular": "Ejército destruyó 50 kilos de explosivos del ELN ocultos bajo un puente rural de Cúcuta",
+   "region": "Nacional",
+   "fecha": "2026-12-19T17:41:22.000Z",
+   "items": [
+    {
+     "id": "7fa89bc16a37",
+     "fuente": "infobae-colombia",
+     "medio": "Infobae Colombia",
+     "titulo": "Ejército destruyó 50 kilos de explosivos del ELN ocultos bajo un puente rural de Cúcuta",
+     "url": "https://www.infobae.com/colombia/2026/12/19/ejercito-destruyo-50-kilos-de-explosivos-del-eln-ocultos-bajo-un-puente-rural-de-cucuta/",
+     "fecha": "2026-12-19T17:41:22.000Z",
+     "resumen": "Los uniformados ubicaron dos recipientes plásticos, uno azul y otro blanco, con una sustancia química granular. Personal del Grupo de Manejo de Artefactos Explosivos (MARTE) N.° 2 destruyó el material bajo los protocolos de seguridad"
+    },
+    {
+     "id": "1a24d0af8bb5",
+     "fuente": "semana",
+     "medio": "Semana",
+     "titulo": "Ejército neutraliza arsenal explosivo del ELN bajo un puente en zona rural de Cúcuta",
+     "url": "https://www.semana.com/nacion/articulo/ejercito-neutraliza-arsenal-explosivo-del-eln-bajo-un-puente-en-zona-rural-de-cucuta/202629/",
+     "fecha": "2026-12-19T17:14:29.000Z",
+     "resumen": ""
+    }
+   ],
+   "medios": [
+    "Infobae Colombia",
+    "Semana"
+   ]
+  },
+  {
+   "id": "7b8bbdc0af79",
+   "titular": "Lina Garrido responsabilizó a Felipe Harman por amenazas contra funcionarios: “No hay amenaza que nos haga retroceder”",
+   "region": "Nacional",
+   "fecha": "2026-12-19T17:39:18.000Z",
+   "items": [
+    {
+     "id": "7b8bbdc0af79",
+     "fuente": "infobae-colombia",
+     "medio": "Infobae Colombia",
+     "titulo": "Lina Garrido responsabilizó a Felipe Harman por amenazas contra funcionarios: “No hay amenaza que nos haga retroceder”",
+     "url": "https://www.infobae.com/colombia/2026/12/19/lina-garrido-responsabilizo-a-felipe-harman-por-amenazas-contra-funcionarios-no-hay-amenaza-que-nos-haga-retroceder/",
+     "fecha": "2026-12-19T17:39:18.000Z",
+     "resumen": "La directora de la ANT afirmó que mantendrá las labores institucionales en las regiones, con respaldo del Gobierno y la fuerza pública, mientras anunció desplazamientos a Chocó, Meta, Córdoba y otros departamentos del país"
+    }
+   ],
+   "medios": [
+    "Infobae Colombia"
+   ]
+  },
+  {
+   "id": "ed47ddcf4a69",
+   "titular": "Colombia aprobó el Ruge: propone 16 años de estabilidad tributaria para atraer inversiones bajando la tarifa corporativa para nuevas inversiones",
+   "region": "Nacional",
+   "fecha": "2026-12-19T17:32:47.000Z",
+   "items": [
+    {
+     "id": "ed47ddcf4a69",
+     "fuente": "infobae-colombia",
+     "medio": "Infobae Colombia",
+     "titulo": "Colombia aprobó el Ruge: propone 16 años de estabilidad tributaria para atraer inversiones bajando la tarifa corporativa para nuevas inversiones",
+     "url": "https://www.infobae.com/colombia/2026/12/19/colombia-aprobo-el-ruge-propone-16-anos-de-estabilidad-tributaria-para-atraer-inversiones-bajando-la-tarifa-corporativa-para-nuevas-inversiones/",
+     "fecha": "2026-12-19T17:32:47.000Z",
+     "resumen": "El vicepresidente José Manuel Restrepo celebró la aprobación en el Congreso del Ruge, un paquete de incentivos que ofrece 16 años de estabilidad jurídica y tributaria para captar inversiones nacionales y extranjeras en Colombia"
+    }
+   ],
+   "medios": [
+    "Infobae Colombia"
+   ]
+  },
+  {
+   "id": "e4e4e62ff3a0",
+   "titular": "Hamás acusa a Eisenkot de mostrar “desprecio flagrante” por la tregua en Gaza",
+   "region": "Nacional",
+   "fecha": "2026-12-19T17:30:40.000Z",
+   "items": [
+    {
+     "id": "e4e4e62ff3a0",
+     "fuente": "caracol",
+     "medio": "Caracol Radio",
+     "titulo": "Hamás acusa a Eisenkot de mostrar “desprecio flagrante” por la tregua en Gaza",
+     "url": "https://caracol.com.co/2026/12/19/hamas-acusa-a-eisenkot-de-mostrar-desprecio-flagrante-por-la-tregua-en-gaza/",
+     "fecha": "2026-12-19T17:30:40.000Z",
+     "resumen": ""
+    }
+   ],
+   "medios": [
+    "Caracol Radio"
+   ]
+  },
+  {
+   "id": "6480287046bc",
+   "titular": "Uribe lanza advertencia por nuevo impuesto al patrimonio aprobado en la Cámara: teme efectos sobre la inversión y el empleo",
+   "region": "Nacional",
+   "fecha": "2026-12-19T17:29:59.000Z",
+   "items": [
+    {
+     "id": "6480287046bc",
+     "fuente": "elpais-cali",
+     "medio": "El País Cali",
+     "titulo": "Uribe lanza advertencia por nuevo impuesto al patrimonio aprobado en la Cámara: teme efectos sobre la inversión y el empleo",
+     "url": "https://www.elpais.com.co/colombia/uribe-lanza-advertencia-por-nuevo-impuesto-al-patrimonio-aprobado-en-la-camara-teme-efectos-sobre-la-inversion-y-el-empleo-1959.html",
+     "fecha": "2026-12-19T17:29:59.000Z",
+     "resumen": ""
+    },
+    {
+     "id": "68bde5680f4e",
+     "fuente": "semana",
+     "medio": "Semana",
+     "titulo": "Álvaro Uribe cuestiona el impuesto al patrimonio y advierte sobre su impacto en la inversión y el empleo",
+     "url": "https://www.semana.com/confidenciales/articulo/alvaro-uribe-cuestiona-el-impuesto-al-patrimonio-y-advierte-sobre-su-impacto-en-la-inversion-y-el-empleo/202629/",
+     "fecha": "2026-12-19T15:47:29.000Z",
      "resumen": ""
     },
     {
@@ -2380,184 +2623,45 @@
     }
    ],
    "medios": [
-    "Caracol Radio",
-    "La República"
-   ]
-  },
-  {
-   "id": "8761c75c030b",
-   "titular": "Médico Camilo Prieto le responde a Gustavo Petro por cifras de desnutrición en La Guajira que señalan al gobierno De La Espriella",
-   "region": "Nacional",
-   "fecha": "2026-12-19T13:55:00.000Z",
-   "items": [
-    {
-     "id": "8761c75c030b",
-     "fuente": "semana",
-     "medio": "Semana",
-     "titulo": "Médico Camilo Prieto le responde a Gustavo Petro por cifras de desnutrición en La Guajira que señalan al gobierno De La Espriella",
-     "url": "https://www.semana.com/nacion/articulo/medico-camilo-prieto-le-responde-a-gustavo-petro-por-cifras-de-desnutricion-en-la-guajira-que-senalan-al-gobierno-de-abelardo/202600/",
-     "fecha": "2026-12-19T13:55:00.000Z",
-     "resumen": ""
-    }
-   ],
-   "medios": [
-    "Semana"
-   ]
-  },
-  {
-   "id": "a126b057aa16",
-   "titular": "Trump avanza para enviar a Israel US$7.000 millones en armas, según New York Times",
-   "region": "Nacional",
-   "fecha": "2026-12-19T13:54:04.000Z",
-   "items": [
-    {
-     "id": "a126b057aa16",
-     "fuente": "larepublica",
-     "medio": "La República",
-     "titulo": "Trump avanza para enviar a Israel US$7.000 millones en armas, según New York Times",
-     "url": "https://www.larepublica.co/globoeconomia/trump-avanza-para-enviar-a-israel-us-7-000-millones-en-armas-segun-new-york-times-4550599",
-     "fecha": "2026-12-19T13:54:04.000Z",
-     "resumen": "Un portavoz del Departamento de Estado dijo a Reuters que la Administración había procedido a notificar al Congreso 13 casos de venta de armas, por un valor total de US$7.775 millones, a cuatro países"
-    }
-   ],
-   "medios": [
-    "La República"
-   ]
-  },
-  {
-   "id": "4e9c73fa1fab",
-   "titular": "Luis Díaz reaccionó a su gol contra Werder Bremen: habló sobre la crisis del Bayern Múnich",
-   "region": "Nacional",
-   "fecha": "2026-12-19T13:53:27.000Z",
-   "items": [
-    {
-     "id": "4e9c73fa1fab",
-     "fuente": "semana",
-     "medio": "Semana",
-     "titulo": "Luis Díaz reaccionó a su gol contra Werder Bremen: habló sobre la crisis del Bayern Múnich",
-     "url": "https://www.semana.com/deportes/articulo/luis-diaz-reacciono-a-su-gol-contra-werder-bremen-hablo-sobre-la-crisis-del-bayern-munich/202627/",
-     "fecha": "2026-12-19T13:53:27.000Z",
-     "resumen": ""
-    },
-    {
-     "id": "cd043614caec",
-     "fuente": "google-colombia",
-     "medio": "ESPN Colombia",
-     "titulo": "Bayern: Luis Díaz hace historia con su golazo ante Werder Bremen en Bundesliga",
-     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxONEVjX2lpbXFvNnhOaWg5bWxqRkU4VE04NTZ1ZzlRbTZvZDRQNlhDTERwcDRLWkpUSHlEUFJxYlNCZ1NvOV95b0VVelB4Z2w0Tk5RSy0xUzlFU2RUaElGVUo1LWVTNzFURGRuNkQ2S3hkZEtmOEI3WEgyRVhPTVVpY2FCLVRvSHRyRDQwLUFRZkVKN1VXX0xNX2d3bjFZYWgtRXFqNkdHd0U3TDhnd19VeWZwbzkwX2dwSWU3c25LWWVRVkVqZ0ZFOV9yQzZzUkp1aHloMg?oc=5",
-     "fecha": "2026-12-18T22:44:43.000Z",
-     "resumen": ""
-    },
-    {
-     "id": "5d9f9f3f7db9",
-     "fuente": "elpais-cali",
-     "medio": "El País Cali",
-     "titulo": "Video: Así fue el golazo de Luis Díaz, quien empujó al Bayern Múnich para volver a ganar y vencer al Werder Bremen",
-     "url": "https://www.elpais.com.co/deportes/video-asi-fue-el-golazo-de-luis-diaz-quien-empujo-al-bayern-munich-para-volver-a-ganar-y-vencer-al-werder-bremen-1812.html",
-     "fecha": "2026-12-18T22:15:12.000Z",
-     "resumen": ""
-    }
-   ],
-   "medios": [
-    "Semana",
-    "ESPN Colombia",
-    "El País Cali"
-   ]
-  },
-  {
-   "id": "2eb7840a6ba4",
-   "titular": "Teófilo Gutiérrez HOY le dice adió al fútbol: prográmese con la hora de su partido de despedida",
-   "region": "Nacional",
-   "fecha": "2026-12-19T13:51:32.000Z",
-   "items": [
-    {
-     "id": "2eb7840a6ba4",
-     "fuente": "caracol",
-     "medio": "Caracol Radio",
-     "titulo": "Teófilo Gutiérrez HOY le dice adió al fútbol: prográmese con la hora de su partido de despedida",
-     "url": "https://caracol.com.co/2026/12/19/teofilo-gutierrez-hoy-le-dice-adio-al-futbol-programese-con-la-hora-de-su-partido-de-despedida/",
-     "fecha": "2026-12-19T13:51:32.000Z",
-     "resumen": ""
-    }
-   ],
-   "medios": [
-    "Caracol Radio"
-   ]
-  },
-  {
-   "id": "5a6c399615c8",
-   "titular": "Ciudades francesas refuerzan seguridad ante temor de disturbios afecten las navidades",
-   "region": "Nacional",
-   "fecha": "2026-12-19T13:47:27.000Z",
-   "items": [
-    {
-     "id": "5a6c399615c8",
-     "fuente": "larepublica",
-     "medio": "La República",
-     "titulo": "Ciudades francesas refuerzan seguridad ante temor de disturbios afecten las navidades",
-     "url": "https://www.larepublica.co/globoeconomia/ciudades-francesas-refuerzan-seguridad-ante-temor-de-disturbios-afecten-las-navidades-4550596",
-     "fecha": "2026-12-19T13:47:27.000Z",
-     "resumen": "El país se encuentra en alerta máxima desde que las escenas de violencia callejera del 17 de octubre conmocionaron a la nación"
-    }
-   ],
-   "medios": [
-    "La República"
-   ]
-  },
-  {
-   "id": "09c547acdee3",
-   "titular": "El representante Mauricio Toro defendió nuevo impuesto a la riqueza para patrimonios superiores a $3.700 millones",
-   "region": "Nacional",
-   "fecha": "2026-12-19T13:43:55.000Z",
-   "items": [
-    {
-     "id": "09c547acdee3",
-     "fuente": "elpais-cali",
-     "medio": "El País Cali",
-     "titulo": "El representante Mauricio Toro defendió nuevo impuesto a la riqueza para patrimonios superiores a $3.700 millones",
-     "url": "https://www.elpais.com.co/politica/el-representante-mauricio-toro-defendio-nuevo-impuesto-a-la-riqueza-para-patrimonios-superiores-a-3700-millones-1955.html",
-     "fecha": "2026-12-19T13:43:55.000Z",
-     "resumen": ""
-    },
-    {
-     "id": "3178c7fe8735",
-     "fuente": "google-colombia",
-     "medio": "El Tiempo",
-     "titulo": "Cámara aprueba por unanimidad el impuesto a la riqueza, propuesto por el representante Mauricio Toro: ¿en qué consiste y quiénes lo pagarían?",
-     "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNZEczUHFOVVlfOUJvZFREam9tbGVwc0ZqZW92azl4MVNUYnRNTndpWkVjWEhzdUo1RDczajJFdXpweG9VMUFLQ1l1VmpzZGY1Z3YzQWdpV1V0VFRfQ2tPWVFoM2E2QUNkeUtGaHJsd1pMc2t4MXNoanlNLTVGNFFSbkZZLW9oaFVzenNST1JBUUZ2U3Vlb0xRUXlCa1VYWG5xUlFCTGQwNlZHOFFqQUtzUEM0cnY1SnViOXE0b09YVlpJMnVfVGh2R3JOc05rdVRuZTByRmYtNUFMdmJSOVVIRHdqWldfSUVJcUYzY2pyX0RrdFE1anhkcC14OTBfV1pUSndHWkswaHI3djI3OWpMNjJ5ZEhCS2fSAZwCQVVfeXFMTjJhQ1ZqZzJPUF94c2pkdlZKbkZrdlhWMzR4bWZ4cDNjZFMzanlmZ2N0WHk0a2E5dnRaOW5FUWZIc2FjVF9iYnJsREpHb1VmLVpfVnBIZzRvS2NXdmx3M3A2MVpIWEYwVVJvR3NKY1hQc1VEdGNVQjNOUXBsWkJsU3VyRmVMUlRTOE9rT29xbGRLUi1rcDRESmhrM3FGSGpJY0c1WXMtN0lnS29VSEZlMEhvQWVXMTNuYzBvbDhIb1RZR254ME1UTy1HYy1mbFV6MHZvLWlVSjRuUXZmZ1JsVGhiN043TGRsOWVjcEFsVDRnYXo1OFMwb0dIdVA3eFlxakVJeHZSOVBiM2E5MTQ1RWJyUmE0eWU3d1Nfbl8?oc=5",
-     "fecha": "2026-12-19T10:35:00.000Z",
-     "resumen": ""
-    },
-    {
-     "id": "57276a0b3611",
-     "fuente": "elespectador",
-     "medio": "El Espectador",
-     "titulo": "Cámara aprobó la reforma tributaria con un nuevo impuesto a la riqueza",
-     "url": "https://www.elespectador.com/economia/macroeconomia/la-reforma-tributaria-entra-en-su-recta-final-en-la-camara-de-representantes/",
-     "fecha": "2026-12-18T18:09:22.000Z",
-     "resumen": "La Cámara de Representantes votó los 161 artículos que venían en la ponencia y aprobó varios artículos nuevos."
-    }
-   ],
-   "medios": [
     "El País Cali",
-    "El Tiempo",
-    "El Espectador"
+    "Semana",
+    "La República"
    ]
   },
   {
-   "id": "9ebf5666c88d",
-   "titular": "Ftse Russell y factores macroeconómicos presionaron a la Bolsa de Colombia",
+   "id": "a9d9eb346294",
+   "titular": "Jorge Bava alista la Superliga y Libertadores con Junior: sumó al mundialista Francisco Calvo y espera a un exjugador de Atlético Nacional",
    "region": "Nacional",
-   "fecha": "2026-12-19T13:43:52.000Z",
+   "fecha": "2026-12-19T17:29:55.000Z",
    "items": [
     {
-     "id": "9ebf5666c88d",
+     "id": "a9d9eb346294",
+     "fuente": "infobae-colombia",
+     "medio": "Infobae Colombia",
+     "titulo": "Jorge Bava alista la Superliga y Libertadores con Junior: sumó al mundialista Francisco Calvo y espera a un exjugador de Atlético Nacional",
+     "url": "https://www.infobae.com/colombia/deportes/2026/12/19/jorge-bava-alista-la-superliga-y-libertadores-con-junior-sumo-al-mundialista-francisco-calvo-y-espera-a-un-exjugador-de-atletico-nacional/",
+     "fecha": "2026-12-19T17:29:55.000Z",
+     "resumen": "El 12 veces campeón del fútbol colombiano de la mano de Jorge Bava alista su nuevo proyecto deportivo para la temporada 2027 en la que además buscará quedarse de nuevo con la Liga BetPlay"
+    }
+   ],
+   "medios": [
+    "Infobae Colombia"
+   ]
+  },
+  {
+   "id": "2c20b3654d33",
+   "titular": "Mangione recibe 35 años de prisión por el asesinato del director de UnitedHealth",
+   "region": "Nacional",
+   "fecha": "2026-12-19T17:29:33.000Z",
+   "items": [
+    {
+     "id": "2c20b3654d33",
      "fuente": "larepublica",
      "medio": "La República",
-     "titulo": "Ftse Russell y factores macroeconómicos presionaron a la Bolsa de Colombia",
-     "url": "https://www.larepublica.co/finanzas/ftse-russell-y-factores-macroeconomicos-presionaron-a-la-bolsa-de-colombia-4550350",
-     "fecha": "2026-12-19T13:43:52.000Z",
-     "resumen": "El Msci Colcap cayó 2,33% y 26 de las 38 especies del mercado local cerraron a la baja, en una jornada marcada por el aumento de tasas del Banco de la República, el cambio de perspectiva de Moody’s y el rebalanceo de Ftse Russell"
+     "titulo": "Mangione recibe 35 años de prisión por el asesinato del director de UnitedHealth",
+     "url": "https://www.larepublica.co/globoeconomia/mangione-recibe-35-anos-de-prision-por-el-asesinato-del-director-ejecutivo-de-unitedhealth-4550679",
+     "fecha": "2026-12-19T17:29:33.000Z",
+     "resumen": "En el caso estatal, un juez de Nueva York dictaminó la semana pasada que Mangione aún debe enfrentar un juicio por asesinato, programado para comenzar el 9 de febrero."
     }
    ],
    "medios": [
@@ -2565,18 +2669,38 @@
    ]
   },
   {
-   "id": "739c249a960f",
-   "titular": "Vancouver Whitecaps de Édier Ocampo y Thomas Muller se consagra campeón de la MLS",
+   "id": "fee960ad056f",
+   "titular": "Cámara aprueba exención del 4x1.000 para transferencias entre cuentas del mismo titular: así funcionaría",
    "region": "Nacional",
-   "fecha": "2026-12-19T13:37:20.000Z",
+   "fecha": "2026-12-19T17:28:19.000Z",
    "items": [
     {
-     "id": "739c249a960f",
+     "id": "fee960ad056f",
+     "fuente": "infobae-colombia",
+     "medio": "Infobae Colombia",
+     "titulo": "Cámara aprueba exención del 4x1.000 para transferencias entre cuentas del mismo titular: así funcionaría",
+     "url": "https://www.infobae.com/colombia/2026/12/19/camara-aprueba-exencion-del-4x1000-para-transferencias-entre-cuentas-del-mismo-titular-asi-funcionaria/",
+     "fecha": "2026-12-19T17:28:19.000Z",
+     "resumen": "El representante Jhon Jairo Berrío señaló que las entidades financieras o pasarelas de pago recaudarían el gravamen sobre esos servicios digitales, sujeto a la terminación del trámite legislativo y textos oficiales"
+    }
+   ],
+   "medios": [
+    "Infobae Colombia"
+   ]
+  },
+  {
+   "id": "20429612f33f",
+   "titular": "¿Es buen momento para invertir en CDT? Análisis para 2027 tras subida de tasas Banco de la República",
+   "region": "Nacional",
+   "fecha": "2026-12-19T17:27:28.000Z",
+   "items": [
+    {
+     "id": "20429612f33f",
      "fuente": "caracol",
      "medio": "Caracol Radio",
-     "titulo": "Vancouver Whitecaps de Édier Ocampo y Thomas Muller se consagra campeón de la MLS",
-     "url": "https://caracol.com.co/2026/12/19/vancouver-whitecaps-de-edier-ocampo-y-thomas-muller-se-consagra-campeon-de-la-mls/",
-     "fecha": "2026-12-19T13:37:20.000Z",
+     "titulo": "¿Es buen momento para invertir en CDT? Análisis para 2027 tras subida de tasas Banco de la República",
+     "url": "https://caracol.com.co/2026/12/19/es-buen-momento-para-invertir-en-cdt-analisis-para-2027-tras-subida-de-tasas-banco-de-la-republica/",
+     "fecha": "2026-12-19T17:27:28.000Z",
      "resumen": ""
     }
    ],
@@ -2585,38 +2709,18 @@
    ]
   },
   {
-   "id": "0488e6464fb0",
-   "titular": "Moody’s cambió a negativa la perspectiva de cuatro bancos por riesgo soberano",
+   "id": "a225a8c2bcab",
+   "titular": "Jarlan Barrera sale del Real Cartagena y este sería su nuevo equipo: “Tiene un preacuerdo”",
    "region": "Nacional",
-   "fecha": "2026-12-19T13:34:30.000Z",
+   "fecha": "2026-12-19T17:25:27.000Z",
    "items": [
     {
-     "id": "0488e6464fb0",
-     "fuente": "larepublica",
-     "medio": "La República",
-     "titulo": "Moody’s cambió a negativa la perspectiva de cuatro bancos por riesgo soberano",
-     "url": "https://www.larepublica.co/finanzas/moody-s-cambio-a-negativa-la-perspectiva-de-cuatro-bancos-por-riesgo-soberano-4550175",
-     "fecha": "2026-12-19T13:34:30.000Z",
-     "resumen": "La calificadora confirmó las notas de cinco bancos colombianos, pero cambió a negativa la perspectiva de cuatro de ellos. La decisión responde al deterioro del panorama soberano"
-    }
-   ],
-   "medios": [
-    "La República"
-   ]
-  },
-  {
-   "id": "3378a81578cb",
-   "titular": "Suben a 17 los migrantes muertos tras naufragio en la isla italiana de Lampedusa",
-   "region": "Nacional",
-   "fecha": "2026-12-19T13:29:28.000Z",
-   "items": [
-    {
-     "id": "3378a81578cb",
+     "id": "a225a8c2bcab",
      "fuente": "semana",
      "medio": "Semana",
-     "titulo": "Suben a 17 los migrantes muertos tras naufragio en la isla italiana de Lampedusa",
-     "url": "https://www.semana.com/mundo/articulo/suben-a-17-los-migrantes-muertos-tras-naufragio-en-la-isla-italiana-de-lampedusa/202628/",
-     "fecha": "2026-12-19T13:29:28.000Z",
+     "titulo": "Jarlan Barrera sale del Real Cartagena y este sería su nuevo equipo: “Tiene un preacuerdo”",
+     "url": "https://www.semana.com/deportes/articulo/jarlan-barrera-sale-del-real-cartagena-y-este-seria-su-nuevo-equipo-tiene-un-preacuerdo/202627/",
+     "fecha": "2026-12-19T17:25:27.000Z",
      "resumen": ""
     }
    ],
@@ -2625,19 +2729,19 @@
    ]
   },
   {
-   "id": "23eca6a33b03",
-   "titular": "Dangond condiciona cambios arancelarios con EE. UU. a trámites legales y anuncia apoyos al agro",
+   "id": "457b8c8d4599",
+   "titular": "Nueva junta directiva de Ecopetrol respalda auditoría por inconsistencias en millonaria compra de Brava Energy que selló el gobierno Petro",
    "region": "Nacional",
-   "fecha": "2026-12-19T13:29:16.000Z",
+   "fecha": "2026-12-19T17:24:52.000Z",
    "items": [
     {
-     "id": "23eca6a33b03",
+     "id": "457b8c8d4599",
      "fuente": "infobae-colombia",
      "medio": "Infobae Colombia",
-     "titulo": "Dangond condiciona cambios arancelarios con EE. UU. a trámites legales y anuncia apoyos al agro",
-     "url": "https://www.infobae.com/colombia/2026/12/19/dangond-condiciona-cambios-arancelarios-con-ee-uu-a-tramites-legales-y-anuncia-apoyos-al-agro/",
-     "fecha": "2026-12-19T13:29:16.000Z",
-     "resumen": "Indalecio Dangond aseguró que el Gobierno buscará cumplir los compromisos internacionales sin desproteger a los productores, mediante créditos y acciones destinadas a mejorar la competitividad de los sectores arrocero, avícola, lechero y de etanol de caña"
+     "titulo": "Nueva junta directiva de Ecopetrol respalda auditoría por inconsistencias en millonaria compra de Brava Energy que selló el gobierno Petro",
+     "url": "https://www.infobae.com/colombia/2026/12/19/nueva-junta-directiva-de-ecopetrol-respalda-auditoria-por-inconsistencias-en-millonaria-compra-de-brava-energy-que-sello-el-gobierno-petro/",
+     "fecha": "2026-12-19T17:24:52.000Z",
+     "resumen": "La operación apuntaba a incorporar cerca de 202 millones de barriles de reservas probadas y a elevar el índice de reposición de reservas de 56% a más de 131%"
     }
    ],
    "medios": [
@@ -2645,69 +2749,39 @@
    ]
   },
   {
-   "id": "63493a1483b9",
-   "titular": "Alejo Arante presenta su canción “Este 24” dedicado a quienes ya no están en festividades navideñas",
+   "id": "5b67590bbf73",
+   "titular": "Cómo empezar 2027 sin la resaca financiera de diciembre: lo que dicen tres expertos",
    "region": "Nacional",
-   "fecha": "2026-12-19T13:25:36.000Z",
+   "fecha": "2026-12-19T17:23:54.000Z",
    "items": [
     {
-     "id": "63493a1483b9",
-     "fuente": "caracol",
-     "medio": "Caracol Radio",
-     "titulo": "Alejo Arante presenta su canción “Este 24” dedicado a quienes ya no están en festividades navideñas",
-     "url": "https://caracol.com.co/2026/12/19/alejo-arante-presenta-su-cancion-este-24-dedicado-a-quienes-ya-no-estan-en-festividades-navidenas/",
-     "fecha": "2026-12-19T13:25:36.000Z",
-     "resumen": ""
+     "id": "5b67590bbf73",
+     "fuente": "elespectador",
+     "medio": "El Espectador",
+     "titulo": "Cómo empezar 2027 sin la resaca financiera de diciembre: lo que dicen tres expertos",
+     "url": "https://www.elespectador.com/economia/finanzas-personales/como-empezar-2027-sin-la-resaca-financiera-de-diciembre-lo-que-dicen-tres-expertos/",
+     "fecha": "2026-12-19T17:23:54.000Z",
+     "resumen": "Echemos Cuentas celebró su primer aniversario con una emisión especial. Tres invitados estuvieron hablando sobre dólar, finanzas personales y vivienda."
     }
    ],
    "medios": [
-    "Caracol Radio"
+    "El Espectador"
    ]
   },
   {
-   "id": "fdb3d3479120",
-   "titular": "El auxilio de transporte, clave en el acuerdo salarial para 2027",
+   "id": "40c67ae0eb0f",
+   "titular": "María Clara Posada pidió la eliminación del impuesto al patrimonio para apoyar la Ley de Rescate Económico, que irá a conciliación: “No tiene sentido”",
    "region": "Nacional",
-   "fecha": "2026-12-19T13:15:21.000Z",
+   "fecha": "2026-12-19T17:22:17.000Z",
    "items": [
     {
-     "id": "fdb3d3479120",
-     "fuente": "semana",
-     "medio": "Semana",
-     "titulo": "El auxilio de transporte, clave en el acuerdo salarial para 2027",
-     "url": "https://www.semana.com/economia/macroeconomia/articulo/el-auxilio-de-transporte-clave-en-el-acuerdo-salarial-para-2027/202626/",
-     "fecha": "2026-12-19T13:15:21.000Z",
-     "resumen": ""
-    },
-    {
-     "id": "6d556ae8ffda",
-     "fuente": "google-colombia",
-     "medio": "Revista Semana",
-     "titulo": "El auxilio de transporte, clave en el acuerdo salarial para 2027",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxON3gyUUZPZkhVMEExZTdzeV9ZdzVxYzJCTExheHFMRmRtakdmQ1J1eU9oQ0F1bDFGVHFuQ3A3Q05kTUpEVUsxeWtSV2pnTi1UUUFuSHN3N1RfbHBrcTlxYllRVjM1empqOFRfQ3QtaGVrbUp6a29uTlRpdkpIUjloZHd5VjhZY1hEbEgweG1qbkpMY1kwYmVMazhreFZnQ3pLQ2NYLV9FakFST3ROeWhqdWFMQXI1SGdvcG1iMWJ1OW8wczVf0gHKAUFVX3lxTFBkQm9mc29MV2VkZUFfMnhhTV9QZDRTMS1zQU5rdm95S09OMksyVE9URzNYV0I1WWl6T3VLa3pPTVlQOHdCTjJsc2RLZHh4ZlJIb1F3NUFjSFlFMjc3a0VVMEpCYktsdV9leVk0NTN2dmoweWxRcldyY3JQSkU4el96UjZua0YyM05RampFOGlqWUNqeWlTUm5wdkpHdktweXFoVTFtRmNKSTBJZWR2YmRYOUwzMUJpSXZSOGpsSG1IbWF6a3ZFWEw4alE?oc=5",
-     "fecha": "2026-12-19T11:47:57.000Z",
-     "resumen": ""
-    }
-   ],
-   "medios": [
-    "Semana",
-    "Revista Semana"
-   ]
-  },
-  {
-   "id": "8401828384b0",
-   "titular": "Ataque con granada en Las Cruces, Bogotá: identifican a las víctimas y confirman un muerto",
-   "region": "Nacional",
-   "fecha": "2026-12-19T13:13:53.000Z",
-   "items": [
-    {
-     "id": "8401828384b0",
+     "id": "40c67ae0eb0f",
      "fuente": "infobae-colombia",
      "medio": "Infobae Colombia",
-     "titulo": "Ataque con granada en Las Cruces, Bogotá: identifican a las víctimas y confirman un muerto",
-     "url": "https://www.infobae.com/colombia/2026/12/19/ataque-con-granada-en-las-cruces-bogota-identifican-a-las-victimas-y-confirman-un-muerto/",
-     "fecha": "2026-12-19T13:13:53.000Z",
-     "resumen": "La explosión ocurrió cerca de las 10:40 p. m., dos hombres en motocicleta arrojaron un artefacto explosivo contra un grupo de personas que estaba frente a una vivienda, en las inmediaciones de la carrera 9 con calle 2, a pocas cuadras de la Casa de Nariño"
+     "titulo": "María Clara Posada pidió la eliminación del impuesto al patrimonio para apoyar la Ley de Rescate Económico, que irá a conciliación: “No tiene sentido”",
+     "url": "https://www.infobae.com/colombia/2026/12/19/maria-clara-posada-pidio-la-eliminacion-del-impuesto-al-patrimonio-para-apoyar-la-ley-de-rescate-economico-que-ira-a-conciliacion-no-tiene-sentido/",
+     "fecha": "2026-12-19T17:22:17.000Z",
+     "resumen": "La senadora antioqueña del Centro Democrático advirtió que su colectividad debería retirar respaldo a la iniciativa si la negociación conserva el tributo votado por la Cámara de Representantes"
     }
    ],
    "medios": [
@@ -2715,172 +2789,23 @@
    ]
   },
   {
-   "id": "13da149f3a6d",
-   "titular": "Así reaccionó Abelardo De La Espriella a la portada de SEMANA que lo escogió como el personaje del año: “A Dios toda la gloria”",
+   "id": "84fb31d26816",
+   "titular": "No aguantó el calor: la curiosa escena de un reportero de Noticias Caracol en el Simón Bolívar",
    "region": "Nacional",
-   "fecha": "2026-12-19T13:13:02.000Z",
+   "fecha": "2026-12-19T17:22:08.000Z",
    "items": [
     {
-     "id": "13da149f3a6d",
+     "id": "84fb31d26816",
      "fuente": "semana",
      "medio": "Semana",
-     "titulo": "Así reaccionó Abelardo De La Espriella a la portada de SEMANA que lo escogió como el personaje del año: “A Dios toda la gloria”",
-     "url": "https://www.semana.com/politica/articulo/asi-reacciono-abelardo-de-la-espriella-a-la-portada-de-semana-que-lo-escogio-como-el-personaje-del-ano-a-dios-toda-la-gloria/202616/",
-     "fecha": "2026-12-19T13:13:02.000Z",
-     "resumen": ""
-    },
-    {
-     "id": "12bc27191b6f",
-     "fuente": "google-colombia",
-     "medio": "Revista Semana",
-     "titulo": "Abelardo De La Espriella es el personaje del año para SEMANA",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQmxwZGpWOW5WT0hwRFlFWjFGVXdGRDhKV25xUElLTy1obS12b2EzRjRUQjQxZ0hPX3BVeDZ1dUtSdE9xd3BhU01WR1l1Q1dSdDZKUVRodDUxX2c4TXo3R2I2Q2JadmZBOG9FTTFfLW9HYWtQbnVVUDJaOW90c0tybERNTHMxazhVYzhyN1RjemZkVVBEcDFaNWxSeGwwb2VEdnpzczhTSUdwZUhmLXfSAbMBQVVfeXFMUFY5cWhubmRxTVJwREt6LTVHNEZQWUtIeHM1TWcwSjZDT2VIOU9xeVdqRktFOXN3MHFWSkpGd3JZRklPY1FjTEcxMVFHNVZLZkdnakhQbC1ZQmNmRDdoeUV3ZTFVMF9TUGVEQ2R4YUJqVVpFTUhhVkpqN0lBM2tYbWJHQVhfMmVkMzRDN19mckpmSGhpT0RHYzREUzlmYTVvX3NUOVkyZHBhLW02S2gtdHlkU0E?oc=5",
-     "fecha": "2026-12-19T07:34:02.000Z",
-     "resumen": ""
-    },
-    {
-     "id": "be847cf0d572",
-     "fuente": "semana",
-     "medio": "Semana",
-     "titulo": "Abelardo De La Espriella es el personaje del año para SEMANA: enfrenta el caos que dejó Petro, corrupción y planes de asesinato",
-     "url": "https://www.semana.com/politica/articulo/abelardo-de-la-espriella-es-el-personaje-del-ano-para-semana/202600/",
-     "fecha": "2026-12-19T07:33:00.000Z",
-     "resumen": ""
-    }
-   ],
-   "medios": [
-    "Semana",
-    "Revista Semana"
-   ]
-  },
-  {
-   "id": "b2d354875e75",
-   "titular": "La nueva herramienta de Claude que podría ahorrarle tiempo al escribir correos, mensajes y documentos",
-   "region": "Nacional",
-   "fecha": "2026-12-19T13:10:34.000Z",
-   "items": [
-    {
-     "id": "b2d354875e75",
-     "fuente": "semana",
-     "medio": "Semana",
-     "titulo": "La nueva herramienta de Claude que podría ahorrarle tiempo al escribir correos, mensajes y documentos",
-     "url": "https://www.semana.com/tecnologia/articulo/la-nueva-herramienta-de-claude-que-podria-ahorrarle-tiempo-al-escribir-correos-mensajes-y-documentos/202634/",
-     "fecha": "2026-12-19T13:10:34.000Z",
+     "titulo": "No aguantó el calor: la curiosa escena de un reportero de Noticias Caracol en el Simón Bolívar",
+     "url": "https://www.semana.com/gente/articulo/no-aguanto-el-calor-la-curiosa-escena-de-un-reportero-de-noticias-caracol-en-el-simon-bolivar/202608/",
+     "fecha": "2026-12-19T17:22:08.000Z",
      "resumen": ""
     }
    ],
    "medios": [
     "Semana"
-   ]
-  },
-  {
-   "id": "cc66938c2ce9",
-   "titular": "Jose Mourinho apunta contra una figura del Real Madrid: “Un jugador no puede condicionar”",
-   "region": "Nacional",
-   "fecha": "2026-12-19T13:10:10.000Z",
-   "items": [
-    {
-     "id": "cc66938c2ce9",
-     "fuente": "caracol",
-     "medio": "Caracol Radio",
-     "titulo": "Jose Mourinho apunta contra una figura del Real Madrid: “Un jugador no puede condicionar”",
-     "url": "https://caracol.com.co/2026/12/19/jose-mourinho-apunta-contra-una-figura-del-real-madrid-un-jugador-no-puede-condicionar/",
-     "fecha": "2026-12-19T13:10:10.000Z",
-     "resumen": ""
-    }
-   ],
-   "medios": [
-    "Caracol Radio"
-   ]
-  },
-  {
-   "id": "e18d0b566fb4",
-   "titular": "Acuerdo comercial entre Colombia y Estados Unidos abriría oportunidades para Boyacá",
-   "region": "Nacional",
-   "fecha": "2026-12-19T13:10:01.000Z",
-   "items": [
-    {
-     "id": "e18d0b566fb4",
-     "fuente": "caracol",
-     "medio": "Caracol Radio",
-     "titulo": "Acuerdo comercial entre Colombia y Estados Unidos abriría oportunidades para Boyacá",
-     "url": "https://caracol.com.co/2026/12/19/acuerdo-comercial-entre-colombia-y-estados-unidos-abriria-oportunidades-para-boyaca/",
-     "fecha": "2026-12-19T13:10:01.000Z",
-     "resumen": ""
-    }
-   ],
-   "medios": [
-    "Caracol Radio"
-   ]
-  },
-  {
-   "id": "ff70b34722d6",
-   "titular": "Diez claves de la reforma tributaria que pasa a conciliación: los puntos que debe conocer",
-   "region": "Nacional",
-   "fecha": "2026-12-19T13:07:06.000Z",
-   "items": [
-    {
-     "id": "ff70b34722d6",
-     "fuente": "elespectador",
-     "medio": "El Espectador",
-     "titulo": "Diez claves de la reforma tributaria que pasa a conciliación: los puntos que debe conocer",
-     "url": "https://www.elespectador.com/economia/macroeconomia/diez-claves-de-la-reforma-tributaria-que-pasa-a-conciliacion-los-puntos-que-debe-conocer/",
-     "fecha": "2026-12-19T13:07:06.000Z",
-     "resumen": "Senado y Cámara aprobaron la tributaria, que pasa a conciliación. Estos son los puntos más importantes."
-    },
-    {
-     "id": "3b7e04bdd5b6",
-     "fuente": "caracol",
-     "medio": "Caracol Radio",
-     "titulo": "La Cámara aprobó la reforma tributaria y ahora habrá conciliación: estas son las claves",
-     "url": "https://caracol.com.co/2026/12/19/la-camara-aprobo-la-reforma-tributaria-y-ahora-habra-conciliacion-estas-son-las-claves/",
-     "fecha": "2026-12-19T05:04:36.000Z",
-     "resumen": ""
-    }
-   ],
-   "medios": [
-    "El Espectador",
-    "Caracol Radio"
-   ]
-  },
-  {
-   "id": "525bbaf1a06d",
-   "titular": "David González defiende el cupo del América a la Libertadores: “Nos lo ganamos partido a partido”",
-   "region": "Nacional",
-   "fecha": "2026-12-19T13:02:08.000Z",
-   "items": [
-    {
-     "id": "525bbaf1a06d",
-     "fuente": "elpais-cali",
-     "medio": "El País Cali",
-     "titulo": "David González defiende el cupo del América a la Libertadores: “Nos lo ganamos partido a partido”",
-     "url": "https://www.elpais.com.co/deportes/america-de-cali/david-gonzalez-defiende-el-cupo-del-america-a-la-libertadores-nos-lo-ganamos-partido-a-partido-1908.html",
-     "fecha": "2026-12-19T13:02:08.000Z",
-     "resumen": ""
-    }
-   ],
-   "medios": [
-    "El País Cali"
-   ]
-  },
-  {
-   "id": "151c4c4c7dab",
-   "titular": "De la Espriella trazó tres objetivos con facultades extraordinarias que le dio el Congreso",
-   "region": "Nacional",
-   "fecha": "2026-12-19T13:01:00.000Z",
-   "items": [
-    {
-     "id": "151c4c4c7dab",
-     "fuente": "elespectador",
-     "medio": "El Espectador",
-     "titulo": "De la Espriella trazó tres objetivos con facultades extraordinarias que le dio el Congreso",
-     "url": "https://www.elespectador.com/politica/de-la-espriella-trazo-tres-objetivos-con-facultades-extraordinarias-que-le-dio-el-congreso/",
-     "fecha": "2026-12-19T13:01:00.000Z",
-     "resumen": "El presidente busca reducir el Estado para generar un ahorro de hasta COP 24 billones. La oposición anunció demandas. ¿Qué sigue?"
-    }
-   ],
-   "medios": [
-    "El Espectador"
    ]
   }
  ]
