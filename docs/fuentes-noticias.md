@@ -2,34 +2,34 @@
 
 Este archivo lo escribe el recolector (`scripts/recolectar.mts`) en cada corrida. No lo edites a mano: para agregar una fuente, edita `data/fuentes.json`.
 
-Última revisión: **2026-12-23 10:07 UTC**
+Última revisión: **2026-12-23 19:01 UTC**
 
 | Medio | ¿Funciona? | Notas | Nota más reciente | RSS que se usa / motivo de la falla |
 |---|---|---|---|---|
-| Google News: Yumbo | Sí | 40 | 2026-12-22 20:07 UTC | `https://news.google.com/rss/search?q=Yumbo&hl=es-419&gl=CO&ceid=CO:es-419` |
-| Google News: Cali y Valle | Sí | 40 | 2026-12-23 05:40 UTC | `https://news.google.com/rss/search?q=Cali+OR+%22Valle+del+Cauca%22&hl=es-419&gl=CO&ceid=CO:es-419` |
-| Google News: Colombia | Sí | 33 | 2026-12-23 07:49 UTC | `https://news.google.com/rss?hl=es-419&gl=CO&ceid=CO:es-419` |
-| El País Cali | Sí | 40 | 2026-12-23 01:55 UTC | `https://www.elpais.com.co/arc/outboundfeeds/rss/?outputType=xml` |
-| 90 Minutos | Sí | 12 | 2026-12-22 22:19 UTC | `https://90minutos.co/feed/` |
-| El Tiempo | Sí | 10 | 2026-12-23 07:39 UTC | `https://www.eltiempo.com/rss/colombia.xml` |
-| El Espectador | Sí | 20 | 2026-12-23 05:08 UTC | `https://www.elespectador.com/arc/outboundfeeds/discover/` (encontrada en la página) |
-| Semana | Sí | 40 | 2026-12-23 10:00 UTC | `https://www.semana.com/arc/outboundfeeds/rss/?outputType=xml` |
-| Caracol Radio | Sí | 40 | 2026-12-23 08:25 UTC | `https://caracol.com.co/arc/outboundfeeds/rss/?outputType=xml` |
+| Google News: Yumbo | Sí | 40 | 2026-12-23 18:33 UTC | `https://news.google.com/rss/search?q=Yumbo&hl=es-419&gl=CO&ceid=CO:es-419` |
+| Google News: Cali y Valle | Sí | 40 | 2026-12-23 18:43 UTC | `https://news.google.com/rss/search?q=Cali+OR+%22Valle+del+Cauca%22&hl=es-419&gl=CO&ceid=CO:es-419` |
+| Google News: Colombia | Sí | 32 | 2026-12-23 18:06 UTC | `https://news.google.com/rss?hl=es-419&gl=CO&ceid=CO:es-419` |
+| El País Cali | Sí | 40 | 2026-12-23 18:56 UTC | `https://www.elpais.com.co/arc/outboundfeeds/rss/?outputType=xml` |
+| 90 Minutos | Sí | 12 | 2026-12-23 18:51 UTC | `https://90minutos.co/feed/` |
+| El Tiempo | Sí | 10 | 2026-12-23 18:25 UTC | `https://www.eltiempo.com/rss/colombia.xml` |
+| El Espectador | Sí | 20 | 2026-12-23 18:38 UTC | `https://www.elespectador.com/arc/outboundfeeds/discover/` (encontrada en la página) |
+| Semana | Sí | 40 | 2026-12-23 18:53 UTC | `https://www.semana.com/arc/outboundfeeds/rss/?outputType=xml` |
+| Caracol Radio | Sí | 40 | 2026-12-23 18:56 UTC | `https://caracol.com.co/arc/outboundfeeds/rss/?outputType=xml` |
 | Blu Radio | No | - | - | HTTP 404; readTagExp returned undefined at position 675514. Context: "es survive the cap
       var i = 0
       while (i < state.events.length - 1 && state.events[i].level" |
 | La FM | No | - | - | HTTP 404; la página no anuncia RSS |
 | RCN Radio | No | - | - | no es un RSS/Atom; no es un RSS/Atom; la página no anuncia RSS |
-| Infobae Colombia | Sí | 40 | 2026-12-23 09:37 UTC | `https://www.infobae.com/arc/outboundfeeds/rss/category/colombia/?outputType=xml` |
+| Infobae Colombia | Sí | 40 | 2026-12-23 18:56 UTC | `https://www.infobae.com/arc/outboundfeeds/rss/category/colombia/?outputType=xml` |
 | El Colombiano | No | - | - | HTTP 404; la página no anuncia RSS |
-| La República | Sí | 40 | 2026-12-23 07:49 UTC | `https://www.larepublica.co/rss/` |
+| La República | Sí | 40 | 2026-12-23 18:54 UTC | `https://www.larepublica.co/rss/` |
 
 ## Señal en vivo (reproductor de la web actual)
 
 ```json
 {
   "pagina": "https://roquetest.dongee.com/radio_yumbo.php",
-  "revisado": "2026-12-23T10:07:12.845Z",
+  "revisado": "2026-12-23T19:01:28.708Z",
   "paginaEstado": 200,
   "paginaTipo": "audio/mpeg",
   "recursos": [],
