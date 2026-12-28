@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-27T19:50:04.773Z",
+  "generado": "2026-12-28T01:09:16.677Z",
   "fuentes": [
     {
       "id": "google-yumbo",
@@ -25,7 +25,7 @@
       "url": "https://news.google.com/rss/search?q=Cali+OR+%22Valle+del+Cauca%22&hl=es-419&gl=CO&ceid=CO:es-419",
       "descubierta": false,
       "notas": 40,
-      "ultima": "2026-12-27T19:19:57.000Z",
+      "ultima": "2026-12-28T00:24:35.000Z",
       "intentos": [
         {
           "url": "https://news.google.com/rss/search?q=Cali+OR+%22Valle+del+Cauca%22&hl=es-419&gl=CO&ceid=CO:es-419",
@@ -41,7 +41,7 @@
       "url": "https://news.google.com/rss?hl=es-419&gl=CO&ceid=CO:es-419",
       "descubierta": false,
       "notas": 34,
-      "ultima": "2026-12-27T19:18:42.000Z",
+      "ultima": "2026-12-28T00:50:47.000Z",
       "intentos": [
         {
           "url": "https://news.google.com/rss?hl=es-419&gl=CO&ceid=CO:es-419",
@@ -57,7 +57,7 @@
       "url": "https://www.elpais.com.co/arc/outboundfeeds/rss/?outputType=xml",
       "descubierta": false,
       "notas": 40,
-      "ultima": "2026-12-27T19:23:54.000Z",
+      "ultima": "2026-12-28T01:02:03.000Z",
       "intentos": [
         {
           "url": "https://www.elpais.com.co/arc/outboundfeeds/rss/?outputType=xml",
@@ -89,7 +89,7 @@
       "url": "https://www.eltiempo.com/rss/colombia.xml",
       "descubierta": false,
       "notas": 10,
-      "ultima": "2026-12-27T19:43:56.000Z",
+      "ultima": "2026-12-27T23:16:36.000Z",
       "intentos": [
         {
           "url": "https://www.eltiempo.com/rss/colombia.xml",
@@ -105,7 +105,7 @@
       "url": "https://www.elespectador.com/arc/outboundfeeds/discover/",
       "descubierta": true,
       "notas": 20,
-      "ultima": "2026-12-27T19:25:26.000Z",
+      "ultima": "2026-12-28T01:00:00.000Z",
       "intentos": [
         {
           "url": "https://www.elespectador.com/arc/outboundfeeds/rss/category/colombia/?outputType=xml",
@@ -133,7 +133,7 @@
       "url": "https://www.semana.com/arc/outboundfeeds/rss/?outputType=xml",
       "descubierta": false,
       "notas": 40,
-      "ultima": "2026-12-27T19:38:16.000Z",
+      "ultima": "2026-12-28T00:41:08.000Z",
       "intentos": [
         {
           "url": "https://www.semana.com/arc/outboundfeeds/rss/?outputType=xml",
@@ -149,7 +149,7 @@
       "url": "https://caracol.com.co/arc/outboundfeeds/rss/?outputType=xml",
       "descubierta": false,
       "notas": 40,
-      "ultima": "2026-12-27T19:37:40.000Z",
+      "ultima": "2026-12-28T00:59:55.000Z",
       "intentos": [
         {
           "url": "https://caracol.com.co/arc/outboundfeeds/rss/?outputType=xml",
@@ -229,7 +229,7 @@
       "url": "https://www.infobae.com/arc/outboundfeeds/rss/category/colombia/?outputType=xml",
       "descubierta": false,
       "notas": 40,
-      "ultima": "2026-12-27T19:05:01.000Z",
+      "ultima": "2026-12-28T01:04:07.000Z",
       "intentos": [
         {
           "url": "https://www.infobae.com/arc/outboundfeeds/rss/category/colombia/?outputType=xml",
@@ -265,7 +265,7 @@
       "url": "https://www.larepublica.co/rss/",
       "descubierta": false,
       "notas": 40,
-      "ultima": "2026-12-27T19:20:47.000Z",
+      "ultima": "2026-12-27T22:55:26.000Z",
       "intentos": [
         {
           "url": "https://www.larepublica.co/rss/",
@@ -276,7 +276,7 @@
   ],
   "senal": {
     "pagina": "https://roquetest.dongee.com/radio_yumbo.php",
-    "revisado": "2026-12-27T19:50:05.011Z",
+    "revisado": "2026-12-28T01:09:16.942Z",
     "paginaEstado": 200,
     "paginaTipo": "audio/mpeg",
     "recursos": [],
