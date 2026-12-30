@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-30T17:02:08.355Z",
+  "generado": "2026-12-30T23:39:31.715Z",
   "fuentes": [
     {
       "id": "google-yumbo",
@@ -9,7 +9,7 @@
       "url": "https://news.google.com/rss/search?q=Yumbo&hl=es-419&gl=CO&ceid=CO:es-419",
       "descubierta": false,
       "notas": 40,
-      "ultima": "2026-12-29T14:50:12.000Z",
+      "ultima": "2026-12-29T02:44:23.000Z",
       "intentos": [
         {
           "url": "https://news.google.com/rss/search?q=Yumbo&hl=es-419&gl=CO&ceid=CO:es-419",
@@ -25,7 +25,7 @@
       "url": "https://news.google.com/rss/search?q=Cali+OR+%22Valle+del+Cauca%22&hl=es-419&gl=CO&ceid=CO:es-419",
       "descubierta": false,
       "notas": 40,
-      "ultima": "2026-12-30T16:30:00.000Z",
+      "ultima": "2026-12-30T23:23:00.000Z",
       "intentos": [
         {
           "url": "https://news.google.com/rss/search?q=Cali+OR+%22Valle+del+Cauca%22&hl=es-419&gl=CO&ceid=CO:es-419",
@@ -41,7 +41,7 @@
       "url": "https://news.google.com/rss?hl=es-419&gl=CO&ceid=CO:es-419",
       "descubierta": false,
       "notas": 33,
-      "ultima": "2026-12-30T09:34:22.000Z",
+      "ultima": "2026-12-30T16:46:33.000Z",
       "intentos": [
         {
           "url": "https://news.google.com/rss?hl=es-419&gl=CO&ceid=CO:es-419",
@@ -57,7 +57,7 @@
       "url": "https://www.elpais.com.co/arc/outboundfeeds/rss/?outputType=xml",
       "descubierta": false,
       "notas": 40,
-      "ultima": "2026-12-30T16:44:43.000Z",
+      "ultima": "2026-12-30T23:33:50.000Z",
       "intentos": [
         {
           "url": "https://www.elpais.com.co/arc/outboundfeeds/rss/?outputType=xml",
@@ -73,7 +73,7 @@
       "url": "https://90minutos.co/feed/",
       "descubierta": false,
       "notas": 12,
-      "ultima": "2026-12-30T16:36:10.000Z",
+      "ultima": "2026-12-30T22:19:23.000Z",
       "intentos": [
         {
           "url": "https://90minutos.co/feed/",
@@ -89,7 +89,7 @@
       "url": "https://www.eltiempo.com/rss/colombia.xml",
       "descubierta": false,
       "notas": 10,
-      "ultima": "2026-12-30T16:40:00.000Z",
+      "ultima": "2026-12-30T22:59:48.000Z",
       "intentos": [
         {
           "url": "https://www.eltiempo.com/rss/colombia.xml",
@@ -105,7 +105,7 @@
       "url": "https://www.elespectador.com/arc/outboundfeeds/discover/",
       "descubierta": true,
       "notas": 20,
-      "ultima": "2026-12-30T16:45:55.000Z",
+      "ultima": "2026-12-30T23:30:00.000Z",
       "intentos": [
         {
           "url": "https://www.elespectador.com/arc/outboundfeeds/rss/category/colombia/?outputType=xml",
@@ -133,7 +133,7 @@
       "url": "https://www.semana.com/arc/outboundfeeds/rss/?outputType=xml",
       "descubierta": false,
       "notas": 40,
-      "ultima": "2026-12-30T16:52:31.000Z",
+      "ultima": "2026-12-30T23:33:36.000Z",
       "intentos": [
         {
           "url": "https://www.semana.com/arc/outboundfeeds/rss/?outputType=xml",
@@ -149,7 +149,7 @@
       "url": "https://caracol.com.co/arc/outboundfeeds/rss/?outputType=xml",
       "descubierta": false,
       "notas": 40,
-      "ultima": "2026-12-30T16:55:11.000Z",
+      "ultima": "2026-12-30T23:26:00.000Z",
       "intentos": [
         {
           "url": "https://caracol.com.co/arc/outboundfeeds/rss/?outputType=xml",
@@ -229,7 +229,7 @@
       "url": "https://www.infobae.com/arc/outboundfeeds/rss/category/colombia/?outputType=xml",
       "descubierta": false,
       "notas": 40,
-      "ultima": "2026-12-30T17:00:27.000Z",
+      "ultima": "2026-12-30T23:30:59.000Z",
       "intentos": [
         {
           "url": "https://www.infobae.com/arc/outboundfeeds/rss/category/colombia/?outputType=xml",
@@ -265,7 +265,7 @@
       "url": "https://www.larepublica.co/rss/",
       "descubierta": false,
       "notas": 40,
-      "ultima": "2026-12-30T16:57:26.000Z",
+      "ultima": "2026-12-30T22:21:53.000Z",
       "intentos": [
         {
           "url": "https://www.larepublica.co/rss/",
@@ -276,7 +276,7 @@
   ],
   "senal": {
     "pagina": "https://roquetest.dongee.com/radio_yumbo.php",
-    "revisado": "2026-12-30T17:02:08.594Z",
+    "revisado": "2026-12-30T23:39:31.972Z",
     "paginaEstado": 200,
     "paginaTipo": "audio/mpeg",
     "recursos": [],
