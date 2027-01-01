@@ -2,34 +2,34 @@
 
 Este archivo lo escribe el recolector (`scripts/recolectar.mts`) en cada corrida. No lo edites a mano: para agregar una fuente, edita `data/fuentes.json`.
 
-Última revisión: **2026-12-31 23:38 UTC**
+Última revisión: **2027-01-01 06:58 UTC**
 
 | Medio | ¿Funciona? | Notas | Nota más reciente | RSS que se usa / motivo de la falla |
 |---|---|---|---|---|
 | Google News: Yumbo | Sí | 40 | 2026-12-29 02:44 UTC | `https://news.google.com/rss/search?q=Yumbo&hl=es-419&gl=CO&ceid=CO:es-419` |
-| Google News: Cali y Valle | Sí | 40 | 2026-12-31 23:21 UTC | `https://news.google.com/rss/search?q=Cali+OR+%22Valle+del+Cauca%22&hl=es-419&gl=CO&ceid=CO:es-419` |
-| Google News: Colombia | Sí | 27 | 2026-12-31 20:29 UTC | `https://news.google.com/rss?hl=es-419&gl=CO&ceid=CO:es-419` |
-| El País Cali | Sí | 40 | 2026-12-31 23:28 UTC | `https://www.elpais.com.co/arc/outboundfeeds/rss/?outputType=xml` |
+| Google News: Cali y Valle | Sí | 40 | 2027-01-01 01:37 UTC | `https://news.google.com/rss/search?q=Cali+OR+%22Valle+del+Cauca%22&hl=es-419&gl=CO&ceid=CO:es-419` |
+| Google News: Colombia | Sí | 28 | 2027-01-01 05:40 UTC | `https://news.google.com/rss?hl=es-419&gl=CO&ceid=CO:es-419` |
+| El País Cali | Sí | 40 | 2026-12-31 23:54 UTC | `https://www.elpais.com.co/arc/outboundfeeds/rss/?outputType=xml` |
 | 90 Minutos | Sí | 12 | 2026-12-31 18:46 UTC | `https://90minutos.co/feed/` |
-| El Tiempo | Sí | 10 | 2026-12-31 23:15 UTC | `https://www.eltiempo.com/rss/colombia.xml` |
-| El Espectador | Sí | 20 | 2026-12-31 23:21 UTC | `https://www.elespectador.com/arc/outboundfeeds/discover/` (encontrada en la página) |
-| Semana | Sí | 40 | 2026-12-31 23:25 UTC | `https://www.semana.com/arc/outboundfeeds/rss/?outputType=xml` |
-| Caracol Radio | Sí | 40 | 2026-12-31 23:19 UTC | `https://caracol.com.co/arc/outboundfeeds/rss/?outputType=xml` |
+| El Tiempo | Sí | 10 | 2027-01-01 05:01 UTC | `https://www.eltiempo.com/rss/colombia.xml` |
+| El Espectador | Sí | 20 | 2027-01-01 00:19 UTC | `https://www.elespectador.com/arc/outboundfeeds/discover/` (encontrada en la página) |
+| Semana | Sí | 40 | 2027-01-01 02:49 UTC | `https://www.semana.com/arc/outboundfeeds/rss/?outputType=xml` |
+| Caracol Radio | Sí | 40 | 2027-01-01 02:15 UTC | `https://caracol.com.co/arc/outboundfeeds/rss/?outputType=xml` |
 | Blu Radio | No | - | - | HTTP 404; readTagExp returned undefined at position 675514. Context: "es survive the cap
       var i = 0
       while (i < state.events.length - 1 && state.events[i].level" |
 | La FM | No | - | - | HTTP 404; la página no anuncia RSS |
 | RCN Radio | No | - | - | no es un RSS/Atom; no es un RSS/Atom; la página no anuncia RSS |
-| Infobae Colombia | Sí | 40 | 2026-12-31 23:17 UTC | `https://www.infobae.com/arc/outboundfeeds/rss/category/colombia/?outputType=xml` |
+| Infobae Colombia | Sí | 40 | 2027-01-01 06:43 UTC | `https://www.infobae.com/arc/outboundfeeds/rss/category/colombia/?outputType=xml` |
 | El Colombiano | No | - | - | HTTP 404; la página no anuncia RSS |
-| La República | Sí | 40 | 2026-12-31 23:32 UTC | `https://www.larepublica.co/rss/` |
+| La República | Sí | 40 | 2027-01-01 05:03 UTC | `https://www.larepublica.co/rss/` |
 
 ## Señal en vivo (reproductor de la web actual)
 
 ```json
 {
   "pagina": "https://roquetest.dongee.com/radio_yumbo.php",
-  "revisado": "2026-12-31T23:38:36.491Z",
+  "revisado": "2027-01-01T06:58:29.655Z",
   "paginaEstado": 200,
   "paginaTipo": "audio/mpeg",
   "recursos": [],
